@@ -1,0 +1,360 @@
+// TB Regimen Guide - Bilingual Translations (English & Thai)
+// NTP 2021 Guideline Reference Terminology
+
+const TRANSLATIONS = {
+  en: {
+    appTitle: 'TB Regimen Guide',
+    appSubtitle: 'Clinical Companion for Drug Selection, Dosing, MDR-TB, and Toxicity Management',
+    guidelineCitation: 'National Tuberculosis Control Programme Guideline, Thailand 2021 (NTP 2021)',
+    guidelineOrg: 'Division of Tuberculosis, Department of Disease Control, Ministry of Public Health, Thailand',
+    basedOn: 'Based on:',
+    authorCredit: 'Designed for Thai Medical Practitioners & PMDT Teams',
+    disclaimerBtn: 'Clinical Disclaimer',
+    appVersion: "NTP 2021",
+    changelogTitle: "What's new",
+    changelogNew: "New",
+    changelogFixed: "Fixed",
+    guidelineShort: 'Thailand NTP 2021',
+    tableView: 'Table View',
+    tableHint: 'Scroll sideways inside the table; the medicine column stays in view. Tap a row for the full monograph.',
+    searchOpen: 'Search',
+    searchClose: 'Clear search',
+    removeFilter: 'Remove filter',
+    legendBtn: 'Key',
+    legendTitle: 'Key to symbols',
+    legendSub: 'What the colours, chips and marks in the lists mean.',
+    guideAllergy: 'Drug Allergy & Rash',
+    guideAllergyShort: 'Allergy',
+    allergyTitle: 'Drug Allergy & Skin Reactions',
+    allergySub: 'Which reaction means stop, how to treat a rash and how to restart drugs one at a time (NTP 2021 p. 60-61)',
+    refsHeading: 'References',
+    langToggle: 'ไทย',
+    themeLight: 'Switch to light theme',
+    themeDark: 'Switch to dark theme',
+
+    // Pinned Guide Buttons
+    guideRegimen: 'TB Regimens & Doses',
+    guideRegimenShort: 'Regimens',
+    regimenTitle: 'TB Regimens & Dose Calculator',
+    regimenSub: 'Drug-susceptible, mono-resistant (H or R) and multidrug-resistant TB',
+    regimenPick: 'Choose regimen type',
+    regimenHr: 'Mono-H resistant (Hr-TB)',
+    regimenRr: 'Mono-R resistant (RR-TB)',
+    guideMdr: 'MDR-TB Regimen Guide',
+    guideMdrShort: 'MDR-TB',
+    guideDstb: 'DS-TB Standard (2HRZE/4HR)',
+    guideDstbShort: 'DS-TB',
+    guideDili: 'DILI & Re-challenge',
+    guideDiliShort: 'DILI',
+    guideCalc: 'Dose Calculator',
+    guideCalcShort: 'Calculator',
+    guideMissed: 'Treatment Interruption',
+    guideMissedShort: 'Missed Dose',
+    guideSpecial: 'Special Populations',
+    guideSpecialShort: 'Special Pop',
+    guideTpt: 'LTBI / TPT Guide',
+    guideTptShort: 'TPT',
+    guideRefs: 'Guidelines & Citations',
+    guideRefsShort: 'References',
+
+    // Search and Sort Bar
+    searchPlaceholder: 'Search drug, code, brand, side effect...',
+    searchPlaceholderShort: 'Search drugs, codes...',
+    sortLabel: 'Sort',
+    sortNameAsc: 'Name (A to Z)',
+    sortNameDesc: 'Name (Z to A)',
+    sortGroup: 'WHO Group / Line',
+    sortHepato: 'Hepatotoxicity Risk',
+    sortQt: 'QT Interval Risk',
+    filtersBtn: 'Filters',
+    filtersClear: 'Clear Filters',
+    gridView: 'Grid View',
+    listView: 'List View',
+
+    // Filter labels
+    filterAll: 'All',
+    filterLine: 'Drug Class / Line',
+    filterFld: 'First-Line (FLD)',
+    filterGroupA: 'Group A (Core MDR)',
+    filterGroupB: 'Group B (Add-on MDR)',
+    filterGroupC: 'Group C (Reserve MDR)',
+    filterTpt: 'Preventive (TPT)',
+    filterToxicity: 'Organ Toxicity Risk',
+    filterHepato: 'Hepatotoxic',
+    filterQt: 'QT Prolongation',
+    filterOtoNephro: 'Oto / Nephrotoxic',
+    filterNeuro: 'Neuro / Psychiatric',
+    filterMyelo: 'Bone Marrow / CBC',
+    filterOcular: 'Optic / Eye Risk',
+    filterRenal: 'Renal Adjustment',
+    filterRenalYes: 'Adjustment Needed (CrCl < 30)',
+    nlemTitle: 'Thai National List of Essential Medicines (บัญชียาหลักแห่งชาติ พ.ศ. 2569)',
+    nlemFilter: 'NLEM',
+    nlemLabel: { b: 'NLEM · Basic (b)', s: 'NLEM · Supplemental (s)', ex: 'NLEM · Exclusive (ex)', none: 'Not in NLEM' },
+    nlemShort: { b: 'Basic', s: 'Supplemental', ex: 'Exclusive' },
+    nlemBlock: 'NLEM 2569',
+    nlemForms: 'Listed forms',
+    nlemCond: 'Condition',
+    filterPregnancy: 'Pregnancy Status',
+    filterPregSafe: 'Pregnancy Compatible',
+
+    // Selection Bar
+    selectedCount: 'selected for comparison',
+    clearSelection: 'Clear',
+    compareBtn: 'Compare Drugs',
+    exportSummary: 'Export Monograph',
+
+    // Card Details
+    monographBtn: 'Full Monograph',
+    brandNames: 'Common Brands in Thailand',
+    adultStandardDose: 'Adult Standard Dose',
+    pediatricDose: 'Pediatric Dose',
+    renalDoseLabel: 'Renal Adjustment (CrCl < 30 / HD)',
+    adminPearl: 'Administration & Food',
+    keyToxicities: 'Key Toxicities & Concerns',
+    monitoringLabel: 'Required Monitoring',
+    contraindicatedPairs: 'Critical Interactions',
+
+    // Modals
+    closeBtn: 'Close',
+    backBtn: 'Back',
+    applyBtn: 'Apply',
+    step: 'Step',
+    result: 'Result',
+    recommendation: 'Recommendation',
+    evidenceLevel: 'Guideline Reference',
+
+    // Disclaimer
+    disclaimerTitle: 'Medical & Clinical Practice Disclaimer',
+    disclaimerP1: 'This TB Regimen Guide application is designed for physicians, pharmacists, nurses, and tuberculosis healthcare teams as a rapid clinical reference based on the official "National Tuberculosis Control Programme Guideline, Thailand 2021" (แนวทางการควบคุมวัณโรคประเทศไทย พ.ศ. 2564) published by the Division of Tuberculosis, Department of Disease Control, Ministry of Public Health, Thailand.',
+    disclaimerP2: 'Clinical decisions must always be tailored to individual patient circumstances, real-time drug susceptibility testing (DST), organ function, comorbidities, and consultation with regional or national PMDT expert committees.',
+
+    // MDR Wizard Modal
+    mdrWizardTitle: 'MDR/RR-TB Regimen Decision Wizard (Plan 6.1)',
+    mdrWizardSub: 'Algorithmic pathway for Shorter All-Oral Bedaquiline vs Longer Individualized Regimens',
+    mdrStep1: '1. Sputum Resistance Confirmation',
+    mdrStep2: '2. Fluoroquinolone (FQ) Susceptibility (SL-DST)',
+    mdrStep3: '3. Criteria for Shorter All-Oral Bedaquiline Regimen (7 Checks)',
+    shorterEligible: 'ELIGIBLE for Shorter All-Oral Bedaquiline Regimen (9-11 Months)',
+    shorterEligibleSub: 'Patient fulfills all criteria per NTP 2021 Plan 6.1 (p. 79) and WHO guidelines.',
+    longerRequired: 'NOT Eligible for Shorter Regimen -> Construct Individualized Longer Regimen (18-20 Months)',
+    longerRequiredSub: 'One or more exclusion criteria triggered. Initiate treatment through Regional PMDT Committee consultation.',
+
+    // DILI Modal
+    diliTitle: 'Drug-Induced Liver Injury (DILI) & Re-challenge Protocol',
+    diliSub: 'Diagnostic thresholds, temporary bridging, and structured step-by-step reintroduction (p. 61-62)',
+    diliLabTitle: '1. Laboratory & Symptom Assessment',
+    astAltLabel: 'AST or ALT Level (U/L)',
+    astAltUln: 'Upper Limit of Normal (e.g. 40 U/L)',
+    tbiliLabel: 'Total Bilirubin (mg/dL)',
+    symptomCheckbox: 'Patient has hepatitis symptoms (nausea, vomiting, dark urine, jaundice, right upper quadrant pain)',
+    diliActionTitle: 'Clinical Action Required',
+    rechallengeStepTitle: '2. Structured 3-Week Drug Re-challenge Protocol',
+
+    // Interruption Modal
+    interruptionTitle: 'Treatment Interruption & Missed Doses Guide (Plan 5.1)',
+    interruptionSub: 'Evidence-based management after missing doses in intensive or continuation phases (p. 65)',
+
+    // Calculator Modal
+    calculatorTitle: 'Weight-Based Dose & FDC Tablet Calculator',
+    calculatorSub: 'Computes exact milligram and tablet requirements for adult 4-FDC/2-FDC, single tablets, and pediatric regimens',
+    weightInputLabel: 'Patient Weight (kg)',
+    ageInputLabel: 'Patient Age (years)',
+    regimenTypeLabel: 'Regimen Type',
+    calculatedDoses: 'Calculated Daily Doses',
+    fdcTitle: 'Fixed-Dose Combination (FDC) Recommendation',
+    singleDrugsTitle: 'Individual Formulations (Single Drugs)',
+
+    // Special Pop Modal
+    specialTitle: 'Special Clinical Populations Guidance',
+    specialSub: 'Evidence-based dosing and considerations for Renal Failure, Chronic Liver Disease, Pregnancy, and HIV Co-infection',
+
+    // TPT Modal
+    tptTitle: 'Latent TB Infection (LTBI) / TPT Companion',
+    tptSub: 'Preventive treatment regimens: 3HP, 1HP, 4R, 3HR, and 6-9H (Chapter 9)',
+
+    // Refs Modal
+    refsTitle: 'Official Guideline References & Legal Framework',
+    refsSub: 'National guidelines, chapters, tables, and mandatory reporting laws in Thailand'
+  },
+
+  th: {
+    appTitle: 'คู่มือสูตรยารักษาวัณโรค',
+    appSubtitle: 'คู่มือทางคลินิกสำหรับการเลือกสูตรยา ขนาดยา วัณโรคดื้อยา และการจัดการอาการไม่พึงประสงค์',
+    guidelineCitation: 'แนวทางการควบคุมวัณโรคประเทศไทย พ.ศ. 2564 (NTP 2021)',
+    guidelineOrg: 'กองวัณโรค กรมควบคุมโรค กระทรวงสาธารณสุข ประเทศไทย',
+    basedOn: 'อ้างอิงจาก:',
+    authorCredit: 'พัฒนาขึ้นเพื่อแพทย์ เภสัชกร พยาบาล และทีมสหสาขาวิชาชีพดูแลผู้ป่วยวัณโรค',
+    disclaimerBtn: 'ข้อสงวนสิทธิ์ทางการแพทย์',
+    appVersion: "NTP 2564",
+    changelogTitle: "บันทึกการเปลี่ยนแปลง",
+    changelogNew: "เพิ่มใหม่",
+    changelogFixed: "แก้ไข",
+    guidelineShort: 'NTP 2564',
+    tableView: 'แบบตาราง',
+    tableHint: 'เลื่อนดูในตารางได้ คอลัมน์ชื่อยาจะอยู่กับที่ แตะแถวเพื่อดูข้อมูลฉบับเต็ม',
+    searchOpen: 'ค้นหา',
+    searchClose: 'ล้างการค้นหา',
+    removeFilter: 'เอาตัวกรองออก',
+    legendBtn: 'คำอธิบาย',
+    legendTitle: 'คำอธิบายสัญลักษณ์',
+    legendSub: 'ความหมายของสี ป้ายกำกับ และเครื่องหมายในรายการยา',
+    guideAllergy: 'การแพ้ยา & ผื่น',
+    guideAllergyShort: 'แพ้ยา',
+    allergyTitle: 'การแพ้ยาและปฏิกิริยาทางผิวหนัง',
+    allergySub: 'อาการแบบใดต้องหยุดยา การดูแลผื่น และการเริ่มยาใหม่ทีละตัว (NTP 2021 หน้า 60-61)',
+    refsHeading: 'เอกสารอ้างอิง',
+    langToggle: 'EN',
+    themeLight: 'เปลี่ยนเป็นธีมสว่าง',
+    themeDark: 'เปลี่ยนเป็นธีมมืด',
+
+    // Pinned Guide Buttons
+    guideRegimen: 'สูตรยาและขนาดยา',
+    guideRegimenShort: 'สูตรยา',
+    regimenTitle: 'สูตรยารักษาวัณโรคและเครื่องคำนวณขนาดยา',
+    regimenSub: 'วัณโรคไวต่อยา ดื้อยาขนานเดียว (H หรือ R) และดื้อยาหลายขนาน',
+    regimenPick: 'เลือกประเภทสูตรยา',
+    regimenHr: 'ดื้อยา H ขนานเดียว (Hr-TB)',
+    regimenRr: 'ดื้อยา R ขนานเดียว (RR-TB)',
+    guideMdr: 'แนวทางวัณโรคดื้อยา (MDR-TB)',
+    guideMdrShort: 'MDR-TB',
+    guideDstb: 'สูตรมาตรฐาน (2HRZE/4HR)',
+    guideDstbShort: 'สูตรมาตรฐาน',
+    guideDili: 'ตับอักเสบ & Re-challenge',
+    guideDiliShort: 'ตับอักเสบ DILI',
+    guideCalc: 'เครื่องคำนวณขนาดยา',
+    guideCalcShort: 'คำนวณขนาดยา',
+    guideMissed: 'แนวทางหลังขาดยา',
+    guideMissedShort: 'แนวทางขาดยา',
+    guideSpecial: 'ผู้ป่วยกลุ่มพิเศษ',
+    guideSpecialShort: 'กลุ่มพิเศษ',
+    guideTpt: 'รักษาวัณโรคระยะแฝง (TPT)',
+    guideTptShort: 'วัณโรคระยะแฝง',
+    guideRefs: 'แนวทาง & บรรณานุกรม',
+    guideRefsShort: 'แนวทางอ้างอิง',
+
+    // Search and Sort Bar
+    searchPlaceholder: 'ค้นหายา รหัสย่อ ชื่อการค้า อาการข้างเคียง...',
+    searchPlaceholderShort: 'ค้นหายา รหัสย่อ...',
+    sortLabel: 'เรียงลำดับ',
+    sortNameAsc: 'ชื่อยา (ก-ฮ / A-Z)',
+    sortNameDesc: 'ชื่อยา (Z-A)',
+    sortGroup: 'กลุ่มยา WHO / แนวการรักษา',
+    sortHepato: 'ความเสี่ยงต่อตับ (สูงไปต่ำ)',
+    sortQt: 'ความเสี่ยงต่อคลื่นหัวใจ QT',
+    filtersBtn: 'ตัวกรอง',
+    filtersClear: 'ล้างตัวกรอง',
+    gridView: 'แบบตารางการ์ด',
+    listView: 'แบบรายการแถว',
+
+    // Filter labels
+    filterAll: 'ทั้งหมด',
+    filterLine: 'กลุ่มยา / แนวการรักษา',
+    filterFld: 'ยาแนวที่หนึ่ง (FLD)',
+    filterGroupA: 'กลุ่ม A (ยาหลักดื้อยา)',
+    filterGroupB: 'กลุ่ม B (ยาเสริมดื้อยา)',
+    filterGroupC: 'กลุ่ม C (ยาสำรองดื้อยา)',
+    filterTpt: 'ยาป้องกันระยะแฝง (TPT)',
+    filterToxicity: 'ความเสี่ยงต่ออวัยวะ',
+    filterHepato: 'มีพิษต่อตับ (Hepatotoxic)',
+    filterQt: 'ทำให้คลื่นหัวใจ QT ยาวขึ้น',
+    filterOtoNephro: 'พิษต่อหู / ไต (Oto/Nephro)',
+    filterNeuro: 'พิษต่อระบบประสาท / จิตเวช',
+    filterMyelo: 'กดไขกระดูก / เม็ดเลือดต่ำ',
+    filterOcular: 'พิษต่อจอประสาทตา',
+    filterRenal: 'การปรับยาในโรคไต',
+    filterRenalYes: 'ต้องปรับยาเมื่อ CrCl < 30',
+    nlemTitle: 'บัญชียาหลักแห่งชาติ พ.ศ. 2569',
+    nlemFilter: 'บัญชียาหลัก',
+    nlemLabel: { b: 'บัญชียาหลัก · พื้นฐาน (b)', s: 'บัญชียาหลัก · ทางเลือก (s)', ex: 'บัญชียาหลัก · เฉพาะ (ex)', none: 'ไม่อยู่ในบัญชียาหลัก' },
+    nlemShort: { b: 'พื้นฐาน', s: 'ทางเลือก', ex: 'เฉพาะ' },
+    nlemBlock: 'บัญชียาหลักแห่งชาติ 2569',
+    nlemForms: 'รูปแบบที่อยู่ในบัญชี',
+    nlemCond: 'เงื่อนไข',
+    filterPregnancy: 'การใช้ในหญิงตั้งครรภ์',
+    filterPregSafe: 'ใช้ได้ในหญิงตั้งครรภ์',
+
+    // Selection Bar
+    selectedCount: 'รายการที่เลือกเพื่อเปรียบเทียบ',
+    clearSelection: 'ล้างการเลือก',
+    compareBtn: 'เปรียบเทียบยา',
+    exportSummary: 'พิมพ์สรุปข้อมูลยา',
+
+    // Card Details
+    monographBtn: 'ข้อมูลฉบับเต็ม',
+    brandNames: 'ชื่อการค้าในประเทศไทย',
+    adultStandardDose: 'ขนาดยาผู้ใหญ่มาตรฐาน',
+    pediatricDose: 'ขนาดยาในเด็ก',
+    renalDoseLabel: 'การปรับยาในโรคไต (CrCl < 30 / ฟอกไต)',
+    adminPearl: 'วิธีรับประทาน & อาหาร',
+    keyToxicities: 'อาการไม่พึงประสงค์สำคัญ',
+    monitoringLabel: 'การตรวจติดตามที่จำเป็น',
+    contraindicatedPairs: 'อันตรกิริยาระหว่างยาสำคัญ',
+
+    // Modals
+    closeBtn: 'ปิด',
+    backBtn: 'ย้อนกลับ',
+    applyBtn: 'นำไปใช้',
+    step: 'ขั้นตอนที่',
+    result: 'ผลการประเมิน',
+    recommendation: 'คำแนะนำการรักษา',
+    evidenceLevel: 'การอ้างอิงตามแนวทาง',
+
+    // Disclaimer
+    disclaimerTitle: 'ข้อสงวนสิทธิ์ทางการแพทย์และทางคลินิก',
+    disclaimerP1: 'แอปพลิเคชัน "คู่มือสูตรยารักษาวัณโรค (TB Regimen Guide)" จัดทำขึ้นสำหรับแพทย์ เภสัชกร พยาบาล และบุคลากรสาธารณสุข เพื่อใช้เป็นเครื่องมืออ้างอิงทางคลินิกที่รวดเร็วและแม่นยำ โดยอิงตาม "แนวทางการควบคุมวัณโรคประเทศไทย พ.ศ. 2564" กองวัณโรค กรมควบคุมโรค กระทรวงสาธารณสุข',
+    disclaimerP2: 'การตัดสินใจทางคลินิกต้องพิจารณาบริบทของผู้ป่วยแต่ละราย ผลทดสอบความไวต่อยา (DST) การทำงานของตับและไต โรคร่วม และปรึกษาคณะผู้เชี่ยวชาญวัณโรคดื้อยาระดับเขตหรือประเทศตามแนวทางที่กำหนด',
+
+    // MDR Wizard Modal
+    mdrWizardTitle: 'แนวทางเลือกสูตรการรักษาวัณโรคดื้อยา MDR/RR-TB (แผนภูมิที่ 6.1)',
+    mdrWizardSub: 'ขั้นตอนการตัดสินใจระหว่างสูตรยาระยะสั้นชนิดกินที่มี Bdq (9-11 เดือน) หรือสูตรยาระยะยาว (18-20 เดือน)',
+    mdrStep1: '1. ยืนยันการตรวจพบเชื้อวัณโรคดื้อยา',
+    mdrStep2: '2. ผลการตรวจความไวต่อยากลุ่ม Fluoroquinolones (SL-DST)',
+    mdrStep3: '3. ตรวจสอบเกณฑ์การใช้สูตรยาระยะสั้นชนิดกินที่มี Bdq (7 ข้อกำหนด)',
+    shorterEligible: 'เข้าเกณฑ์การใช้: สูตรยาระยะสั้นชนิดกินที่มี Bdq (9-11 เดือน)',
+    shorterEligibleSub: 'ผู้ป่วยผ่านเกณฑ์ทุกข้อตามแผนภูมิที่ 6.1 (หน้า 79) และคำแนะนำองค์การอนามัยโลก',
+    longerRequired: 'ไม่เข้าเกณฑ์สูตรระยะสั้น -> ใช้สูตรยาระยะยาว (Individualized Longer Regimen 18-20 เดือน)',
+    longerRequiredSub: 'ผู้ป่วยมีข้อห้ามหรือลักษณะที่ไม่เข้าเกณฑ์สูตรระยะสั้น ต้องปรึกษาคณะผู้เชี่ยวชาญวัณโรคดื้อยาระดับเขต',
+
+    // DILI Modal
+    diliTitle: 'แนวทางการจัดการภาวะตับอักเสบจากยา & การ Re-challenge',
+    diliSub: 'เกณฑ์การวินิจฉัย การหยุดยาชั่วคราว การให้ยาสะพาน และขั้นตอนการเริ่มยาใหม่ทีละตัว (หน้า 61-62)',
+    diliLabTitle: '1. ประเมินผลเลือดและการทำงานของตับ',
+    astAltLabel: 'ระดับเอนไซม์ตับ AST หรือ ALT (U/L)',
+    astAltUln: 'ค่าขอบบนปกติของห้องแล็บ (เช่น 40 U/L)',
+    tbiliLabel: 'ระดับ Total Bilirubin (มก./ดล.)',
+    symptomCheckbox: 'ผู้ป่วยมีอาการของตับอักเสบ (คลื่นไส้ อาเจียน ตัวเหลือง ตาเหลือง ปัสสาวะสีเข้ม หรือปวดแน่นชายโครงขวา)',
+    diliActionTitle: 'การดำเนินการทางคลินิกทันที',
+    rechallengeStepTitle: '2. ขั้นตอนการ Re-challenge ยาวัณโรคมาตรฐาน 3 สัปดาห์',
+
+    // Interruption Modal
+    interruptionTitle: 'การพิจารณารักษาใหม่หลังขาดยาหรือหยุดยา (แผนภูมิที่ 5.1)',
+    interruptionSub: 'แนวทางการตัดสินใจหลังผู้ป่วยขาดยาในระยะเข้มข้นหรือระยะต่อเนื่อง (หน้า 65)',
+
+    // Calculator Modal
+    calculatorTitle: 'เครื่องคำนวณขนาดยาตามน้ำหนัก & ยาเม็ดรวม FDC',
+    calculatorSub: 'คำนวณปริมาณมิลลิกรัมและจำนวนเม็ดยา 4-FDC, 2-FDC, ยาเม็ดเดี่ยว และสูตรยาระยะสั้น MDR-TB',
+    weightInputLabel: 'น้ำหนักตัวผู้ป่วย (กิโลกรัม)',
+    ageInputLabel: 'อายุผู้ป่วย (ปี)',
+    regimenTypeLabel: 'ประเภทสูตรการรักษา',
+    calculatedDoses: 'ขนาดยาที่คำนวณได้ต่อวัน',
+    fdcTitle: 'คำแนะนำขนาดยาเม็ดรวม (FDC)',
+    singleDrugsTitle: 'กรณีใช้ยาเม็ดเดี่ยวแยกขนาน',
+
+    // Special Pop Modal
+    specialTitle: 'การดูแลรักษาวัณโรคในผู้ป่วยกลุ่มพิเศษ',
+    specialSub: 'แนวทางการปรับขนาดยาในผู้ป่วยโรคไตวายเรื้อรัง/ฟอกไต, โรคตับเรื้อรัง, หญิงตั้งครรภ์/ให้นมบุตร และผู้ติดเชื้อเอชไอวี',
+
+    // TPT Modal
+    tptTitle: 'คู่มือการรักษาการติดเชื้อวัณโรคระยะแฝง (TPT)',
+    tptSub: 'สูตรยาป้องกัน: 3HP (สัปดาห์ละครั้ง), 1HP (วันละครั้ง 1 เดือน), 4R, 3HR, และ 6-9H (บทที่ 9)',
+
+    // Refs Modal
+    refsTitle: 'แนวทางการควบคุมวัณโรค & บรรณานุกรมอ้างอิง',
+    refsSub: 'แหล่งอ้างอิงหลักจากกองวัณโรค กรมควบคุมโรค กระทรวงสาธารณสุข และกฎหมายโรคติดต่อ พ.ศ. 2558'
+  }
+};
+
+if (typeof module !== 'undefined' && module.exports) {
+  module.exports = { TRANSLATIONS };
+}

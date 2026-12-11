@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TB Regimen Guide</title>
+<meta name="claude:search" content="A bilingual (English and Thai) reference for tuberculosis treatment drugs. Browse 17 medicines as cards, a list or a table, filter by drug class and safety flags, compare up to three side by side, and open guides for drug-resistant regimens, liver injury, dose calculation, missed doses, special groups and preventive therapy. Soft-tinted tiles and chips, light and dark theme, built for phones. Also known as a TB drug formulary or regimen guide.">
+<!-- <bedside-theme> -->
+<script>
+  // Bedside UI: apply the saved/system theme before first paint. Storage key: tb-guide-theme
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem('tb-guide-theme'); } catch (e) {}
+    if (t !== 'light' && t !== 'dark') t = document.documentElement.getAttribute('data-theme');
+    if (t !== 'light' && t !== 'dark') t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    if (t === 'dark') document.documentElement.classList.add('dark');
+  })();
+  // Web fonts: added by script so the request does not block the first paint.
+  (function () {
+    var l = document.createElement('link');
+    l.rel = 'stylesheet';
+    l.href = 'https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700;800&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap';
+    document.head.appendChild(l);
+  })();
+</script>
+<!-- </bedside-theme> -->
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!--__VENDOR__-->
+<style>
+/*__CSS__*/
+</style>
+</head>
+<body>
+<div id="root" class="text-slate-900 antialiased selection:bg-rose-500 selection:text-white"></div>
+<script>
+/*__JS__*/
+</script>
+</body>
+</html>
