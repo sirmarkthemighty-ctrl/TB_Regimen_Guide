@@ -92,19 +92,27 @@ const REFERENCES = [
   },
   {
     key: 'fdalabels',
-    en: 'US FDA prescribing information, read on DailyMed / openFDA on 10 December 2026: moxifloxacin tablets (Major Pharmaceuticals, effective 20 Nov 2026, setid 815d71cf-02de-4190-9bd1-3fdc67ef0f06); ZYVOX (Pharmacia & Upjohn, 25 Nov 2026, 3e5e9975-6f36-42e4-ab46-0e75dda83592); LAMPRENE (Novartis, 17 Aug 2026, 2e07448f-f888-4747-80ab-570c1b621250); SEROMYCIN (Parsolex, 19 Jan 2023, e1e08327-4b90-463e-bb2a-22438cabcef2); SIRTURO (Janssen, 17 Oct 2025, 1534c9ae-4948-4cf4-9f66-222a99db6d0e); meropenem for injection (Fresenius Kabi, 13 Oct 2026, 12714f80-d6e5-4453-b66c-62f57c16ddfc); streptomycin for injection (X-Gen, 21 Jan 2026, abd1f64e-4283-4370-aae8-3666316aa36e).',
-    th: 'เอกสารกำกับยาของ US FDA อ่านจาก DailyMed / openFDA เมื่อ 10 ธันวาคม 2569: moxifloxacin tablets (Major Pharmaceuticals, 20 พ.ย. 2026); ZYVOX (Pharmacia & Upjohn, 25 พ.ย. 2026); LAMPRENE (Novartis, 17 ส.ค. 2026); SEROMYCIN (Parsolex, 19 ม.ค. 2023); SIRTURO (Janssen, 17 ต.ค. 2025); meropenem for injection (Fresenius Kabi, 13 ต.ค. 2026); streptomycin for injection (X-Gen, 21 ม.ค. 2026)',
+    en: 'US FDA prescribing information, read on DailyMed / openFDA on 10 December 2026: moxifloxacin tablets (Major Pharmaceuticals, effective 20 Nov 2026, setid 815d71cf-02de-4190-9bd1-3fdc67ef0f06); ZYVOX (Pharmacia & Upjohn, 25 Nov 2026, 3e5e9975-6f36-42e4-ab46-0e75dda83592); LAMPRENE (Novartis, 17 Aug 2026, 2e07448f-f888-4747-80ab-570c1b621250); SEROMYCIN (Parsolex, 19 Jan 2023, e1e08327-4b90-463e-bb2a-22438cabcef2); SIRTURO (Janssen, 17 Oct 2025, 1534c9ae-4948-4cf4-9f66-222a99db6d0e); meropenem for injection (Fresenius Kabi, 13 Oct 2026, 12714f80-d6e5-4453-b66c-62f57c16ddfc); streptomycin for injection (X-Gen, 21 Jan 2026, abd1f64e-4283-4370-aae8-3666316aa36e). Also read on 13 December 2026: TIVICAY and TIVICAY PD (ViiV, 2 Oct 2026, 63df5af3-b8ac-4e76-9830-2dbb340af922); isoniazid tablets (Marlex, 9 Nov 2026, 312cd403-b211-64ef-e063-6394a90aab88); rifampin capsules (American Health Packaging, 25 Sep 2026, 50f706f9-5003-4e15-bece-85b6213b1f5c); pyrazinamide tablets (ANI, 3 Mar 2026, 262d8829-728c-48db-b89b-88d13b87e684); ethambutol tablets (RemedyRepack, 15 Oct 2026, e0d4a594-d3e0-47b0-9f11-f4dbd4552d5a); levofloxacin tablets (A-S Medication Solutions, 23 Nov 2026, 794d69ae-5e24-49c5-a9ba-096e9128e8ca); amikacin sulfate injection (Sagent, 3 Aug 2026, f260ff2a-76a0-4672-9516-91c344b67890); PRIFTIN (Sanofi-Aventis, 10 Feb 2026, 3a64fb70-b85e-43d9-8bcd-7e893f568ae1); pretomanid tablets (Viatris, 10 Apr 2025, f1906fc9-cb3c-4e13-8a4a-da76100c1bf3).',
+    th: 'เอกสารกำกับยาของ US FDA อ่านจาก DailyMed / openFDA เมื่อ 10 ธันวาคม 2569: moxifloxacin tablets (Major Pharmaceuticals, 20 พ.ย. 2026); ZYVOX (Pharmacia & Upjohn, 25 พ.ย. 2026); LAMPRENE (Novartis, 17 ส.ค. 2026); SEROMYCIN (Parsolex, 19 ม.ค. 2023); SIRTURO (Janssen, 17 ต.ค. 2025); meropenem for injection (Fresenius Kabi, 13 ต.ค. 2026); streptomycin for injection (X-Gen, 21 ม.ค. 2026) และอ่านเพิ่มเมื่อ 13 ธันวาคม 2569: TIVICAY และ TIVICAY PD (ViiV, 2 ต.ค. 2026); isoniazid tablets (Marlex, 9 พ.ย. 2026); rifampin capsules (American Health Packaging, 25 ก.ย. 2026); pyrazinamide tablets (ANI, 3 มี.ค. 2026); ethambutol tablets (RemedyRepack, 15 ต.ค. 2026); levofloxacin tablets (A-S Medication Solutions, 23 พ.ย. 2026); amikacin sulfate injection (Sagent, 3 ส.ค. 2026); PRIFTIN (Sanofi-Aventis, 10 ก.พ. 2026); pretomanid tablets (Viatris, 10 เม.ย. 2025)',
     url: 'https://dailymed.nlm.nih.gov/dailymed/',
-    useEn: 'Liver and pregnancy notes for second-line drugs (label section numbers on each source line). Not part of the Thai guideline.',
-    useTh: 'ข้อมูลเรื่องตับและการตั้งครรภ์ของยาแนวที่สอง (เลขหัวข้อของเอกสารกำกับยาอยู่ในบรรทัดแหล่งอ้างอิง) ไม่ได้อยู่ในแนวทางของไทย'
+    useEn: 'Liver and pregnancy notes for second-line drugs, and the mechanism, administration, monitoring, interactions and adverse effects statements that carry a label name on the source line. Not part of the Thai guideline.',
+    useTh: 'ข้อมูลเรื่องตับและการตั้งครรภ์ของยาแนวที่สอง และข้อความเรื่องกลไกการออกฤทธิ์ การบริหารยา การตรวจติดตาม อันตรกิริยา และอาการไม่พึงประสงค์ที่ระบุชื่อเอกสารกำกับยาในบรรทัดแหล่งอ้างอิง ไม่ได้อยู่ในแนวทางของไทย',
   },
   {
     key: 'deltyba',
     en: 'Deltyba (delamanid) 50 mg film-coated tablets, Summary of Product Characteristics. European Medicines Agency EPAR product information (page last updated 24 November 2026). Sections 4.2 and 4.6.',
     th: 'Deltyba (delamanid) 50 mg film-coated tablets, Summary of Product Characteristics. European Medicines Agency EPAR product information (ปรับปรุงหน้าเว็บ 24 พฤศจิกายน 2026) หัวข้อ 4.2 และ 4.6',
     url: 'https://www.ema.europa.eu/en/medicines/human/EPAR/deltyba',
-    useEn: 'Delamanid in liver impairment and pregnancy. Not part of the Thai guideline.',
-    useTh: 'delamanid ในผู้ป่วยตับบกพร่องและหญิงตั้งครรภ์ ไม่ได้อยู่ในแนวทางของไทย'
+    useEn: 'Delamanid mechanism of action (5.1), administration with food (4.2, 5.2), ECG and electrolyte monitoring (4.4), liver impairment and pregnancy. Not part of the Thai guideline.',
+    useTh: 'กลไกการออกฤทธิ์ของ delamanid (5.1) การรับประทานพร้อมอาหาร (4.2, 5.2) การตรวจ ECG และเกลือแร่ (4.4) ตับบกพร่องและการตั้งครรภ์ ไม่ได้อยู่ในแนวทางของไทย'
+  },
+  {
+    key: 'pretlabel',
+    en: 'Pretomanid tablets, US prescribing information. Viatris Specialty LLC; DailyMed setid f1906fc9-cb3c-4e13-8a4a-da76100c1bf3; label effective 15 November 2024; read 12 December 2026. Sections 8.1, 8.2, 8.6 and 8.7.',
+    th: 'Pretomanid tablets, US prescribing information. Viatris Specialty LLC; DailyMed setid f1906fc9-cb3c-4e13-8a4a-da76100c1bf3; ฉบับมีผล 15 พฤศจิกายน 2024; อ่านเมื่อ 12 ธันวาคม 2569 หัวข้อ 8.1, 8.2, 8.6 และ 8.7',
+    url: 'https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f1906fc9-cb3c-4e13-8a4a-da76100c1bf3',
+    useEn: 'Pretomanid in pregnancy, lactation, kidney and liver disease. Not part of the Thai guideline.',
+    useTh: 'pretomanid ในการตั้งครรภ์ ให้นมบุตร โรคไตและโรคตับ ไม่ได้อยู่ในแนวทางของไทย'
   },
   {
     key: 'holland',
@@ -134,6 +142,8 @@ const NLEM = {
   R: { list: 'b', forms: 'cap, tab, dry syrup, syrup, suspension; HR; 4-FDC 75+150+400+275 mg' },
   Z: { list: 'b', forms: 'tab; 4-FDC 75+150+400+275 mg' },
   E: { list: 'b', forms: 'film-coated tab; 4-FDC 75+150+400+275 mg' },
+  Pa: { list: 'ex', forms: 'tab (only 200 mg)', en: 'MDR-TB and pre-XDR-TB, only as part of a regimen with bedaquiline and linezolid, with or without moxifloxacin.', th: 'ใช้รักษา MDR-TB และ pre-XDR-TB โดยเป็นองค์ประกอบของสูตรยาที่มี bedaquiline + linezolid ซึ่งอาจมีหรือไม่มี moxifloxacin ร่วมด้วย' },
+  FDC4: { list: 'b', forms: 'tab (only 75 + 150 + 400 + 275 mg: isoniazid + rifampicin + pyrazinamide + ethambutol)' },
   RPT: { list: 'b', forms: 'oral form; H + rifapentine', en: 'Latent TB infection and people at high risk, per the Division of Tuberculosis LTBI guideline.', th: 'ใช้สำหรับการรักษาวัณโรคระยะแฝง และผู้ที่มีความเสี่ยงสูงต่อวัณโรคระยะแฝง ตามแนวทางเวชปฏิบัติวัณโรคระยะแฝง ของกองวัณโรค' },
   Am: { list: 's', forms: 'sterile solution', en: DR_TB_EN + ' Also NTM.', th: DR_TB_TH + ' และโรคติดเชื้อ NTM' },
   S: { list: 's', forms: 'sterile powder', en: DR_TB_EN + ' Also NTM.', th: DR_TB_TH + ' และโรคติดเชื้อ NTM' },
@@ -160,14 +170,19 @@ const MAX_DOSE = {
   R: { en: '600 mg/day', th: '600 มก./วัน', src: [T('5.1', '60'), T('7.1', '100')] },
   Z: { en: '2,000 mg/day', th: '2,000 มก./วัน', src: [T('5.1', '60'), T('7.1', '100')] },
   E: { en: '1,200 mg/day', th: '1,200 มก./วัน', src: [T('5.1', '60'), T('7.1', '100')] },
-  Lfx: { en: '750 mg/day (shorter regimen, all weights)', th: '750 มก./วัน (สูตรระยะสั้น ทุกช่วงน้ำหนัก)', src: [T('6.3', '81')] },
-  Mfx: { en: '400 mg/day', th: '400 มก./วัน', src: [T('6.3', '81'), T('7.1', '101')] },
+  Pa: { en: '200 mg/day', th: '200 มก./วัน', src: [{ k: 'S', n: 'pretomanid, dosage', ref: 'mims' }] },
+  FDC4: { en: '5 tablets/day (> 70 kg)', th: '5 เม็ด/วัน (> 70 กก.)', src: [{ k: 'S', n: 'rifampicin + isoniazid + pyrazinamide + ethambutol, dosage', ref: 'mims' }] },
+  Lfx: { en: 'Usual upper dose 1.5 g/day (longer regimen)', th: 'ขนาดสูงสุดตามปกติ 1.5 กรัม/วัน (สูตรระยะยาว)', src: [T('6.6', '84')] },
+  Mfx: { en: '400 mg/day (standard); 800 mg/day (high dose)', th: '400 มก./วัน (ขนาดมาตรฐาน) 800 มก./วัน (ขนาดสูง)', src: [T('6.3', '81'), T('6.6', '84')] },
   Bdq: { en: '400 mg/day for 2 weeks, then 200 mg 3 times a week', th: '400 มก./วัน 2 สัปดาห์ แล้ว 200 มก. สัปดาห์ละ 3 ครั้ง', src: [T('6.3', '81')] },
-  Lzd: { en: '600 mg/day (children)', th: '600 มก./วัน (เด็ก)', src: [T('7.1', '101')] },
+  Lzd: { en: 'Usual upper dose 1.2 g/day', th: 'ขนาดสูงสุดตามปกติ 1.2 กรัม/วัน', src: [T('6.6', '84')] },
   Cfz: { en: '100 mg/day', th: '100 มก./วัน', src: [T('6.3', '81'), T('7.1', '101')] },
-  Cs: { en: '1,000 mg/day (children)', th: '1,000 มก./วัน (เด็ก)', src: [T('7.1', '100')] },
-  Eto: { en: '1,000 mg/day', th: '1,000 มก./วัน', src: [T('6.3', '81'), T('7.1', '101')] },
-  PAS: { en: '10 g/day (children)', th: '10 กรัม/วัน (เด็ก)', src: [T('7.1', '101')] },
+  Cs: { en: 'Usual upper dose 1 g/day', th: 'ขนาดสูงสุดตามปกติ 1 กรัม/วัน', src: [T('6.6', '84')] },
+  Eto: { en: '1,000 mg/day', th: '1,000 มก./วัน', src: [T('6.3', '81'), T('6.6', '84')] },
+  PAS: { en: 'Usual upper dose 12 g/day', th: 'ขนาดสูงสุดตามปกติ 12 กรัม/วัน', src: [T('6.6', '84')] },
+  Dlm: { en: 'Usual upper dose 200 mg/day', th: 'ขนาดสูงสุดตามปกติ 200 มก./วัน', src: [T('6.6', '84')] },
+  Am: { en: 'Usual upper dose 1 g/day', th: 'ขนาดสูงสุดตามปกติ 1 กรัม/วัน', src: [T('6.6', '84')] },
+  S: { en: 'Usual upper dose 1 g/day', th: 'ขนาดสูงสุดตามปกติ 1 กรัม/วัน', src: [T('6.6', '84')] },
   RPT: { en: '900 mg once a week (3HP) or 600 mg/day (1HP)', th: '900 มก. สัปดาห์ละครั้ง (3HP) หรือ 600 มก./วัน (1HP)', src: [T('9.2', '136')] }
 };
 
@@ -249,7 +264,7 @@ const DRUG_SOURCES = {
   },
   Lzd: {
     role: [T('6.1', '77')],
-    adultDose: [T('6.6', '84', NC)],
+    adultDose: [T('6.6', '84')],
     pedDose: [T('7.1', '101')],
     adverse: [T('7.1', '101')],
     interactions: [T('6.7', '87')]
@@ -265,7 +280,7 @@ const DRUG_SOURCES = {
   },
   Cs: {
     role: [T('6.1', '77')],
-    adultDose: [T('6.6', '84', NC)],
+    adultDose: [T('6.6', '84')],
     pedDose: [T('7.1', '100')],
     adverse: [T('7.1', '100')],
     monitoring: [T('6.7', '87', { note: 'vitamin B6; no alcohol', noteTh: 'วิตามินบี 6; งดแอลกอฮอล์' })],
@@ -273,7 +288,7 @@ const DRUG_SOURCES = {
   },
   Dlm: {
     role: [T('6.1', '77'), T('6.5', '83', { note: 'age 3 years and over; 6 months', noteTh: 'อายุ 3 ปีขึ้นไป; 6 เดือน' })],
-    adultDose: [T('6.6', '84', NC)],
+    adultDose: [T('6.6', '84')],
     pedDose: [T('7.1', '101')],
     adverse: [T('7.1', '101')],
     interactions: [T('6.7', '87')]
@@ -287,14 +302,14 @@ const DRUG_SOURCES = {
   },
   Am: {
     role: [T('6.1', '77'), T('6.5', '83', { note: 'age 18 years and over; streptomycin is the alternative', noteTh: 'อายุ 18 ปีขึ้นไป; ใช้ streptomycin แทนได้' })],
-    adultDose: [T('6.6', '84', NC)],
+    adultDose: [T('6.6', '84')],
     hepaticNote: [S('5.2.3', '62', { note: 'named as an interim drug while the liver recovers', noteTh: 'ระบุเป็นยาที่ให้ชั่วคราวระหว่างรอตับฟื้นตัว' })],
     pregnancy: [S('5.4.4', '69', { note: 'aminoglycosides: avoid', noteTh: 'กลุ่ม aminoglycoside: หลีกเลี่ยง' })],
     interactions: [T('6.7', '87')]
   },
   PAS: {
     role: [T('6.1', '77')],
-    adultDose: [T('6.6', '84', NC)],
+    adultDose: [T('6.6', '84')],
     pedDose: [T('7.1', '101')],
     adverse: [T('7.1', '101')]
   },
@@ -306,15 +321,38 @@ const DRUG_SOURCES = {
   },
   S: {
     role: [T('6.1', '77'), T('6.5', '83', { note: 'alternative to amikacin; needs a susceptibility result', noteTh: 'ใช้แทน amikacin; ต้องมีผลทดสอบความไวต่อยา' })],
-    adultDose: [T('6.6', '84', NC)],
+    adultDose: [T('6.6', '84')],
     pregnancy: [S('5.4.4', '69', { note: 'aminoglycosides: avoid', noteTh: 'กลุ่ม aminoglycoside: หลีกเลี่ยง' })]
   },
   Mpm: {
     role: [T('6.1', '77'), T('6.5', '83', { note: 'give with clavulanic acid', noteTh: 'ให้ร่วมกับ clavulanic acid' })],
-    adultDose: [T('6.6', '84', NC)],
+    adultDose: [T('6.6', '84')],
     pedDose: [T('7.1', '101')],
     adverse: [T('7.1', '101')]
   }
+};
+DRUG_SOURCES.FDC4 = {
+  role: [P('60', { note: 'use FDC at the correct weight-based dose', noteTh: 'ใช้ยาเม็ดรวมตามน้ำหนักตัว' }), { k: 'S', n: 'rifampicin + isoniazid + pyrazinamide + ethambutol, dosage', ref: 'mims' }],
+  adultDose: [{ k: 'S', n: 'rifampicin + isoniazid + pyrazinamide + ethambutol, dosage', ref: 'mims' }],
+  pedDose: [{ k: 'S', n: 'rifampicin + isoniazid + pyrazinamide + ethambutol, dosage (adult weights from 30 kg)', ref: 'mims' }],
+  renalDose: [{ k: 'S', n: 'rifampicin + isoniazid + pyrazinamide + ethambutol, renal impairment, contraindications', ref: 'mims' }, T('5.9', '69', { note: 'E and Z 3 times a week below CrCl 30', noteTh: 'E และ Z สัปดาห์ละ 3 ครั้งเมื่อ CrCl < 30' })],
+  hepaticNote: [{ k: 'S', n: 'rifampicin + isoniazid + pyrazinamide + ethambutol, contraindications, special precautions', ref: 'mims' }, S('5.2.3', '61–62')],
+  pregnancy: [{ k: 'S', n: 'rifampicin + isoniazid + pyrazinamide + ethambutol, special precautions', ref: 'mims' }, S('5.4.4', '69')],
+  adminTiming: [{ k: 'S', n: 'rifampicin + isoniazid + pyrazinamide + ethambutol, dosage', ref: 'mims' }],
+  adverse: [{ k: 'S', n: 'rifampicin + isoniazid + pyrazinamide + ethambutol, adverse reactions', ref: 'mims' }],
+  monitoring: [T('5.3', '63'), S('5.2.3', '61–62')]
+};
+DRUG_SOURCES.Pa = {
+  role: [S('6.2.4 (4)', '85–86'), T('6.6', '85', { note: 'footnote g: only in the BPaL package', noteTh: 'เชิงอรรถ g: ใช้เฉพาะในชุดยา BPaL' }), { k: 'S', n: 'pretomanid, indications and dosage', ref: 'mims' }],
+  adultDose: [{ k: 'S', n: 'pretomanid, dosage', ref: 'mims' }],
+  pedDose: [{ k: 'S', n: 'pretomanid, dosage (adult)', ref: 'mims' }],
+  renalDose: [{ k: 'S', n: '8.7', ref: 'pretlabel', note: 'renal impairment' }],
+  hepaticNote: [{ k: 'S', n: '8.6', ref: 'pretlabel', note: 'hepatic impairment' }, { k: 'S', n: 'pretomanid, monitoring parameters', ref: 'mims' }],
+  pregnancy: [{ k: 'S', n: '8.1, 8.2', ref: 'pretlabel', note: 'pregnancy, lactation' }],
+  adminTiming: [{ k: 'S', n: 'pretomanid, administration, food interaction', ref: 'mims' }],
+  adverse: [{ k: 'S', n: 'pretomanid, adverse reactions', ref: 'mims' }],
+  monitoring: [{ k: 'S', n: 'pretomanid, monitoring parameters', ref: 'mims' }],
+  interactions: [{ k: 'S', n: 'pretomanid, drug interactions', ref: 'mims' }]
 };
 const LP_SRC = {
   Mfx: { hepaticNote: [{"k":"S","n":"moxifloxacin 8.7","ref":"fdalabels"}], pregnancy: [{"k":"S","n":"moxifloxacin 8.1","ref":"fdalabels"},{"k":"S","n":"MDR-TB in pregnant women","ref":"atsdr","note":"category C","noteTh":"category C"}] },
@@ -334,10 +372,35 @@ const PRIFTIN_RENAL = [{ k: 'S', n: '12.3', ref: 'priftin', note: 'Renal Impaire
 if (DRUG_SOURCES.RPT) DRUG_SOURCES.RPT.renalDose = PRIFTIN_RENAL; else DRUG_SOURCES.RPT = { renalDose: PRIFTIN_RENAL };
 const ATS_T9 = [{ k: 'T', n: '9', ref: 'atsdr', note: 'reduced renal function column', noteTh: 'คอลัมน์ไตทำงานลดลง' }];
 ['Lfx', 'Mfx', 'Bdq', 'Lzd', 'Cfz', 'Cs', 'Dlm', 'Eto', 'Am', 'S', 'PAS', 'Mpm'].forEach((id) => { if (DRUG_SOURCES[id]) DRUG_SOURCES[id].renalDose = ATS_T9; else DRUG_SOURCES[id] = { renalDose: ATS_T9 }; });
+// Source gaps closed 13 Dec 2026 (labels, EMA SmPC, NTP tables): see patch notes in the changelog.
+const GAP_SRC = {
+  H: { mechanism: [{ k: 'S', n: "isoniazid, clinical pharmacology", ref: 'fdalabels' }], interactions: [{ k: 'S', n: "isoniazid, drug interactions, laboratory tests", ref: 'fdalabels' }, T("5.3", "63")] },
+  R: { mechanism: [{ k: 'S', n: "rifampin, microbiology", ref: 'fdalabels' }] },
+  Z: { mechanism: [{ k: 'S', n: "pyrazinamide, clinical pharmacology", ref: 'fdalabels' }], interactions: [{ k: 'S', n: "pyrazinamide, precautions, laboratory test interactions", ref: 'fdalabels' }] },
+  E: { adminTiming: [{ k: 'S', n: "ethambutol, dosage and administration, drug interactions", ref: 'fdalabels' }], interactions: [{ k: 'S', n: "ethambutol, drug interactions", ref: 'fdalabels' }] },
+  FDC4: { mechanism: [THFDA_SRC], interactions: [{ k: 'S', n: 'rifampicin + isoniazid + pyrazinamide + ethambutol, interactions, contraindications', ref: 'mims' }] },
+  Lfx: { mechanism: [{ k: 'S', n: "levofloxacin tablets 12.1, 12.4", ref: 'fdalabels' }] },
+  Mfx: { mechanism: [{ k: 'S', n: "moxifloxacin 12.4", ref: 'fdalabels' }] },
+  Bdq: { mechanism: [{ k: 'S', n: "SIRTURO 12.3, 12.4", ref: 'fdalabels' }], adminTiming: [{ k: 'S', n: "SIRTURO 2.1, 2.6, 12.3", ref: 'fdalabels' }] },
+  Lzd: { mechanism: [{ k: 'S', n: "ZYVOX 12.4", ref: 'fdalabels' }], adminTiming: [{ k: 'S', n: "ZYVOX patient counseling, drug interactions (tyramine)", ref: 'fdalabels' }], monitoring: [T("6.9", "90–91"), { k: 'S', n: "ZYVOX 5, warnings and precautions", ref: 'fdalabels' }] },
+  Cfz: { mechanism: [{ k: 'S', n: "LAMPRENE 12.1, microbiology", ref: 'fdalabels' }] },
+  Cs: { mechanism: [{ k: 'S', n: "SEROMYCIN clinical pharmacology", ref: 'fdalabels' }], adminTiming: [{ k: 'S', n: "SEROMYCIN dosage and administration, drug interactions", ref: 'fdalabels' }] },
+  Dlm: { mechanism: [{ k: 'S', n: "5.1", ref: 'deltyba' }], adminTiming: [{ k: 'S', n: "4.2, 5.2", ref: 'deltyba' }], monitoring: [{ k: 'S', n: "4.3, 4.4", ref: 'deltyba' }, T("6.7", "87")] },
+  Eto: { interactions: [T("6.7", "88")] },
+  Am: { mechanism: [{ k: 'S', n: "amikacin, microbiology", ref: 'fdalabels' }], adminTiming: [{ k: 'S', n: "amikacin, dosage and administration", ref: 'fdalabels' }], monitoring: [T("6.9", "90–91"), { k: 'S', n: "amikacin, warnings", ref: 'fdalabels' }], adverse: [{ k: 'S', n: "amikacin, warnings, adverse reactions", ref: 'fdalabels' }], pedDose: [T("7.1", "100–102"), { k: 'S', n: "amikacin, dosage and administration", ref: 'fdalabels' }] },
+  PAS: { monitoring: [T("6.7", "88")], interactions: [T("6.7", "88")] },
+  RPT: { mechanism: [{ k: 'S', n: "PRIFTIN 12.4", ref: 'fdalabels' }], adminTiming: [{ k: 'S', n: "PRIFTIN 2.3", ref: 'fdalabels' }], interactions: [{ k: 'S', n: "PRIFTIN 5.6", ref: 'fdalabels' }] },
+  S: { mechanism: [{ k: 'S', n: "streptomycin, microbiology", ref: 'fdalabels' }], adminTiming: [{ k: 'S', n: "streptomycin, dosage and administration", ref: 'fdalabels' }], monitoring: [T("6.9", "90–91"), { k: 'S', n: "streptomycin, warnings", ref: 'fdalabels' }], interactions: [{ k: 'S', n: "streptomycin, warnings, boxed warning", ref: 'fdalabels' }], adverse: [{ k: 'S', n: "streptomycin, warnings, adverse reactions", ref: 'fdalabels' }], pedDose: [T("7.1", "100–102"), { k: 'S', n: "streptomycin, dosage and administration", ref: 'fdalabels' }] },
+  Pa: { mechanism: [{ k: 'S', n: "pretomanid tablets 12.4", ref: 'fdalabels' }] },
+  Mpm: { mechanism: [{ k: 'S', n: "meropenem 12.4", ref: 'fdalabels' }, T("6.6", "84")], adminTiming: [{ k: 'S', n: "meropenem 2.4", ref: 'fdalabels' }, T("6.6", "84")], monitoring: [{ k: 'S', n: "meropenem, dosage in renal impairment, warnings 5.5", ref: 'fdalabels' }], interactions: [{ k: 'S', n: "meropenem 5.5", ref: 'fdalabels' }] },
+};
+Object.keys(GAP_SRC).forEach((id) => { DRUG_SOURCES[id] = Object.assign(DRUG_SOURCES[id] || {}, GAP_SRC[id]); });
 Object.keys(DRUG_SOURCES).forEach((id) => {
   DRUG_SOURCES[id].forms = [THFDA_SRC, MIMS_SRC, ...(NLEM[id] ? NLEM_SRC(NLEM[id].sec || '5.1.9') : [])];
   DRUG_SOURCES[id].brands = [THFDA_SRC, MIMS_SRC];
 });
+DRUG_SOURCES.Pa.forms = [MIMS_SRC, ...NLEM_SRC('5.1.9')];
+DRUG_SOURCES.Pa.brands = [MIMS_SRC, { k: 'S', n: 'no pretomanid or Dovprela record found, 12 Dec 2026', ref: 'thfda' }];
 
 // Per block of the guide windows (id of the Block component). null = the block holds no facts; missing = no source recorded.
 const WINDOW_SOURCES = {
@@ -367,6 +430,13 @@ const WINDOW_SOURCES = {
   'allergy-mdr': [P('81–82')],
   'allergy-gaps': null,
   'calc-input': null,
+  'calc-fdc': [{ k: 'S', n: 'rifampicin + isoniazid + pyrazinamide + ethambutol, dosage', ref: 'mims' }, P('60', { note: 'use FDC at the correct weight-based dose', noteTh: 'ใช้ยาเม็ดรวมตามน้ำหนักตัว' })],
+  'fu-ds-sched': [T('5.3', '63–64')],
+  'fu-ds-visit': [S('5.2.2', '62'), T('5.3', '63')],
+  'fu-ds-decide': [T('5.3', '63'), S('5.5.2', '70')],
+  'fu-outcomes': [S('5.5', '70')],
+  'fu-sr-sched': [T('6.8', '89'), S('6.4', '89')],
+  'fu-lr-sched': [T('6.9', '90–91', { nc: true, note: 'columns read from the PDF text layout', noteTh: 'อ่านคอลัมน์จากตำแหน่งข้อความในไฟล์ PDF' })],
   'calc-single': [T('5.1', '60'), T('7.1', '100', { note: 'children', noteTh: 'เด็ก' })],
   'calc-mdr': [T('6.3', '81')],
   'calc-hr': [T('5.1', '60'), T('6.3', '81', { note: 'FQ dose', noteTh: 'ขนาด FQ' })],
@@ -381,13 +451,15 @@ const WINDOW_SOURCES = {
   'missed-intensive': [C('5.1', '65')],
   'missed-cont': [C('5.1', '65')],
   'missed-notes': [S('5.2.4', '65')],
-  'sp-renal': [T('5.9', '69')],
+  'sp-renal': [T('5.9', '69'), S('5.4.2', '69')],
   'sp-liver': [S('5.4.3', '69')],
   'sp-preg': [S('5.4.4', '69')],
-  'sp-hiv-art': [T('5.7', '68')],
-  'sp-hiv-ddi': [T('5.8', '68')],
-  'sp-hiv-iris': [P('120–121')],
-  'sp-eptb': [T('5.5', '67'), T('5.6', '67')],
+  'sp-hiv-art': [T('5.7', '68'), S('5.4.1', '68')],
+  'sp-hiv-dur': [T('8.1', '120'), S('8.3', '120')],
+  'sp-hiv-ddi': [T('5.8', '68'), { k: 'S', n: 'TIVICAY, drug interactions (rifampin)', ref: 'fdalabels' }],
+  'sp-hiv-other': [S('5.4.1', '68')],
+  'sp-hiv-iris': [S('8.3', '121')],
+  'sp-eptb': [T('5.5', '67'), T('5.6', '67'), T('5.4', '66')],
   'tpt-regimens': [T('9.2', '136')],
   'tpt-ltfu': [P('138')],
   'refs-main': null,

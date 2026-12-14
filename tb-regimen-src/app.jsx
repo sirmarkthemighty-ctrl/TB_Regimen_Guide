@@ -91,7 +91,7 @@
 })();
 // </tb-dark-extra>
 
-// TB Regimen Guide - Main Application
+// Adult TB Regimen Guide - Main Application
 // Design UI inspired by Bronchodilator Device Guide
 // Conforming to Thailand NTP 2021 Guidelines
 
@@ -166,6 +166,44 @@ const DonateButton = ({ isTh = false, className = '' }) => {
 // </donate>
 
 const changelogData = [
+  {
+    version: "1.3.4",
+    date: "December 13, 2026",
+    dateTh: "13 ธันวาคม 2569",
+    features: [
+      "Special populations window checked against the NTP and made bilingual (the kidney, liver, pregnancy, HIV and extrapulmonary tabs were Thai only). HIV: added the length of treatment with HIV (Table 8.1), the full rifampicin and ART lists (Table 5.8), co-trimoxazole and urine LAM, and the IRIS description; protease inhibitors now read 'not recommended' as in the NTP, not 'never'; dolutegravir 50 mg twice a day is sourced to the US label. Extrapulmonary TB: the steroid schedule now follows the NTP (prednisolone 40-60 mg for 2-4 weeks, then 30, 15 and 5 mg), and the notes that the NTP does not support (children's dose, 'steroids for severe disseminated TB', meningitis in 50% of children) were removed",
+      "Source gaps closed with the official documents: mechanism of action for 16 drugs, administration for 9, monitoring for 6, interactions for 9, adverse effects and children's dose for amikacin and streptomycin. Sources: NTP Tables 6.6, 6.7, 6.9, 7.1, US FDA labels on DailyMed and the EMA Deltyba SmPC. Statements the documents do not support were removed or reworded (for example gene names, 'higher potency' claims, warfarin and antacid interactions for isoniazid, the '30-60 minutes before the carbapenem' clavulanate timing, 'contraindicated' for meropenem with valproate, which the label calls generally not recommended). Still without a source: mechanism of ethambutol, ethionamide and PAS; administration of ethionamide and PAS; monitoring of rifapentine"
+    ],
+    featuresTh: [
+      "ตรวจหน้าต่างกลุ่มผู้ป่วยพิเศษกับ NTP และทำให้เป็นสองภาษา (แท็บโรคไต ตับ ตั้งครรภ์ HIV และวัณโรคนอกปอดเดิมเป็นภาษาไทยอย่างเดียว) HIV: เพิ่มระยะเวลารักษาวัณโรคในผู้ติดเชื้อเอชไอวี (ตาราง 8.1) รายการยาต้านเอชไอวีที่ไม่แนะนำและต้องปรับขนาดกับ rifampicin ครบ (ตาราง 5.8) co-trimoxazole และ urine LAM และคำอธิบาย IRIS protease inhibitors เปลี่ยนเป็น \"ไม่แนะนำ\" ตาม NTP แทน \"ห้ามเด็ดขาด\" dolutegravir 50 มก. วันละ 2 ครั้ง อ้างอิงเอกสารกำกับยาของสหรัฐฯ วัณโรคนอกปอด: ตารางการให้ steroid ตาม NTP (prednisolone 40-60 มก. นาน 2-4 สัปดาห์ แล้วลดเป็น 30, 15 และ 5 มก.) และตัดหมายเหตุที่ NTP ไม่รองรับ (ขนาดยาเด็ก การให้ steroid ในวัณโรคแพร่กระจายรุนแรง เยื่อหุ้มสมอง 50% ในเด็ก)",
+      "เติมแหล่งอ้างอิงที่ยังขาดด้วยเอกสารทางการ: กลไกการออกฤทธิ์ 16 ยา การบริหารยา 9 ยา การตรวจติดตาม 6 ยา อันตรกิริยา 9 ยา อาการไม่พึงประสงค์และขนาดยาเด็กของ amikacin และ streptomycin แหล่งที่ใช้: NTP ตาราง 6.6, 6.7, 6.9, 7.1 เอกสารกำกับยา US FDA บน DailyMed และ EMA Deltyba SmPC ข้อความที่เอกสารไม่รองรับถูกตัดหรือแก้ให้ตรงกับเอกสาร (เช่น ชื่อยีน คำว่า potency สูงกว่า อันตรกิริยา warfarin และยาลดกรดของ isoniazid เวลาให้ clavulanate 30-60 นาทีก่อน carbapenem และคำว่าห้ามใช้ meropenem กับ valproate ซึ่งเอกสารกำกับยาระบุว่าโดยทั่วไปไม่แนะนำ) ที่ยังไม่มีแหล่งอ้างอิง: กลไกของ ethambutol, ethionamide และ PAS การบริหารยา ethionamide และ PAS และการตรวจติดตาม rifapentine"
+    ]
+  },
+  {
+    version: "1.3.3",
+    date: "December 12, 2026",
+    dateTh: "12 ธันวาคม 2569",
+    features: [
+      "Dose audit against NTP Tables 5.1, 5.9, 6.3 and 6.6 (Table 6.6 read from the page image). Fixed: levofloxacin 1,000 mg from 46 kg and linezolid 30-45 kg (longer regimen), cycloserine, ethionamide, amikacin and PAS by the NTP weight bands, meropenem / imipenem-cilastatin / clavulanate doses; maximum doses for adults replace the children's values for linezolid, cycloserine and PAS; amikacin, streptomycin and delamanid maximum added. Calculator: under 35 kg now dosed by body weight, and the shorter-regimen weight band no longer skips weights like 35.5 or 45.5 kg",
+      "Print treatment plan (Regimens window, adults, DS-TB and Hr-TB): one A4 page with the patient's weight, age, creatinine clearance, daily doses, plain-language advice from NTP Table 5.2 (when to stop and see the doctor, mild effects) and the DS-TB check schedule",
+      "Follow-up & Monitoring guide: what to check and when. DS-TB schedule (NTP Table 5.3, start and months 1-6), the shorter Bdq regimen (Table 6.8, week 1 to 24 months after treatment) and the longer regimen (Table 6.9), what to do at every visit, decision points at month 2 and month 5, and the treatment outcome definitions (section 5.5); Tables 5.3, 6.8 and 6.9 are rotated in the PDF, so their columns were read from the text layout",
+      "New card: pretomanid (Dovprela, 200 mg tablet) in its own BPaL only group: 200 mg once daily for 26 weeks with bedaquiline and linezolid, NLEM ex, monitoring, interactions, kidney, liver and pregnancy notes with sources; the Thai FDA register has no pretomanid or Dovprela record (12 December 2026), and NTP 2021 says pretomanid is used only as part of BPaL",
+      "New card: Forecox-Trac, the 4-drug fixed-dose tablet (R 150 + H 75 + Z 400 + E 275 mg) with its own dose by weight (30-39 kg 2 tablets, 40-54 kg 3, 55-70 kg 4, over 70 kg 5), forms, NLEM b, Thai FDA registration and sources; it is contraindicated below CrCl 30 mL/min and the calculator's kidney box lists it for DS-TB",
+      "The calculator's FDC tablet counts now carry a source (MIMS Thailand product information; NTP 2021 p. 60 advises FDC at the correct weight-based dose)",
+      "Checked the whole MIMS Thailand Anti-TB class (76 entries): only Forecox-Trac (4-drug) and Rifampyzid (3-drug children tablet) combinations are current; Rifafour, Rifater, Rifinah, Rimactazid, Rimcure, Rimstar and Myrin are off-market"
+    ],
+    featuresTh: [
+      "ตรวจสอบขนาดยากับ NTP ตาราง 5.1, 5.9, 6.3 และ 6.6 (อ่านตาราง 6.6 จากภาพหน้ากระดาษ) แก้ไข: levofloxacin 1,000 มก. ตั้งแต่ 46 กก. และ linezolid ที่ 30-45 กก. (สูตรระยะยาว) cycloserine ethionamide amikacin และ PAS ตามช่วงน้ำหนักของ NTP ขนาด meropenem / imipenem-cilastatin / clavulanate ขนาดสูงสุดในผู้ใหญ่แทนค่าของเด็กใน linezolid cycloserine และ PAS เพิ่มขนาดสูงสุดของ amikacin streptomycin และ delamanid ตัวคำนวณ: น้ำหนักต่ำกว่า 35 กก. คำนวณตามน้ำหนักตัว และช่วงน้ำหนักสูตรระยะสั้นไม่ข้ามน้ำหนัก เช่น 35.5 หรือ 45.5 กก.",
+      "พิมพ์แผนการรักษา (หน้าต่างสูตรยา ผู้ใหญ่ DS-TB และ Hr-TB): กระดาษ A4 หนึ่งหน้า มีน้ำหนัก อายุ CrCl ขนาดยาต่อวัน คำแนะนำผู้ป่วยจากตาราง 5.2 ของ NTP (เมื่อใดต้องหยุดยาและพบแพทย์ อาการไม่รุนแรง) และตารางตรวจของ DS-TB",
+      "คู่มือการติดตามผลการรักษา: ตรวจอะไรและเมื่อใด ตาราง DS-TB (ตาราง 5.3 ก่อนรักษาถึงเดือนที่ 6) สูตรระยะสั้น Bdq (ตาราง 6.8 สัปดาห์ที่ 1 ถึง 24 เดือนหลังรักษา) และสูตรระยะยาว (ตาราง 6.9) สิ่งที่ต้องทำทุกครั้งที่มาพบ จุดตัดสินใจที่เดือนที่ 2 และ 5 และนิยามผลการรักษา (หัวข้อ 5.5) ตาราง 5.3, 6.8 และ 6.9 ในไฟล์ PDF หมุนด้านข้าง จึงอ่านคอลัมน์จากตำแหน่งข้อความ",
+      "การ์ดใหม่: pretomanid (Dovprela เม็ด 200 มก.) ในกลุ่มเฉพาะสูตร BPaL: 200 มก. วันละครั้ง นาน 26 สัปดาห์ ร่วมกับ bedaquiline และ linezolid บัญชียาหลัก ex การติดตาม ปฏิกิริยาระหว่างยา ข้อมูลโรคไต โรคตับ และการตั้งครรภ์ พร้อมแหล่งอ้างอิง ไม่พบทะเบียน pretomanid หรือ Dovprela ในระบบค้นหาของ อย. (12 ธันวาคม 2569) และ NTP 2021 ระบุว่าใช้เฉพาะเป็นส่วนหนึ่งของ BPaL",
+      "การ์ดใหม่: Forecox-Trac ยาเม็ดรวม 4 ชนิด (R 150 + H 75 + Z 400 + E 275 มก.) มีขนาดตามน้ำหนัก (30-39 กก. 2 เม็ด, 40-54 กก. 3 เม็ด, 55-70 กก. 4 เม็ด, มากกว่า 70 กก. 5 เม็ด) รูปแบบยา บัญชียาหลัก b ทะเบียน อย. และแหล่งอ้างอิง ห้ามใช้เมื่อ CrCl ต่ำกว่า 30 มล./นาที และกล่องการทำงานของไตในเครื่องคำนวณแสดงยานี้ในโรค DS-TB",
+      "จำนวนเม็ดยารวม (FDC) ในเครื่องคำนวณมีแหล่งอ้างอิงแล้ว (เอกสารยา MIMS Thailand; NTP 2021 หน้า 60 แนะนำใช้ FDC ตามน้ำหนักตัว)",
+      "ตรวจกลุ่มยาต้านวัณโรคทั้งหมดใน MIMS Thailand (76 รายการ): ยาเม็ดรวมที่ยังมีจำหน่ายคือ Forecox-Trac (4 ชนิด) และ Rifampyzid (3 ชนิด สำหรับเด็ก) ส่วน Rifafour, Rifater, Rifinah, Rimactazid, Rimcure, Rimstar และ Myrin ไม่มีจำหน่ายแล้ว"
+    ],
+    bugs: [],
+    bugsTh: []
+  },
   {
     version: "1.3.2",
     date: "December 11, 2026",
@@ -400,6 +438,7 @@ function App() {
   // Modals State
   const [detailDrug, setDetailDrug] = useState(null);
   const [isRegimenOpen, setIsRegimenOpen] = useState(false);
+  const [isFollowupOpen, setIsFollowupOpen] = useState(false);
   const [isDiliModalOpen, setIsDiliModalOpen] = useState(false);
   const [isMissedModalOpen, setIsMissedModalOpen] = useState(false);
   const [isSpecialModalOpen, setIsSpecialModalOpen] = useState(false);
@@ -425,6 +464,7 @@ function App() {
       else if (isChangelogOpen) setIsChangelogOpen(false);
       else if (isDisclaimerOpen) setIsDisclaimerOpen(false);
       else if (isRegimenOpen) setIsRegimenOpen(false);
+      else if (isFollowupOpen) setIsFollowupOpen(false);
       else if (isDiliModalOpen) setIsDiliModalOpen(false);
       else if (isMissedModalOpen) setIsMissedModalOpen(false);
       else if (isSpecialModalOpen) setIsSpecialModalOpen(false);
@@ -433,7 +473,7 @@ function App() {
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [detailDrug, isLegendOpen, isCompareModalOpen, isChangelogOpen, isDisclaimerOpen, isRegimenOpen, isDiliModalOpen, isMissedModalOpen, isSpecialModalOpen, isTptModalOpen, isAllergyModalOpen]);
+  }, [detailDrug, isLegendOpen, isCompareModalOpen, isChangelogOpen, isDisclaimerOpen, isRegimenOpen, isFollowupOpen, isDiliModalOpen, isMissedModalOpen, isSpecialModalOpen, isTptModalOpen, isAllergyModalOpen]);
 
   // Compare toggling
   const toggleCompare = (drug) => {
@@ -511,7 +551,7 @@ function App() {
         return bQ - aQ;
       }
       // default: group order (FLD -> Group A -> Group B -> Group C -> TPT)
-      const groupRank = { 'FLD': 1, 'Group A': 2, 'Group B': 3, 'Group C': 4, 'TPT': 5 };
+      const groupRank = { 'FLD': 1, 'Group A': 2, 'Group B': 3, 'Group C': 4, 'BPaL': 5, 'TPT': 6 };
       const rankDiff = (groupRank[a.whoGroup] || 99) - (groupRank[b.whoGroup] || 99);
       if (rankDiff !== 0) return rankDiff;
       return a.name.localeCompare(b.name);
@@ -639,6 +679,7 @@ function App() {
           <div className="grid grid-cols-3 gap-1 sm:flex sm:flex-row sm:flex-wrap sm:items-center sm:gap-2 print:hidden w-full mb-2" data-guide-buttons>
             {[
               { id: 'regimen', label: t.guideRegimen, short: t.guideRegimenShort, tone: 'bg-emerald-50 hover:bg-emerald-100 border-emerald-200 text-emerald-700', icon: ShieldCheck, action: () => setIsRegimenOpen(true) },
+              { id: 'followup', label: t.guideFollowup, short: t.guideFollowupShort, tone: 'bg-cyan-50 hover:bg-cyan-100 border-cyan-200 text-cyan-700', icon: CalendarCheck, action: () => setIsFollowupOpen(true) },
               { id: 'dili', label: t.guideDili, short: t.guideDiliShort, tone: 'bg-amber-50 hover:bg-amber-100 border-amber-200 text-amber-700', icon: AlertTriangle, action: () => setIsDiliModalOpen(true) },
               { id: 'allergy', label: t.guideAllergy, short: t.guideAllergyShort, tone: 'bg-pink-50 hover:bg-pink-100 border-pink-200 text-pink-700', icon: Stethoscope, action: () => setIsAllergyModalOpen(true) },
               { id: 'special', label: t.guideSpecial, short: t.guideSpecialShort, tone: 'bg-sky-50 hover:bg-sky-100 border-sky-200 text-sky-700', icon: UserCheck, action: () => setIsSpecialModalOpen(true) },
@@ -957,6 +998,14 @@ function App() {
         />
       )}
 
+      {isFollowupOpen && (
+        <FollowUpModal
+          lang={lang}
+          t={t}
+          onClose={() => setIsFollowupOpen(false)}
+        />
+      )}
+
       {/* 5. DILI & Re-challenge Calculator Modal */}
       {isDiliModalOpen && (
         <DiliModal
@@ -1030,14 +1079,16 @@ const WHO_STYLE = {
   'Group A': 'bg-rose-100 text-rose-800 border-rose-200',
   'Group B': 'bg-pink-100 text-pink-800 border-pink-200',
   'Group C': 'bg-amber-100 text-amber-800 border-amber-200',
-  'TPT': 'bg-teal-100 text-teal-800 border-teal-200'
+  'TPT': 'bg-teal-100 text-teal-800 border-teal-200',
+  'BPaL': 'bg-slate-200 text-slate-800 border-slate-300'
 };
 const GROUP_FILTERS = [
   { id: 'FLD', key: 'filterFld', off: 'text-blue-700 hover:bg-blue-50' },
   { id: 'Group A', key: 'filterGroupA', off: 'text-rose-700 hover:bg-rose-50' },
   { id: 'Group B', key: 'filterGroupB', off: 'text-pink-700 hover:bg-pink-50' },
   { id: 'Group C', key: 'filterGroupC', off: 'text-amber-700 hover:bg-amber-50' },
-  { id: 'TPT', key: 'filterTpt', off: 'text-teal-700 hover:bg-teal-50' }
+  { id: 'TPT', key: 'filterTpt', off: 'text-teal-700 hover:bg-teal-50' },
+  { id: 'BPaL', key: 'filterBpal', off: 'text-slate-700 hover:bg-slate-100' }
 ];
 const TOX_FILTERS = [
   { tag: 'hepatotoxic', key: 'filterHepato', icon: Droplet, off: 'text-amber-700 hover:bg-amber-50', chip: 'bg-amber-50 text-amber-700 border-amber-200', en: 'Hepatotoxic', th: 'พิษต่อตับ', noteEn: 'Can injure the liver. Check AST / ALT.', noteTh: 'อาจทำลายตับ ตรวจ AST / ALT' },
@@ -1145,8 +1196,8 @@ function LegendModal({ lang, t, onClose }) {
   );
   const chip = (cls, text) => <span className={`text-[10px] font-bold rounded border px-1.5 py-0.5 leading-none whitespace-nowrap ${cls}`}>{text}</span>;
   const groups = th
-    ? { 'FLD': 'ยาแนวที่หนึ่ง สูตรมาตรฐาน 2HRZE/4HR', 'Group A': 'ยาหลักของสูตรวัณโรคดื้อยา: Lfx, Mfx, Bdq, Lzd', 'Group B': 'ยาเสริมในสูตรวัณโรคดื้อยา: Cfz, Cs', 'Group C': 'ยาสำรอง ใช้เมื่อสูตรยังไม่ครบ', 'TPT': 'ยาป้องกันวัณโรคระยะแฝง' }
-    : { 'FLD': 'First-line drugs, standard 2HRZE/4HR', 'Group A': 'Core drugs for drug-resistant TB: Lfx, Mfx, Bdq, Lzd', 'Group B': 'Add-on drugs for drug-resistant TB: Cfz, Cs', 'Group C': 'Reserve drugs, used to complete a regimen', 'TPT': 'TB preventive therapy' };
+    ? { 'FLD': 'ยาแนวที่หนึ่ง สูตรมาตรฐาน 2HRZE/4HR', 'Group A': 'ยาหลักของสูตรวัณโรคดื้อยา: Lfx, Mfx, Bdq, Lzd', 'Group B': 'ยาเสริมในสูตรวัณโรคดื้อยา: Cfz, Cs', 'Group C': 'ยาสำรอง ใช้เมื่อสูตรยังไม่ครบ', 'TPT': 'ยาป้องกันวัณโรคระยะแฝง', 'BPaL': 'Pretomanid: ใช้เฉพาะร่วมกับ bedaquiline และ linezolid (BPaL)' }
+    : { 'FLD': 'First-line drugs, standard 2HRZE/4HR', 'Group A': 'Core drugs for drug-resistant TB: Lfx, Mfx, Bdq, Lzd', 'Group B': 'Add-on drugs for drug-resistant TB: Cfz, Cs', 'Group C': 'Reserve drugs, used to complete a regimen', 'TPT': 'TB preventive therapy', 'BPaL': 'Pretomanid: used only with bedaquiline and linezolid (BPaL)' };
   return (
     <div role="dialog" aria-modal="true" aria-label={t.legendTitle} className="fixed inset-0 bg-slate-900/70 backdrop-blur-sm z-50 flex items-center justify-center p-2 sm:p-4 print:hidden" onClick={(e) => { if (e.target === e.currentTarget) onClose(); }}>
       <div className="bg-white w-full max-w-xl rounded-2xl shadow-2xl flex flex-col max-h-[95vh] animate-in fade-in zoom-in-95 duration-200">
@@ -1376,7 +1427,7 @@ function useShowSources() {
   };
   return [show, toggle];
 }
-const REF_SHORT = { thfda: 'Thai FDA register', fdalabels: 'US FDA label', deltyba: 'Deltyba SmPC (EMA)', priftin: 'FDA label PRIFTIN 2026', atsdr: 'ATS/CDC/ERS/IDSA 2019', cg: 'Cockcroft & Gault 1976', mims: 'MIMS Thailand', nlem: 'NLEM 2569', ntp: 'NTP 2021', phila: 'Philadelphia TB Control Program 1998', waoj: 'Koycu Buhari 2024 (World Allergy Organ J)' };
+const REF_SHORT = { pretlabel: 'FDA label pretomanid', thfda: 'Thai FDA register', fdalabels: 'US FDA label', deltyba: 'Deltyba SmPC (EMA)', priftin: 'FDA label PRIFTIN 2026', atsdr: 'ATS/CDC/ERS/IDSA 2019', cg: 'Cockcroft & Gault 1976', mims: 'MIMS Thailand', nlem: 'NLEM 2569', ntp: 'NTP 2021', phila: 'Philadelphia TB Control Program 1998', waoj: 'Koycu Buhari 2024 (World Allergy Organ J)' };
 function fmtSrcList(items, th) {
   const groups = [];
   items.forEach((it) => {
@@ -1598,7 +1649,17 @@ function DrugMonographModal({ drug, lang, t, onClose, isSelected, onToggleSelect
             <p className="font-extrabold text-slate-800 text-sm mb-2">
               {lang === 'th' ? drug.adultDoseTh : drug.adultDose}
             </p>
-            {drug.weightBands && (
+            {drug.weightBands && drug.weightBands.rows && (
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 bg-indigo-50/50 p-2.5 rounded-lg border border-indigo-100 text-xs" data-weight-rows>
+                {drug.weightBands.rows.map(([k, v]) => (
+                  <div key={k}>
+                    <span className="text-[10px] font-bold text-slate-600 block">{k}</span>
+                    <span className="font-bold text-indigo-900">{v}</span>
+                  </div>
+                ))}
+              </div>
+            )}
+            {drug.weightBands && !drug.weightBands.rows && (
               <div className="grid grid-cols-3 gap-2 bg-indigo-50/50 p-2.5 rounded-lg border border-indigo-100 text-xs">
                 <div>
                   <span className="text-[10px] font-bold text-slate-600 block">35-49 kg</span>
@@ -2328,6 +2389,164 @@ function MonoResistBody({ kind, lang }) {
   );
 }
 
+// --- Follow-up & monitoring window (NTP 2021 Tables 5.3, 6.8, 6.9; section 5.5) ---
+function ScheduleTable({ plan, th }) {
+  const cols = th ? plan.colsTh : plan.cols;
+  return (
+    <div className="overflow-x-auto rounded-xl border border-slate-200" data-fu-table>
+      <table className="text-left text-xs border-collapse min-w-max">
+        <thead className="bg-slate-100 text-slate-700 font-extrabold">
+          <tr>
+            <th className="p-2 sticky left-0 z-10 bg-slate-100 min-w-[9rem] max-w-[11rem]">{th ? 'การตรวจ' : 'Check'}</th>
+            {cols.map((c, i) => <th key={i} className="p-2 text-center whitespace-nowrap">{c}</th>)}
+          </tr>
+        </thead>
+        <tbody className="divide-y divide-slate-100">
+          {plan.rows.map((r, i) => (
+            <tr key={i}>
+              <td className="p-2 sticky left-0 z-10 bg-white font-semibold text-slate-800 min-w-[9rem] max-w-[11rem]">{th ? r.th : r.en}</td>
+              {r.c.map((v, j) => (
+                <td key={j} className="p-2 text-center">
+                  {v === 'Y' && <span className="inline-block w-2.5 h-2.5 rounded-full bg-indigo-600" role="img" aria-label={th ? 'ตรวจ' : 'yes'} />}
+                  {v && v !== 'Y' && <span className="inline-flex items-center justify-center w-4 h-4 rounded-full border-2 border-amber-500 text-[9px] font-bold text-amber-800" role="img" aria-label={(th ? 'ตามเงื่อนไขข้อ ' : 'only if, note ') + v}>{v}</span>}
+                </td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+function ScheduleLegend({ th }) {
+  return (
+    <p className="text-[11px] text-slate-600 flex flex-wrap items-center gap-x-3 gap-y-1">
+      <span className="inline-flex items-center gap-1"><span className="inline-block w-2.5 h-2.5 rounded-full bg-indigo-600" />{th ? 'ตรวจทุกครั้ง' : 'every time'}</span>
+      <span className="inline-flex items-center gap-1"><span className="inline-flex items-center justify-center w-4 h-4 rounded-full border-2 border-amber-500 text-[9px] font-bold text-amber-800">1</span>{th ? 'ตรวจเฉพาะกรณีตามหมายเหตุข้อนั้น' : 'only in the case of that note'}</span>
+    </p>
+  );
+}
+function FollowUpModal({ lang, t, onClose }) {
+  const th = lang === 'th';
+  const [kind, setKind] = useState(() => { try { return localStorage.getItem('tb-followup-kind') || 'ds'; } catch (e) { return 'ds'; } });
+  const pick = (k) => { setKind(k); try { localStorage.setItem('tb-followup-kind', k); } catch (e) {} };
+  const opts = [
+    { id: 'ds', short: 'DS-TB', label: t.guideDstb, on: 'bg-emerald-700 border-emerald-700 text-white' },
+    { id: 'shorter', short: th ? 'ดื้อยา ระยะสั้น' : 'DR short', label: th ? 'วัณโรคดื้อยา สูตรระยะสั้น (Bdq)' : 'Drug-resistant: shorter regimen', on: 'bg-rose-700 border-rose-700 text-white' },
+    { id: 'longer', short: th ? 'ดื้อยา ระยะยาว' : 'DR long', label: th ? 'วัณโรคดื้อยา สูตรระยะยาว' : 'Drug-resistant: longer regimen', on: 'bg-violet-700 border-violet-700 text-white' }
+  ];
+  const D = FOLLOWUP_DATA;
+  const notes = (list) => (
+    <ol className="list-decimal pl-5 space-y-1 text-[11px] text-slate-600">
+      {list.map((n, i) => <li key={i}>{th ? n.th : n.en}</li>)}
+    </ol>
+  );
+  return (
+    <div role="dialog" aria-modal="true" className="fixed inset-0 bg-slate-900/70 backdrop-blur-sm z-50 flex items-center justify-center p-2 sm:p-4 print:hidden animate-in fade-in duration-150" onClick={(e) => { if (e.target === e.currentTarget) onClose(); }}>
+      <div className="bg-white w-full max-w-4xl rounded-2xl shadow-2xl flex flex-col max-h-[92vh] overflow-hidden border border-slate-200" data-followup-modal>
+        <div className="p-4 sm:p-5 border-b border-slate-200 bg-cyan-50 flex flex-wrap items-center justify-between gap-2 shrink-0">
+          <div className="flex items-center gap-3 min-w-0 flex-1 basis-48">
+            <div className="hidden sm:block p-2 bg-cyan-100 text-cyan-700 rounded-xl shrink-0"><CalendarCheck className="w-6 h-6" /></div>
+            <div>
+              <h2 className="text-base sm:text-lg font-extrabold text-slate-900 leading-snug">{t.followupTitle}</h2>
+              <p className="text-xs text-slate-600 font-medium">{t.followupSub}</p>
+            </div>
+          </div>
+          <div className="flex items-center gap-1.5 shrink-0 ml-auto">
+            <ModalTools lang={lang} />
+            <button onClick={onClose} aria-label={t.closeBtn} className="p-2 text-slate-500 hover:text-slate-700 hover:bg-slate-200 rounded-full transition-colors cursor-pointer"><X className="w-5 h-5" /></button>
+          </div>
+          <div className="w-full grid grid-cols-3 gap-1.5 p-1 bg-white rounded-xl border border-slate-200" role="group" aria-label={th ? 'เลือกประเภทการรักษา' : 'Choose treatment type'} data-followup-pick>
+            {opts.map(o => (
+              <button key={o.id} onClick={() => pick(o.id)} aria-pressed={kind === o.id} data-fu-kind={o.id} title={o.label}
+                className={`min-w-0 px-2 py-2 rounded-lg border text-xs sm:text-sm font-bold transition-colors cursor-pointer ${kind === o.id ? o.on : 'bg-white border-transparent text-slate-600 hover:bg-slate-100'}`}>
+                <span className="block truncate">{o.short}</span>
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <div className="overflow-y-auto p-4 sm:p-6 space-y-3 text-xs sm:text-sm">
+          {kind === 'ds' && (
+            <>
+              <Block id="fu-ds-sched" tone="emerald" icon={CalendarCheck} defaultOpen title={th ? 'ตารางตรวจเมื่อเริ่มรักษาและติดตาม (วัณโรคไวต่อยา 6 เดือน)' : 'Checks at the start and during treatment (drug-susceptible TB, 6 months)'}>
+                <div className="space-y-2">
+                  <p className="text-[11px] text-slate-600">{th ? 'ด.1-ด.6 = เมื่อสิ้นสุดเดือนที่ 1-6' : 'M1 to M6 = end of month 1 to 6.'}</p>
+                  <ScheduleTable plan={D.ds} th={th} />
+                  <ScheduleLegend th={th} />
+                  {notes(D.ds.notes)}
+                </div>
+              </Block>
+              <Block id="fu-ds-visit" tone="indigo" icon={UserCheck} defaultOpen title={th ? 'ทุกครั้งที่มาพบ' : 'At every visit'}>
+                <ul className="list-disc pl-5 space-y-1.5 text-slate-700">
+                  <li>{th ? 'ประเมินอาการและชั่งน้ำหนักทุกเดือน' : 'Review symptoms and weigh the patient every month.'}</li>
+                  <li>{th ? 'ถามเรื่องการมองเห็นทุกครั้ง (ethambutol) โดยเฉพาะผู้สูงอายุ ผู้ที่มีโรคไตอยู่เดิม หรือได้ ethambutol เกิน 2 เดือน' : 'Ask about vision every time (ethambutol), especially in older patients, kidney disease, or ethambutol for more than 2 months.'}</li>
+                  <li>{th ? 'ถ้ามองเห็นผิดปกติ: ให้ผู้ป่วยหยุดยาทันที ตรวจการมองเห็นและตาบอดสี และปรึกษาจักษุแพทย์' : 'If vision changes: the patient stops ethambutol at once; test vision and colour vision and ask an eye doctor.'}</li>
+                  <li>{th ? 'คลื่นไส้ อาเจียน: เจาะเลือดดู AST/ALT ทุกราย (ดูหน้าต่างตับอักเสบ DILI)' : 'Nausea or vomiting: check AST/ALT in every patient (see the DILI window).'}</li>
+                </ul>
+              </Block>
+              <Block id="fu-ds-decide" tone="amber" icon={AlertTriangle} defaultOpen title={th ? 'จุดตัดสินใจ' : 'Decision points'}>
+                <ul className="list-disc pl-5 space-y-1.5 text-slate-700">
+                  <li>{th ? 'AFB smear ยังบวกเมื่อสิ้นสุดเดือนที่ 2: ส่งตรวจทางอณูชีววิทยา (ถ้าไม่มีผลทดสอบความไวก่อนเริ่มรักษา) และเพาะเชื้อพร้อมทดสอบความไวต่อยา และตรวจ smear ซ้ำเมื่อสิ้นสุดเดือนที่ 3 ดูเกณฑ์ขยายการรักษาเป็น 9 เดือนในหน้าต่างสูตรยา' : 'Smear still positive at the end of month 2: send a molecular test (if no susceptibility result before treatment) and culture with drug susceptibility testing, and repeat the smear at the end of month 3. See the criteria for extending to 9 months in the Regimens window.'}</li>
+                  <li>{th ? 'smear หรือ culture ยังบวกเมื่อสิ้นสุดเดือนที่ 5 หรือหลังจากนั้น: นับเป็นรักษาล้มเหลว ส่งตรวจทางอณูชีววิทยาและเพาะเชื้อพร้อมทดสอบความไวต่อยา' : 'Smear or culture still positive at the end of month 5 or later: this is treatment failure. Send a molecular test and culture with drug susceptibility testing.'}</li>
+                </ul>
+              </Block>
+            </>
+          )}
+          {kind === 'shorter' && (
+            <Block id="fu-sr-sched" tone="rose" icon={CalendarCheck} defaultOpen title={th ? 'ตารางตรวจสูตรระยะสั้นชนิดกินที่มี Bdq (ระยะเข้มข้น 4 เดือน + ต่อเนื่อง 5 เดือน)' : 'Shorter all-oral Bdq regimen (4 + 5 months)'}>
+              <div className="space-y-2">
+                <p className="text-[11px] text-slate-600">{th ? 'ส.1-ส.2 = สัปดาห์ที่ 1-2, ด. = เดือน, +6ด. ถึง +24ด. = หลังสิ้นสุดการรักษา' : 'W = week, M = month, +6m to +24m = months after treatment.'}</p>
+                <ScheduleTable plan={D.shorter} th={th} />
+                <ScheduleLegend th={th} />
+                {notes(D.shorter.notes)}
+                <p className="text-[11px] text-slate-600">{th ? D.shorter.after.th : D.shorter.after.en}</p>
+                <p className="text-[11px] text-slate-600">{th ? 'ก่อนเริ่มรักษา ควรอธิบายการรักษาและอาการไม่พึงประสงค์ที่อาจเกิดขึ้นให้ผู้ป่วยเข้าใจ ก่อนลงนามยินยอมรับการรักษา (informed consent)' : 'Before starting, explain the treatment and its possible side effects, then get informed consent.'}</p>
+              </div>
+            </Block>
+          )}
+          {kind === 'longer' && (
+            <Block id="fu-lr-sched" tone="violet" icon={CalendarCheck} defaultOpen title={th ? 'ตารางตรวจสูตรระยะยาว (18-20 เดือน)' : 'Longer regimen (18-20 months)'}>
+              <div className="space-y-2">
+                <ul className="divide-y divide-slate-100 rounded-xl border border-slate-200 bg-white" data-fu-longer>
+                  {D.longer.rows.map((r, i) => (
+                    <li key={i} className="p-2.5">
+                      <span className="font-extrabold text-slate-800 block">{th ? r.th : r.en}</span>
+                      <span className="text-slate-700">{th ? r.wTh : r.w}</span>
+                    </li>
+                  ))}
+                </ul>
+                <p className="text-[11px] text-slate-600">{th ? 'Individualized longer regimen: ปรึกษาคณะผู้เชี่ยวชาญวัณโรคดื้อยาระดับเขตก่อนเริ่มรักษา' : 'Individualized longer regimen: talk to the regional drug-resistant TB expert panel before starting.'}</p>
+              </div>
+            </Block>
+          )}
+          <Block id="fu-outcomes" tone="slate" icon={BookOpen} title={th ? 'ผลการรักษาวัณโรคไวต่อยา (NTP 2021 หัวข้อ 5.5)' : 'Treatment outcomes, drug-susceptible TB (NTP 2021 section 5.5)'}>
+            <div className="space-y-3" data-fu-outcomes>
+              <div>
+                <span className="font-extrabold text-slate-800 block mb-1">{th ? 'เมื่อสิ้นสุดระยะเข้มข้น (ผู้ป่วย AFB บวกก่อนรักษา สูตรผู้ป่วยใหม่: สิ้นสุดเดือนที่ 2)' : 'End of the intensive phase (smear-positive at the start, new-patient regimen: end of month 2)'}</span>
+                <ul className="list-disc pl-5 space-y-1 text-slate-700">{D.outcomes.intensive.map((o, i) => <li key={i}>{th ? o.th : o.en}</li>)}</ul>
+              </div>
+              <div>
+                <span className="font-extrabold text-slate-800 block mb-1">{th ? 'ผลการรักษาสุดท้าย (final outcome)' : 'Final outcome'}</span>
+                <dl className="space-y-1.5">
+                  {D.outcomes.final.map((o, i) => (
+                    <div key={i}><dt className="font-bold text-indigo-700">{th ? o.kTh : o.k}</dt><dd className="text-slate-700">{th ? o.th : o.en}</dd></div>
+                  ))}
+                </dl>
+                <p className="font-bold text-slate-800 mt-2">{th ? D.outcomes.success.th : D.outcomes.success.en}</p>
+              </div>
+            </div>
+          </Block>
+        </div>
+
+        <div className="p-4 border-t border-slate-200 bg-slate-50 flex justify-end">
+          <button onClick={onClose} className="px-5 py-2 bg-slate-800 hover:bg-slate-900 text-white rounded-xl text-xs font-bold cursor-pointer">{t.closeBtn}</button>
+        </div>
+      </div>
+    </div>
+  );
+}
+
 // --- 4. DstbModal (สูตรมาตรฐาน 2HRZE/4HR) ---
 function DstbModal({ lang, t, onClose, embedded }) {
   const data = REGIMENS_DATA.dstb;
@@ -2593,6 +2812,40 @@ function DiliModal({ lang, t, onClose }) {
 }
 
 // --- 6. CalculatorModal (เครื่องคำนวณขนาดยาตามน้ำหนัก & FDC) ---
+// --- Printable treatment plan (adult DS-TB / Hr-TB): opens one A4 page and prints it ---
+function buildPlanHtml(p, th) {
+  const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const T2 = (en, thx) => esc(th ? thx : en);
+  const rows = p.rows.map(r => '<tr><td>' + esc(r[0]) + '</td><td class="n">' + esc(r[1]) + '</td><td>' + esc(r[2]) + '</td></tr>').join('');
+  const list = (arr) => '<ul>' + arr.map(x => '<li>' + esc(th ? x.th : x.en) + '</li>').join('') + '</ul>';
+  const fd = FOLLOWUP_DATA.ds;
+  const cols = th ? fd.colsTh : fd.cols;
+  const fu = '<table class="fu"><tr><th></th>' + cols.map(c => '<th>' + esc(c) + '</th>').join('') + '</tr>' +
+    fd.rows.map(r => '<tr><td class="l">' + esc(th ? r.th : r.en) + '</td>' + r.c.map(v => '<td>' + (v === 'Y' ? '&#9679;' : esc(v)) + '</td>').join('') + '</tr>').join('') + '</table>';
+  const css = 'body{font-family:system-ui,"Segoe UI",Tahoma,sans-serif;color:#111;margin:0;padding:14mm;font-size:12px;line-height:1.4}h1{font-size:18px;margin:0 0 2px}h2{font-size:13px;margin:14px 0 4px;border-bottom:1px solid #999;padding-bottom:2px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #999;padding:3px 5px;text-align:left;vertical-align:top}th{background:#eee}.n{font-weight:700;white-space:nowrap}.fu td,.fu th{text-align:center;font-size:10px;padding:2px 3px}.fu td.l{text-align:left}ul{margin:2px 0;padding-left:18px}.meta{color:#333}.src{font-size:10px;color:#444;margin-top:12px}@page{size:A4;margin:0}';
+  return '<!doctype html><html lang="' + (th ? 'th' : 'en') + '"><head><meta charset="utf-8"><title>' + T2('TB treatment plan', 'แผนการรักษาวัณโรค') + '</title><style>' + css + '</style></head><body>' +
+    '<h1>' + T2('TB treatment plan', 'แผนการรักษาวัณโรค') + ': ' + esc(p.regimen) + '</h1>' +
+    '<div class="meta">' + T2('Weight', 'น้ำหนัก') + ' ' + esc(p.wt) + ' kg · ' + T2('Age', 'อายุ') + ' ' + esc(p.age) + ' · ' + esc(p.sexLine) + (p.crcl ? ' · CrCl ' + esc(p.crcl) : '') + ' · ' + esc(p.date) + '</div>' +
+    '<h2>' + T2('Daily doses', 'ขนาดยาต่อวัน') + '</h2><table><tr><th>' + T2('Medicine', 'ยา') + '</th><th>' + T2('Dose', 'ขนาด') + '</th><th>' + T2('Note', 'หมายเหตุ') + '</th></tr>' + rows + '</table>' +
+    (p.renalNote ? '<p><b>' + esc(p.renalNote) + '</b></p>' : '') +
+    '<h2>' + T2('Advice for the patient', 'คำแนะนำสำหรับผู้ป่วย') + '</h2>' + list(PLAN_ADVICE.general) +
+    '<b>' + T2('Stop and see the doctor', 'หยุดยาและพบแพทย์เมื่อ') + '</b>' + list(PLAN_ADVICE.stop) +
+    '<b>' + T2('Mild effects (can usually keep taking the medicines)', 'อาการไม่รุนแรง (มักกินยาต่อได้)') + '</b>' + list(PLAN_ADVICE.mild) +
+    '<h2>' + T2('Checks during treatment', 'การตรวจระหว่างการรักษา') + '</h2>' + (p.ds ? fu : '<p>' + T2('Follow the schedule chosen by the doctor.', 'ตามตารางที่แพทย์กำหนด') + '</p>') +
+    '<div class="src">' + T2('Source: National Tuberculosis Control Programme Guideline, Thailand 2021 (Tables 5.1, 5.2, 5.3, 5.9). This page is a reference aid and does not replace the doctor\'s judgement.', 'แหล่งอ้างอิง: แนวทางการควบคุมวัณโรคประเทศไทย พ.ศ. 2564 (ตาราง 5.1, 5.2, 5.3, 5.9) เอกสารนี้เป็นเครื่องช่วยอ้างอิง ไม่แทนการตัดสินใจของแพทย์') + '</div>' +
+    '</body></html>';
+}
+function printPlan(p, th) {
+  const html = buildPlanHtml(p, th);
+  const w = window.open('', '_blank');
+  if (w) { w.document.open(); w.document.write(html); w.document.close(); w.focus(); setTimeout(() => { try { w.print(); } catch (e) {} }, 300); return; }
+  const f = document.createElement('iframe');
+  f.style.cssText = 'position:fixed;width:0;height:0;border:0';
+  f.srcdoc = html;
+  f.onload = () => { try { f.contentWindow.print(); } catch (e) {} setTimeout(() => f.remove(), 2000); };
+  document.body.appendChild(f);
+}
+
 function CalculatorModal({ lang, t, onClose, embedded, fixedRegimen }) {
   const L = (en, th) => (lang === 'th' ? th : en);
   const [weight, setWeight] = useState('50');
@@ -2608,14 +2861,15 @@ function CalculatorModal({ lang, t, onClose, embedded, fixedRegimen }) {
   // Cockcroft-Gault (Nephron 1976;16:31-41): ((140 - age) x weight) / (72 x SCr), x 0.85 for women; adults only
   const scrN = parseFloat(scr);
   const crcl = showRenal && scrN > 0 && ag >= 18 ? ((140 - ag) * wt) / (72 * scrN) * (sex === 'f' ? 0.85 : 1) : null;
-  const RENAL_DRUGS = { dstb: ['H', 'R', 'Z', 'E'], hr: ['R', 'Z', 'E', 'Lfx'], shorterMdr: ['Bdq', 'Lfx', 'Mfx', 'Eto', 'Cfz', 'Z', 'H', 'E'] };
+  const RENAL_DRUGS = { dstb: ['H', 'R', 'Z', 'E', 'FDC4'], hr: ['R', 'Z', 'E', 'Lfx'], shorterMdr: ['Bdq', 'Lfx', 'Mfx', 'Eto', 'Cfz', 'Z', 'H', 'E'] };
 
   // Adult DS-TB Calculation
   const isPediatric = ag < 15;
   const hMg = isPediatric ? Math.min(300, Math.round(wt * 10)) : (wt < 35 ? Math.round(wt * 5) : 300);
-  const rMg = isPediatric ? Math.min(600, Math.round(wt * 15)) : (wt < 50 ? 450 : 600);
-  const zMg = isPediatric ? Math.min(2000, Math.round(wt * 35)) : (wt < 50 ? 1000 : wt <= 69 ? 1500 : 2000);
-  const eMg = isPediatric ? Math.min(1200, Math.round(wt * 20)) : (wt < 50 ? 800 : wt <= 69 ? 1000 : 1200);
+  const under35 = !isPediatric && wt < 35; // NTP Table 5.1 footnote: under 35 kg (or over 70 kg) calculate by body weight
+  const rMg = isPediatric ? Math.min(600, Math.round(wt * 15)) : (under35 ? Math.round(wt * 10 / 10) * 10 : (wt < 50 ? 450 : 600));
+  const zMg = isPediatric ? Math.min(2000, Math.round(wt * 35)) : (under35 ? Math.round(wt * 25 / 10) * 10 : (wt < 50 ? 1000 : wt < 70 ? 1500 : 2000));
+  const eMg = isPediatric ? Math.min(1200, Math.round(wt * 20)) : (under35 ? Math.round(wt * 15 / 10) * 10 : (wt < 50 ? 800 : wt < 70 ? 1000 : 1200));
 
   // 4-FDC Tablets
   let fdc4Tabs = 0;
@@ -2627,14 +2881,14 @@ function CalculatorModal({ lang, t, onClose, embedded, fixedRegimen }) {
     else if (wt > 70) { fdc4Tabs = 5; fdc2Tabs = 5; }
   }
 
-  // Shorter MDR Weight Band
-  let mdrBand = 'w46_55';
-  let mdrBandLabel = '46 - 55 kg';
-  if (wt >= 30 && wt <= 35) { mdrBand = 'w30_35'; mdrBandLabel = '30 - 35 kg'; }
-  else if (wt >= 36 && wt <= 45) { mdrBand = 'w36_45'; mdrBandLabel = '36 - 45 kg'; }
-  else if (wt >= 46 && wt <= 55) { mdrBand = 'w46_55'; mdrBandLabel = '46 - 55 kg'; }
+  // Shorter MDR Weight Band (Table 6.3 bands; no gaps, under 30 kg is not covered)
+  const mdrUnder30 = wt < 30;
+  let mdrBand = 'w30_35', mdrBandLabel = '30 - 35 kg';
+  if (wt >= 36 && wt < 46) { mdrBand = 'w36_45'; mdrBandLabel = '36 - 45 kg'; }
+  else if (wt >= 46 && wt < 56) { mdrBand = 'w46_55'; mdrBandLabel = '46 - 55 kg'; }
   else if (wt >= 56 && wt <= 70) { mdrBand = 'w56_70'; mdrBandLabel = '56 - 70 kg'; }
   else if (wt > 70) { mdrBand = 'w70plus'; mdrBandLabel = '> 70 kg'; }
+  else if (wt > 35) { mdrBand = 'w30_35'; mdrBandLabel = '30 - 35 kg'; }
 
   const body = (
       <>
@@ -2691,6 +2945,25 @@ function CalculatorModal({ lang, t, onClose, embedded, fixedRegimen }) {
             </div>}
           </div>
           </Block>
+
+          {showRenal && (regimen === 'dstb' || regimen === 'hr') && ag >= 18 && (
+            <button type="button" data-print-plan className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-900 text-white text-xs font-bold cursor-pointer"
+              onClick={() => {
+                const dstb = regimen === 'dstb';
+                const rows = dstb
+                  ? [['Isoniazid (H)', hMg + ' mg', L('once daily', 'วันละครั้ง')], ['Rifampicin (R)', rMg + ' mg', L('once daily', 'วันละครั้ง')], ['Pyrazinamide (Z)', zMg + ' mg', L('months 1-2 only', 'เฉพาะ 2 เดือนแรก')], ['Ethambutol (E)', eMg + ' mg', L('months 1-2 only', 'เฉพาะ 2 เดือนแรก')]].concat(fdc4Tabs ? [['4-FDC (Forecox-Trac)', fdc4Tabs + L(' tablets', ' เม็ด'), L('months 1-2', 'เดือนที่ 1-2')], ['2-FDC (RH 150/75)', fdc2Tabs + L(' tablets', ' เม็ด'), L('months 3-6', 'เดือนที่ 3-6')]] : [])
+                  : [['Rifampicin (R)', rMg + ' mg', L('once daily', 'วันละครั้ง')], ['Pyrazinamide (Z)', zMg + ' mg', L('once daily', 'วันละครั้ง')], ['Ethambutol (E)', eMg + ' mg', L('once daily', 'วันละครั้ง')], ['Levofloxacin (Lfx)', '750 mg', L('once daily (omit if FQ-resistant or unknown)', 'วันละครั้ง (ไม่ให้ถ้าดื้อหรือไม่แน่ใจว่าดื้อ FQs)')]];
+                printPlan({
+                  regimen: dstb ? '2HRZE / 4HR' : '6(H)RZE-Lfx', rows, ds: dstb, wt, age: ag,
+                  sexLine: sex === 'f' ? L('Female', 'หญิง') : L('Male', 'ชาย'),
+                  crcl: crcl !== null ? Math.round(crcl) + ' ' + L('mL/min', 'มล./นาที') : '',
+                  renalNote: crcl !== null && crcl < 30 ? L('CrCl below 30 mL/min: doses must be adjusted (NTP Table 5.9).', 'CrCl ต่ำกว่า 30 มล./นาที ต้องปรับขนาดยา (ตาราง 5.9)') : '',
+                  date: new Date().toISOString().slice(0, 10)
+                }, lang === 'th');
+              }}>
+              <CalendarCheck className="w-4 h-4" />{L('Print treatment plan', 'พิมพ์แผนการรักษา')}
+            </button>
+          )}
 
           {/* CrCl and renal dosing for the chosen regimen */}
           {showRenal && (
@@ -2780,6 +3053,11 @@ function CalculatorModal({ lang, t, onClose, embedded, fixedRegimen }) {
                     <span className="text-[10px] text-slate-600">{(eMg / wt).toFixed(1)} mg/kg</span>
                   </div>
                 </div>
+                {(under35 || wt > 70) && (
+                  <p className="text-[11px] text-amber-800 mt-2" data-weight-note>{under35
+                    ? L('Under 35 kg the NTP says to calculate by body weight (Table 5.1 ranges: R 8-12, Z 20-30, E 15-20 mg/kg; H 4-6 mg/kg). Shown here: R 10, Z 25, E 15 mg/kg.', 'น้ำหนักต่ำกว่า 35 กก. NTP ให้คำนวณตามน้ำหนักตัว (ช่วงตาราง 5.1: R 8-12, Z 20-30, E 15-20 มก./กก. H 4-6 มก./กก.) ที่แสดง: R 10, Z 25, E 15 มก./กก.')
+                    : L('Over 70 kg the NTP says to calculate by body weight. The Table 5.1 doses are shown; check the mg/kg against R 8-12, Z 20-30, E 15-20.', 'น้ำหนักมากกว่า 70 กก. NTP ให้คำนวณตามน้ำหนักตัว ที่แสดงคือขนาดตามตาราง 5.1 ควรตรวจ มก./กก. เทียบ R 8-12, Z 20-30, E 15-20')}</p>
+                )}
               </Block>
             </div>
           )}
@@ -2788,17 +3066,17 @@ function CalculatorModal({ lang, t, onClose, embedded, fixedRegimen }) {
           {regimen === 'shorterMdr' && (
             <div className="space-y-3">
               <div className="p-3 bg-rose-50 border border-rose-200 rounded-xl text-xs text-rose-900">
-                <span className="font-bold block">{L('Weight band:', 'ช่วงน้ำหนัก:')} {mdrBandLabel}</span>
+                <span className="font-bold block">{mdrUnder30 ? L('Under 30 kg: Table 6.3 does not cover this weight; follow the schedule for patients under 15 years (Table 7.1).', 'น้ำหนักต่ำกว่า 30 กก.: ตาราง 6.3 ไม่ครอบคลุม ให้ใช้ขนาดตามตารางผู้ป่วยอายุน้อยกว่า 15 ปี (ตาราง 7.1)') : L('Weight band:', 'ช่วงน้ำหนัก:') + ' ' + mdrBandLabel}</span>
                 <span>{L('Daily doses for the shorter all-oral bedaquiline regimen (NTP 2021 Table 6.3):', 'ขนาดยาต่อวันสำหรับสูตรระยะสั้น Bedaquiline รับประทานทั้งหมด (ตาราง 6.3 NTP 2021):')}</span>
               </div>
-              <Block id="calc-mdr" tone="rose" icon={PillIcon} defaultOpen title={lang === 'th' ? 'ขนาดยาสูตรระยะสั้น (ตาราง 6.3)' : 'Shorter regimen doses (Table 6.3)'} className="space-y-2">
+              {!mdrUnder30 && <Block id="calc-mdr" tone="rose" icon={PillIcon} defaultOpen title={lang === 'th' ? 'ขนาดยาสูตรระยะสั้น (ตาราง 6.3)' : 'Shorter regimen doses (Table 6.3)'} className="space-y-2">
                 {REGIMENS_DATA.mdrShorter.weightBandTable.map((row, idx) => (
                   <div key={idx} className="p-2.5 bg-slate-50 rounded-lg border border-slate-200 flex items-center justify-between text-xs">
                     <span className="font-bold text-slate-800">{row.drug}</span>
                     <span className="font-extrabold text-rose-700 font-mono text-sm">{row[mdrBand]}</span>
                   </div>
                 ))}
-              </Block>
+              </Block>}
             </div>
           )}
 
@@ -3063,6 +3341,7 @@ function MissedDoseModal({ lang, t, onClose }) {
 
 // --- 8. SpecialPopModal (ผู้ป่วยกลุ่มพิเศษ: ไต, ตับ, ครรภ์, HIV) ---
 function SpecialPopModal({ lang, t, onClose }) {
+  const L = (en, thx) => (lang === 'th' ? thx : en);
   const [tab, setTab] = useState('renal');
 
   return (
@@ -3125,44 +3404,26 @@ function SpecialPopModal({ lang, t, onClose }) {
           {tab === 'renal' && (
             <div className="space-y-4">
               <div className="p-3 bg-cyan-50 border border-cyan-200 rounded-xl text-cyan-950 text-xs">
-                <strong>เกณฑ์การปรับยา:</strong> ผู้ป่วยที่มีค่า Creatinine Clearance (CrCl) &lt; 30 มล./นาที หรือได้รับการบำบัดทดแทนไต (Hemodialysis)
+                <strong>{L('When to adjust:', 'เกณฑ์การปรับยา:')}</strong> {L('creatinine clearance (CrCl) below 30 mL/min, or on haemodialysis. Calculate CrCl in the Regimens window.', 'ค่า creatinine clearance (CrCl) ต่ำกว่า 30 มล./นาที หรือได้รับการล้างไต (hemodialysis) คำนวณ CrCl ได้ในหน้าต่างสูตรยา')}
               </div>
-              <Block id="sp-renal" tone="cyan" icon={Droplet} defaultOpen title={lang === 'th' ? 'การปรับขนาดยาในผู้ป่วยไตวาย (ตาราง 5.9)' : 'Renal dose adjustment (Table 5.9)'}>
+              <Block id="sp-renal" tone="cyan" icon={Droplet} defaultOpen title={L('Renal dose adjustment, first-line drugs (Table 5.9)', 'การปรับขนาดยาแนวที่หนึ่งในผู้ป่วยโรคไต (ตาราง 5.9)')}>
               <div className="overflow-x-auto rounded-xl border border-slate-200">
                 <table className="w-full text-left text-xs">
                   <thead className="bg-slate-100 text-slate-700 font-extrabold border-b border-slate-200">
                     <tr>
-                      <th className="p-3">ยา (Drug)</th>
-                      <th className="p-3">การปรับยา</th>
-                      <th className="p-3 font-bold text-rose-700">ขนาดยาที่แนะนำ (Recommended Dose)</th>
-                      <th className="p-3">เวลาบริหารยา</th>
+                      <th className="p-3">{L('Drug', 'ยา')}</th>
+                      <th className="p-3">{L('Adjustment', 'การปรับยา')}</th>
+                      <th className="p-3">{L('Recommended dose', 'ขนาดยาที่แนะนำ')}</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100">
-                    <tr>
-                      <td className="p-3 font-bold text-slate-900">Isoniazid (H)</td>
-                      <td className="p-3 text-slate-500">ไม่ต้องปรับ</td>
-                      <td className="p-3 font-bold text-slate-800">300 มก. วันละครั้ง (เหมือนเดิม)</td>
-                      <td className="p-3 text-slate-600">หลังฟอกไตในวันฟอก</td>
-                    </tr>
-                    <tr>
-                      <td className="p-3 font-bold text-slate-900">Rifampicin (R)</td>
-                      <td className="p-3 text-slate-500">ไม่ต้องปรับ</td>
-                      <td className="p-3 font-bold text-slate-800">450 - 600 มก. วันละครั้ง (เหมือนเดิม)</td>
-                      <td className="p-3 text-slate-600">หลังฟอกไตในวันฟอก</td>
-                    </tr>
-                    <tr className="bg-amber-50/50">
-                      <td className="p-3 font-bold text-slate-900">Pyrazinamide (Z)</td>
-                      <td className="p-3 text-amber-700 font-bold">ปรับลดความถี่</td>
-                      <td className="p-3 font-extrabold text-rose-700">20-30 มก./กก. สัปดาห์ละ 3 ครั้ง (NOT daily)</td>
-                      <td className="p-3 text-slate-600">ให้ทันทีหลังฟอกไต</td>
-                    </tr>
-                    <tr className="bg-amber-50/50">
-                      <td className="p-3 font-bold text-slate-900">Ethambutol (E)</td>
-                      <td className="p-3 text-amber-700 font-bold">ปรับลดความถี่</td>
-                      <td className="p-3 font-extrabold text-rose-700">15-20 มก./กก. สัปดาห์ละ 3 ครั้ง (NOT daily)</td>
-                      <td className="p-3 text-slate-600">ให้ทันทีหลังฟอกไต</td>
-                    </tr>
+                    {[['Isoniazid (H)', false, '', L('Same as usual', 'เหมือนเดิม')], ['Rifampicin (R)', false, '', L('Same as usual', 'เหมือนเดิม')], ['Pyrazinamide (Z)', true, '20-30', ''], ['Ethambutol (E)', true, '15-20', '']].map(([n, adj, mg, same]) => (
+                      <tr key={n} className={adj ? 'bg-amber-50/50' : ''}>
+                        <td className="p-3 font-bold text-slate-900">{n}</td>
+                        <td className={adj ? 'p-3 text-amber-700 font-bold' : 'p-3 text-slate-600'}>{adj ? L('Adjust', 'ปรับ') : L('No change', 'ไม่ปรับ')}</td>
+                        <td className={adj ? 'p-3 font-extrabold text-rose-700' : 'p-3 font-bold text-slate-800'}>{adj ? mg + L(' mg/kg, 3 days a week (not daily)', ' มก./กก. สัปดาห์ละ 3 วัน (ไม่ใช่ทุกวัน)') : same}</td>
+                      </tr>
+                    ))}
                   </tbody>
                 </table>
               </div>
@@ -3173,41 +3434,39 @@ function SpecialPopModal({ lang, t, onClose }) {
           {tab === 'liver' && (
             <div className="space-y-4">
               <div className="p-3 bg-amber-50 border border-amber-200 rounded-xl text-amber-950 text-xs">
-                <strong>ข้อพิจารณาโรคตับเรื้อรัง (NTP 2021 หน้า 69):</strong> ผู้ป่วยที่มีอาการแสดงของโรคตับเรื้อรัง และระดับ ALT ในเลือด &gt; 3 เท่าของค่าปกติ ให้พิจารณาสูตรยาดังนี้:
+                <strong>{L('Chronic liver disease (NTP 2021 p. 69):', 'โรคตับเรื้อรัง (NTP 2021 หน้า 69):')}</strong> {L('with signs of chronic liver disease and ALT above 3 times the upper limit of normal, choose a regimen with fewer liver-toxic drugs, depending on how severe the liver disease is.', 'ผู้ที่มีอาการแสดงของโรคตับเรื้อรังและ ALT มากกว่า 3 เท่าของค่าปกติ ควรเลือกสูตรยาที่มีผลต่อตับน้อยลง ขึ้นกับความรุนแรงของโรคตับ')}
               </div>
-              <Block id="sp-liver" tone="amber" icon={PillIcon} defaultOpen title={lang === 'th' ? 'สูตรยาทางเลือกในโรคตับเรื้อรัง' : 'Alternative regimens in chronic liver disease'}>
+              <Block id="sp-liver" tone="amber" icon={PillIcon} defaultOpen title={L('Regimens in chronic liver disease', 'สูตรยาในโรคตับเรื้อรัง')}>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div className="p-4 bg-slate-50 rounded-xl border border-slate-200 space-y-2">
-                  <span className="font-extrabold text-slate-900 block text-sm">1. สูตรยาที่มียาที่มีผลต่อตับ 2 ชนิด</span>
+                  <span className="font-extrabold text-slate-900 block text-sm">{L('1. Regimens with 2 liver-toxic drugs', '1. สูตรยาที่มียาที่มีผลต่อตับ 2 ชนิด')}</span>
                   <div className="space-y-1 font-mono font-bold text-indigo-700">
-                    <p>• 2 HRE / 7 HR</p>
+                    <p>• 2HRE / 7HR</p>
                     <p>• 6-9 RZE</p>
                   </div>
-                  <p className="text-xs text-slate-600">ตัดยาที่ทำลายตับสูงที่สุดตัวใดตัวหนึ่งออก (เช่น ตัด Z หรือตัด H)</p>
                 </div>
-
                 <div className="p-4 bg-slate-50 rounded-xl border border-slate-200 space-y-2">
-                  <span className="font-extrabold text-slate-900 block text-sm">2. สูตรยาที่มียาที่มีผลต่อตับเพียง 1 ชนิด</span>
+                  <span className="font-extrabold text-slate-900 block text-sm">{L('2. Regimens with 1 liver-toxic drug', '2. สูตรยาที่มียาที่มีผลต่อตับ 1 ชนิด')}</span>
                   <div className="space-y-1 font-mono font-bold text-indigo-700">
                     <p>• 2 AmHE / 16 HE</p>
                     <p>• 12-18 HE + Lfx</p>
                   </div>
-                  <p className="text-xs text-slate-600">สำหรับผู้ป่วยโรคตับแข็งรุนแรง โดยใช้ยากลุ่ม FQ และ Aminoglycoside ร่วม</p>
                 </div>
               </div>
+              <p className="text-[11px] text-slate-600 mt-3">{L('Review the patient every week for the first 2-3 weeks and every 2 weeks for the first 2 months. Check the liver blood tests at once if symptoms suggest hepatitis.', 'นัดติดตามอาการทุก 1 สัปดาห์ในช่วง 2-3 สัปดาห์แรก และทุก 2 สัปดาห์ในช่วง 2 เดือนแรก ถ้ามีอาการสงสัยตับอักเสบต้องเจาะเลือดดูการทำงานของตับทันที')}</p>
               </Block>
             </div>
           )}
 
           {tab === 'pregnancy' && (
             <div className="space-y-3">
-              <Block id="sp-preg" tone="teal" icon={UserCheck} defaultOpen title="คำแนะนำในหญิงตั้งครรภ์ & ให้นมบุตร (หน้า 69)">
+              <Block id="sp-preg" tone="teal" icon={UserCheck} defaultOpen title={L('Pregnancy and breastfeeding (NTP 2021 p. 69)', 'หญิงตั้งครรภ์และให้นมบุตร (NTP 2021 หน้า 69)')}>
                 <ul className="list-disc pl-5 space-y-1.5 text-xs text-slate-700">
-                  <li><strong>สูตรยามาตรฐาน 2HRZE/4HR:</strong> สามารถให้ยาได้ตามปกติ คำนวณขนาดยาตามน้ำหนักตัวก่อนตั้งครรภ์</li>
-                  <li><strong>วิตามินบี 6 (Pyridoxine):</strong> ผู้ป่วยที่ได้ยา H ต้องได้รับวิตามินบี 6 ในขนาด 50-100 มก./วัน เพื่อป้องกันพิษต่อระบบประสาททั้งแม่และทารก</li>
-                  <li><strong>การให้นมบุตร:</strong> สามารถให้นมบุตรได้ตามปกติ ยาผ่านน้ำนมน้อยมากจนไม่เป็นอันตรายต่อทารก แต่หากมารดายังเสมหะบวกให้สวมหน้ากากหรือบีบน้ำนมใส่ขวด</li>
-                  <li className="text-rose-700 font-bold">หลีกเลี่ยง Aminoglycosides เด็ดขาด (เกิดพิษต่อหูทารกในครรภ์)</li>
-                  <li className="text-amber-800">หลีกเลี่ยง Fluoroquinolones ยกเว้นจำเป็นใน MDR-TB ภายใต้การปรึกษาผู้เชี่ยวชาญ</li>
+                  <li><strong>{L('Standard regimen:', 'สูตรมาตรฐาน:')}</strong> {L('give as usual. Calculate the dose from the weight before pregnancy.', 'ให้ยาได้ตามปกติ คำนวณขนาดยาตามน้ำหนักก่อนตั้งครรภ์')}</li>
+                  <li><strong>{L('Vitamin B6 (pyridoxine):', 'วิตามินบี 6 (pyridoxine):')}</strong> {L('with isoniazid, consider 50-100 mg a day to prevent nerve effects.', 'ผู้ที่ได้ยา H พิจารณาให้วิตามินบี 6 ขนาด 50-100 มก./วัน เพื่อป้องกันผลต่อระบบประสาท')}</li>
+                  <li><strong>{L('Breastfeeding:', 'การให้นมบุตร:')}</strong> {L('can continue as usual: only a small amount of the drugs reaches the milk, so there is no effect on the baby. If the mother still coughs a lot and the smear is positive, she can express milk into a bottle so the baby does not feed at the breast (spread of TB).', 'ให้นมได้ตามปกติ เพราะมียาในน้ำนมน้อยจึงไม่มีผลต่อเด็ก แต่ต้องระวังการแพร่เชื้อจากมารดาสู่บุตร ถ้ายังไอมากและเสมหะยังเป็นบวก อาจบีบน้ำนมใส่ขวดแล้วให้เด็กดูดจากขวดแทน')}</li>
+                  <li className="text-rose-700 font-bold">{L('Avoid aminoglycosides in pregnancy and breastfeeding (ototoxic to the baby).', 'หลีกเลี่ยงยากลุ่ม aminoglycosides ในหญิงตั้งครรภ์และให้นมบุตร (เป็นพิษต่อหูของทารก)')}</li>
+                  <li className="text-amber-800">{L('Avoid fluoroquinolones in pregnancy and breastfeeding. If they are needed, talk to an expert and decide with the patient and family case by case.', 'หลีกเลี่ยงยากลุ่ม fluoroquinolone ในหญิงตั้งครรภ์และให้นมบุตร ถ้าจำเป็นต้องใช้ให้ปรึกษาผู้เชี่ยวชาญเพื่อพิจารณาร่วมกับผู้ป่วยและญาติเป็นรายๆ ไป')}</li>
                 </ul>
               </Block>
             </div>
@@ -3215,49 +3474,66 @@ function SpecialPopModal({ lang, t, onClose }) {
 
           {tab === 'hiv' && (
             <div className="space-y-3">
-              <h4 className="font-extrabold text-slate-900 text-sm">การรักษาวัณโรคร่วมกับ HIV (บทที่ 8 หน้า 120-121)</h4>
-                <Block id="sp-hiv-art" tone="indigo" icon={InfoIcon} defaultOpen title="ระยะเวลาเริ่มยาต้านไวรัส (ART)" className="text-xs text-indigo-950 font-semibold space-y-1">
-                  <p>• วัณโรคทุกชนิดยกเว้นเยื่อหุ้มสมอง: เริ่ม ART <strong>ภายใน 2 สัปดาห์</strong> (อย่างช้าไม่เกิน 4 สัปดาห์) โดยไม่ต้องคำนึงถึงระดับ CD4</p>
-                  <p>• วัณโรคเยื่อหุ้มสมอง: เริ่ม ART หลังรักษาวัณโรคแล้วอย่างน้อย <strong>4 สัปดาห์</strong> (อย่างช้าไม่เกิน 8 สัปดาห์) เพื่อป้องกันภาวะ IRIS ในสมองที่อาจทำให้เสียชีวิต</p>
-                </Block>
+              <Block id="sp-hiv-art" tone="indigo" icon={InfoIcon} defaultOpen title={L('When to start antiretroviral therapy (ART)', 'ระยะเวลาเริ่มยาต้านเอชไอวี (ART)')} className="text-xs text-indigo-950 space-y-1.5">
+                <p>• {L('Start ART in every person with HIV once they are ready and can tolerate the TB drugs. The timing does not depend on the CD4 count.', 'เริ่มยาต้านเอชไอวีในผู้ติดเชื้อเอชไอวีทุกรายเมื่อพร้อมและทนต่อยาวัณโรคได้ โดยไม่ต้องคำนึงถึงระดับ CD4')}</p>
+                <p>• <strong>{L('All forms of TB except meningitis:', 'วัณโรคทุกชนิดยกเว้นเยื่อหุ้มสมอง:')}</strong> {L('within 2 weeks and no later than 4 weeks.', 'ภายใน 2 สัปดาห์ และอย่างช้าไม่เกิน 4 สัปดาห์')}</p>
+                <p>• <strong>{L('TB meningitis:', 'วัณโรคเยื่อหุ้มสมอง:')}</strong> {L('at least 4 weeks after TB treatment starts and no later than 8 weeks.', 'หลังรักษาวัณโรคแล้วอย่างน้อย 4 สัปดาห์ อย่างช้าไม่เกิน 8 สัปดาห์')}</p>
+                <p>• {L('Pregnant women: start as early as possible.', 'หญิงตั้งครรภ์: เริ่มเร็วที่สุดเท่าที่เป็นไปได้')}</p>
+              </Block>
 
-                <Block id="sp-hiv-ddi" tone="amber" icon={ShieldAlert} title="อันตรกิริยาของ Rifampicin (ตาราง 5.8)" className="text-xs text-amber-950 space-y-1">
-                  <p>• <strong>Dolutegravir (DTG):</strong> ต้องเพิ่มขนาดยาเป็น 2 เท่า (DTG 50 มก. วันละ 2 ครั้ง เช้า-เย็น)</p>
-                  <p>• <strong>Protease Inhibitors (PIs ทุกตัว):</strong> ห้ามให้ร่วมกับ Rifampicin เด็ดขาด!</p>
-                  <p>• <strong>Efavirenz (EFV 600 mg):</strong> สามารถให้ร่วมกับ Rifampicin ได้โดยไม่ต้องปรับขนาดยา</p>
-                </Block>
+              <Block id="sp-hiv-dur" tone="teal" icon={Stethoscope} title={L('Length of TB treatment with HIV (Table 8.1)', 'ระยะเวลารักษาวัณโรคในผู้ติดเชื้อเอชไอวี (ตาราง 8.1)')} className="text-xs text-slate-800 space-y-1.5">
+                <p>• <strong>{L('Usual: 6 months', 'ทั่วไป: 6 เดือน')}</strong> (2HRZE/4HR)</p>
+                <p>• <strong>{L('Slow response: 9 months', 'ตอบสนองช้า: 9 เดือน')}</strong> (2HRZE/7HR) {L('- cavity on the chest X-ray, and smear still positive after 2 months, and the DST is not RR/MDR-TB.', '- มีโพรงฝีในภาพถ่ายรังสีทรวงอก และเสมหะยังเป็นบวกเมื่อรักษาครบ 2 เดือน และผล DST ไม่เป็น RR/MDR-TB')}</p>
+                <p>• <strong>{L('Severe extrapulmonary TB (bone and joint, nervous system): 12 months', 'วัณโรคนอกปอดที่มีอาการรุนแรง (กระดูกและข้อ ระบบประสาท): 12 เดือน')}</strong> (2HRZE/10HR)</p>
+              </Block>
 
-                <Block id="sp-hiv-iris" tone="rose" icon={AlertTriangle} title="ภาวะ TB Paradoxical IRIS" className="text-xs text-rose-950 space-y-1">
-                  <p>ให้รักษาวัณโรคและยาต้านเอชไอวีต่อเนื่อง (ไม่ต้องหยุดยา) ร่วมกับให้ Prednisolone 1 มก./กก./วัน แล้วค่อยๆ ปรับลดขนาดยาทุก 2 สัปดาห์จนหยุดยาได้ใน 4-8 สัปดาห์</p>
-                </Block>
+              <Block id="sp-hiv-ddi" tone="amber" icon={ShieldAlert} title={L('Rifampicin and antiretroviral drugs (Table 5.8)', 'อันตรกิริยาระหว่าง rifampicin กับยาต้านเอชไอวี (ตาราง 5.8)')} className="text-xs text-amber-950 space-y-1.5">
+                <p>• <strong>{L('Not recommended with rifampicin:', 'ไม่แนะนำเมื่อให้ร่วมกับ R:')}</strong> {L('tenofovir alafenamide; nevirapine, etravirine, rilpivirine; all protease inhibitors; elvitegravir.', 'tenofovir alafenamide; nevirapine, etravirine, rilpivirine; protease inhibitors ทุกตัว; elvitegravir')}</p>
+                <p>• <strong>{L('Dose must be adjusted:', 'ต้องปรับขนาดยา:')}</strong> {L('raltegravir, dolutegravir, maraviroc.', 'raltegravir, dolutegravir, maraviroc')}</p>
+                <p>• <strong>{L('Dolutegravir:', 'Dolutegravir:')}</strong> {L('the NTP table does not give the new dose. The US label says 50 mg twice a day with rifampin 600 mg once daily in adults who have not had an integrase inhibitor before.', 'ตารางของ NTP ไม่ระบุขนาดใหม่ เอกสารกำกับยาของสหรัฐฯ ระบุ 50 มก. วันละ 2 ครั้ง เมื่อใช้ร่วมกับ rifampin 600 มก. วันละครั้ง ในผู้ใหญ่ที่ไม่เคยได้ integrase inhibitor มาก่อน')}</p>
+                <p className="text-slate-700">• {L('Efavirenz is in neither list of Table 5.8.', 'Efavirenz ไม่อยู่ในรายการใดของตาราง 5.8')}</p>
+                <p className="text-slate-700">• {L('If the ART drugs cannot be changed, consider a TB regimen without rifampicin (2HRZEQ/10-16HEQ, Q = quinolone), watching for quinolone resistance (NTP section 8.3).', 'ถ้าเปลี่ยนยาต้านเอชไอวีไม่ได้ พิจารณาสูตรวัณโรคที่ไม่มี rifampicin (2HRZEQ/10-16HEQ Q = quinolone) แต่ต้องระวังการดื้อยากลุ่ม quinolone (NTP หัวข้อ 8.3)')}</p>
+              </Block>
+
+              <Block id="sp-hiv-other" tone="slate" icon={InfoIcon} title={L('Other points in people with HIV', 'ข้อควรทราบอื่นในผู้ติดเชื้อเอชไอวี')} className="text-xs text-slate-800 space-y-1.5">
+                <p>• {L('Give co-trimoxazole (CPT), especially if CD4 is below 200 cells/µL, the CD4 is unknown, or ART has not started. It prevents and treats other opportunistic infections and lowers deaths.', 'ให้ co-trimoxazole (CPT) โดยเฉพาะผู้ที่ CD4 < 200 cells/µL หรือไม่ทราบค่า CD4 หรือยังไม่ได้รับยาต้านเอชไอวี เพื่อป้องกันและรักษาการติดเชื้อฉวยโอกาสอื่น และช่วยลดอัตราการเสียชีวิต')}</p>
+                <p>• {L('With symptoms or signs suggesting TB (except CNS or meningeal TB), urine LAM can help. If it is negative, consider rapid or same-day ART while waiting for confirmation of TB. If it is positive, treat TB first and time ART as above.', 'ในผู้ที่มีอาการสงสัยวัณโรค (ยกเว้นวัณโรคระบบประสาทส่วนกลางหรือเยื่อหุ้มสมอง) อาจใช้ urine LAM ช่วยวินิจฉัย ถ้าผลลบให้พิจารณาเริ่มยาต้านเอชไอวีแบบเร่งด่วนหรือภายในวันเดียวกัน ระหว่างรอผลยืนยันวัณโรค ถ้าผลบวกให้รักษาวัณโรคก่อนและเริ่มยาต้านเอชไอวีตามระยะเวลาข้างต้น')}</p>
+              </Block>
+
+              <Block id="sp-hiv-iris" tone="rose" icon={AlertTriangle} title={L('TB paradoxical IRIS (immune reconstitution inflammatory syndrome)', 'ภาวะ TB paradoxical IRIS')} className="text-xs text-rose-950 space-y-1.5">
+                <p>• {L('Seen more with early ART, extrapulmonary TB and a low CD4 before ART. Fever and worsening at the old TB site (for example more cough, or a larger, painful lymph node). It usually starts within weeks of ART and often improves by itself in about 2-4 weeks.', 'พบบ่อยในรายที่เริ่มยาต้านเอชไอวีเร็ว เป็นวัณโรคนอกปอด และ CD4 ต่ำก่อนเริ่มยา อาการคือมีไข้และตำแหน่งเดิมที่เป็นวัณโรคเลวลง เช่น ไอมากขึ้น หรือต่อมน้ำเหลืองโตและเจ็บ ส่วนใหญ่เริ่มหลังเริ่มยาต้านเอชไอวีไม่กี่สัปดาห์ และมักดีขึ้นเองใน 2-4 สัปดาห์')}</p>
+                <p>• {L('First rule out other causes: drug-resistant TB, a new infection or illness, side effects of the TB or ART drugs, ART failure, or not taking the TB drugs.', 'ต้องวินิจฉัยแยกจาก วัณโรคดื้อยา การติดเชื้อหรือการเจ็บป่วยใหม่ ผลข้างเคียงของยาต้านเอชไอวีและยาวัณโรค ความล้มเหลวของยาต้านเอชไอวี หรือการไม่กินยาวัณโรค')}</p>
+                <p>• <strong>{L('Treatment:', 'การรักษา:')}</strong> {L('keep giving the TB drugs and ART without changing them. Give an anti-inflammatory drug (NSAID or systemic corticosteroid) by how severe the inflammation is: prednisolone 1 mg/kg/day, reduced every 2 weeks and stopped within 4-8 weeks.', 'รักษาวัณโรคและยาต้านเอชไอวีต่อเนื่องโดยไม่ปรับชนิดและขนาดยา ให้ยาต้านการอักเสบ (NSAID หรือ systemic corticosteroid) ตามความรุนแรง prednisolone 1 มก./กก./วัน แล้วลดขนาดทุก 2 สัปดาห์จนหยุดยาได้ภายใน 4-8 สัปดาห์')}</p>
+              </Block>
             </div>
           )}
 
           {tab === 'eptb' && (
             <div className="space-y-3">
-              <Block id="sp-eptb" tone="indigo" icon={Stethoscope} defaultOpen title="การรักษาวัณโรคนอกปอด & การให้ Corticosteroid (ตาราง 5.5, 5.6)">
+              <Block id="sp-eptb" tone="indigo" icon={Stethoscope} defaultOpen title={L('Extrapulmonary TB: treatment length and corticosteroids (Tables 5.5, 5.6)', 'วัณโรคนอกปอด: ระยะเวลารักษาและ corticosteroid (ตาราง 5.5, 5.6)')}>
               <div className="overflow-x-auto rounded-xl border border-slate-200">
                 <table className="w-full text-left text-xs">
                   <thead className="bg-slate-100 text-slate-700 font-extrabold border-b border-slate-200">
                     <tr>
-                      <th className="p-3">ตำแหน่ง (Site)</th>
-                      <th className="p-3">ระยะเวลารักษาอย่างน้อย</th>
-                      <th className="p-3">การให้ Corticosteroid</th>
-                      <th className="p-3">หมายเหตุ</th>
+                      <th className="p-3">{L('Site', 'ตำแหน่ง')}</th>
+                      <th className="p-3">{L('Treatment, at least', 'ระยะเวลารักษาอย่างน้อย')}</th>
+                      <th className="p-3">{L('Corticosteroid', 'Corticosteroid')}</th>
+                      <th className="p-3">{L('Notes', 'หมายเหตุ')}</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100">
                     {REGIMENS_DATA.eptbSites.map((site, idx) => (
-                      <tr key={idx} className="hover:bg-slate-50">
-                        <td className="p-3 font-bold text-slate-900">{site.site}</td>
-                        <td className="p-3 font-extrabold text-indigo-700">{site.duration}</td>
-                        <td className="p-3 font-bold text-slate-800">{site.steroids}</td>
-                        <td className="p-3 text-slate-600 font-medium">{site.note}</td>
+                      <tr key={idx} className="hover:bg-slate-50 align-top">
+                        <td className="p-3 font-bold text-slate-900">{L(site.site, site.siteTh)}</td>
+                        <td className="p-3 font-extrabold text-indigo-700">{L(site.duration, site.durationTh)}</td>
+                        <td className="p-3 font-bold text-slate-800">{L(site.steroids, site.steroidsTh)}</td>
+                        <td className="p-3 text-slate-600 font-medium">{L(site.note, site.noteTh) || L('None in the NTP table', 'ไม่มีในตารางของ NTP')}</td>
                       </tr>
                     ))}
                   </tbody>
                 </table>
               </div>
+              <p className="text-[11px] text-slate-600 mt-2">{L(REGIMENS_DATA.eptbSteroidNote.en, REGIMENS_DATA.eptbSteroidNote.th)}</p>
               </Block>
             </div>
           )}

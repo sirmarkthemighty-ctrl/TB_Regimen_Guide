@@ -124,17 +124,134 @@ const REGIMENS_DATA = {
     { code: '6-9H', name: 'Daily Isoniazid', duration: '6 - 9 Months (180-270 Doses)', doseAdult: 'H 300 mg once daily (5 mg/kg)', dosePed: 'H 10 mg/kg/day (7-15 mg/kg, max 300 mg)', expectedDoses: 182, minDoses80: 146, completionWindow: '9 months', pros: 'Traditional regimen; safe in pregnancy and lowest drug interaction with ART.' }
   ],
 
-  eptbSites: [
-    { site: 'Lymph Node TB (วัณโรคต่อมน้ำเหลือง)', duration: '6 Months', steroids: 'Not recommended (ไม่แนะนำ)', note: 'Most common EPTB. Nodes may fluctuate or ulcerate during treatment without indicating failure. Aspiration preferred over incision & drainage.' },
-    { site: 'Pleural TB (วัณโรคเยื่อหุ้มปอด)', duration: '6 Months', steroids: 'Not recommended (ไม่แนะนำ)', note: 'Exudative lymphocytic effusion. High ADA (>40 U/L). Diagnostic thoracentesis; steroids do not improve long-term outcomes.' },
-    { site: 'Pericardial TB (วัณโรคเยื่อหุ้มหัวใจ)', duration: '6 Months', steroids: 'Recommended in select cases (แนะนำบางราย)', note: 'Prednisolone 40-60 mg/d tapering over 6-8 weeks reduces constrictive pericarditis and mortality.' },
-    { site: 'TB Meningitis / Tuberculoma (วัณโรคเยื่อหุ้มสมอง/สมอง)', duration: '> 12 Months', steroids: 'RECOMMENDED IN ALL CASES (แนะนำทุกราย)', note: 'Prednisolone 40-60 mg/day (pediatric 2 mg/kg/day) tapering over 6-8 weeks significantly reduces mortality and neurologic disability! Delay ART to 4-8 weeks to avoid fatal IRIS.' },
-    { site: 'Bone and Joint TB / Potts Spine (วัณโรคกระดูกและข้อ)', duration: '9 - 12 Months', steroids: 'Not recommended (ไม่แนะนำ)', note: 'Surgery reserved for neurologic deficit, spinal instability, or lack of drug response. Radical surgery offers no extra benefit over medical therapy.' },
-    { site: 'Renal / Genitourinary TB (วัณโรคระบบทางเดินปัสสาวะ)', duration: '6 Months', steroids: 'Not recommended (ไม่แนะนำ)', note: 'Sterile pyuria. Nephrectomy only for nonfunctioning poorly functioning kidney with severe pain or hypertension.' },
-    { site: 'Disseminated / Miliary TB (วัณโรคแพร่กระจาย)', duration: 'Based on dominant site', steroids: 'Consider if severe respiratory failure or CNS involvement', note: 'High frequency of concurrent TB meningitis (~50% in children). Lumbar puncture strongly recommended.' }
+  eptbSites: [{"site":"Lymph node TB","siteTh":"วัณโรคต่อมน้ำเหลือง","duration":"6 months","durationTh":"6 เดือน","steroids":"Not recommended","steroidsTh":"ไม่แนะนำ","note":"","noteTh":""},
+    {"site":"Pleural TB","siteTh":"วัณโรคเยื่อหุ้มปอด","duration":"6 months","durationTh":"6 เดือน","steroids":"Not recommended","steroidsTh":"ไม่แนะนำ","note":"Pleural fluid: usually straw-coloured, lymphocytes 50-90%, protein usually above 2.5 g/dL. ADA cut-off 40-45 U/L/min (NTP Table 5.4 and text).","noteTh":"น้ำเยื่อหุ้มปอด: มักสีเหลืองฟาง lymphocyte 50-90% โปรตีนมักมากกว่า 2.5 g/dL ค่าตัดสิน ADA 40-45 U/L/min (NTP ตาราง 5.4 และเนื้อหา)"},
+    {"site":"Pericardial TB","siteTh":"วัณโรคเยื่อหุ้มหัวใจ","duration":"6 months","durationTh":"6 เดือน","steroids":"Recommended in some patients (*)","steroidsTh":"แนะนำบางราย (*)","note":"ADA cut-off 40-45 U/L/min in pericardial fluid.","noteTh":"ค่าตัดสิน ADA ในน้ำเยื่อหุ้มหัวใจ 40-45 U/L/min"},
+    {"site":"TB meningitis and tuberculoma","siteTh":"วัณโรคเยื่อหุ้มสมองอักเสบและวัณโรคสมอง","duration":"More than 12 months","durationTh":"มากกว่า 12 เดือน","steroids":"Recommended in every patient (*)","steroidsTh":"แนะนำทุกราย (*)","note":"Obstructive hydrocephalus: ask a neurosurgeon. With HIV, start ART 4 to 8 weeks after TB treatment (Table 5.7).","noteTh":"ภาวะ obstructive hydrocephalus: ควรปรึกษาศัลยแพทย์ระบบประสาท ในผู้ติดเชื้อเอชไอวีให้เริ่มยาต้านไวรัส 4-8 สัปดาห์หลังเริ่มรักษาวัณโรค (ตาราง 5.7)"},
+    {"site":"Bone and joint TB","siteTh":"วัณโรคของกระดูกและข้อ","duration":"9-12 months","durationTh":"9-12 เดือน","steroids":"Not recommended","steroidsTh":"ไม่แนะนำ","note":"Surgical debridement or radical operation on top of drugs gives no extra benefit. Consider surgery for: no response or ongoing infection; cord compression with persistent or recurrent neurological deficit; spinal instability.","noteTh":"การผ่าตัด debridement หรือ radical operation ร่วมกับยาไม่มีประโยชน์เพิ่มเติม พิจารณาผ่าตัดเมื่อ: ไม่ตอบสนองต่อยาหรือยังมีการติดเชื้อ ลด cord compression ในผู้ที่มี neurological deficit คงอยู่หรือกลับมา หรือกระดูกสันหลังไม่มั่นคง"},
+    {"site":"Urinary tract TB","siteTh":"วัณโรคของระบบทางเดินปัสสาวะ","duration":"6 months","durationTh":"6 เดือน","steroids":"Not recommended","steroidsTh":"ไม่แนะนำ","note":"Consider nephrectomy for a non-functioning or poorly functioning kidney, especially with hypertension or continuous flank pain.","noteTh":"พิจารณา nephrectomy เมื่อไตไม่ทำงานหรือทำงานได้น้อย โดยเฉพาะถ้ามีความดันโลหิตสูงหรือปวดบั้นเอวเรื้อรังต่อเนื่อง"},
+    {"site":"Disseminated TB","siteTh":"วัณโรคชนิดแพร่กระจาย","duration":"Depends on the main organ involved","durationTh":"แล้วแต่อวัยวะเด่น","steroids":"Not listed in the NTP table","steroidsTh":"ไม่มีในตารางของ NTP","note":"","noteTh":""}],
+  eptbSteroidNote: {"en":"* Prednisolone 40-60 mg a day for 2-4 weeks, then 30 mg a day for 2 weeks, then 15 mg a day for 2 weeks, then 5 mg a day for 1-2 weeks. Start in the first week of treatment.","th":"* Prednisolone 40-60 มก. ต่อวัน นาน 2-4 สัปดาห์ แล้วลดเหลือ 30 มก. ต่อวัน นาน 2 สัปดาห์ แล้วลดเหลือ 15 มก. ต่อวัน นาน 2 สัปดาห์ แล้วลดเหลือ 5 มก. ต่อวัน นาน 1-2 สัปดาห์ (เริ่มให้ตั้งแต่สัปดาห์แรกของการรักษา)"}
+};
+
+// Follow-up schedules (NTP 2021). Cell codes: 'Y' = every time; a number = only in the situation of that footnote.
+const FOLLOWUP_DATA = {
+  ds: {
+    cols: ['Before', 'M1', 'M2', 'M3', 'M4', 'M5', 'M6'],
+    colsTh: ['ก่อนรักษา', 'ด.1', 'ด.2', 'ด.3', 'ด.4', 'ด.5', 'ด.6'],
+    rows: [
+      { en: 'Clinical review', th: 'ประเมินอาการทางคลินิก', c: ['Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y'] },
+      { en: 'Weight', th: 'ชั่งน้ำหนัก', c: ['Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y'] },
+      { en: 'AFB smear', th: 'ตรวจเสมหะ AFB smear', c: ['Y', '', 'Y', '1', '', 'Y', 'Y'] },
+      { en: 'Molecular test (diagnosis and drug susceptibility)', th: 'ตรวจทางอณูชีววิทยา (วินิจฉัยและทดสอบความไวต่อยา)', c: ['Y', '', '2', '', '', '3', ''] },
+      { en: 'Culture and phenotypic DST', th: 'เพาะเชื้อและทดสอบความไวต่อยา (phenotypic DST)', c: ['4', '', '3', '', '', '3', ''] },
+      { en: 'Chest X-ray', th: 'ถ่ายภาพรังสีทรวงอก', c: ['Y', '', 'Y', '', '', '', 'Y'] },
+      { en: 'HIV test', th: 'ตรวจ HIV', c: ['Y', '', '', '', '', '', ''] },
+      { en: 'Liver tests (AST, ALT, bilirubin)', th: 'ตรวจการทำงานของตับ', c: ['5', '', '', '', '', '', ''] },
+      { en: 'BUN and creatinine', th: 'ตรวจ BUN และ creatinine', c: ['6', '', '', '', '', '', ''] },
+      { en: 'Vision test', th: 'ตรวจการมองเห็น', c: ['7', '', '', '', '', '', ''] }
+    ],
+    notes: [
+      { en: 'Month 3: only if the smear was positive at the end of month 2.', th: 'เดือนที่ 3: เฉพาะเมื่อ AFB smear เมื่อสิ้นสุดเดือนที่ 2 เป็นบวก' },
+      { en: 'End of month 2: if the smear is positive and there was no drug susceptibility result before treatment.', th: 'สิ้นสุดเดือนที่ 2: ถ้า AFB เป็นบวกและไม่มีผลทดสอบความไวต่อยาก่อนเริ่มรักษา' },
+      { en: 'End of month 2 or month 5: if the smear is positive.', th: 'สิ้นสุดเดือนที่ 2 หรือ 5: ถ้า AFB เป็นบวก' },
+      { en: 'Before treatment: culture as appropriate; if it grows, test drug susceptibility.', th: 'ก่อนเริ่มรักษา: พิจารณาเพาะเชื้อตามความเหมาะสม ถ้าเชื้อขึ้นให้ทดสอบความไวต่อยา' },
+      { en: 'People at risk of hepatitis: over 60 years, regular alcohol, past liver disease or chronic hepatitis virus, HIV, malnutrition, pregnancy. Everyone who drinks alcohol should be told to stop.', th: 'ผู้ที่เสี่ยงตับอักเสบ: อายุมากกว่า 60 ปี ดื่มสุราเป็นประจำ เคยเป็นโรคตับหรือติดเชื้อไวรัสตับอักเสบเรื้อรัง ติดเชื้อเอชไอวี ขาดสารอาหาร ตั้งครรภ์ ผู้ที่ดื่มสุราทุกรายต้องได้รับคำแนะนำให้หยุดสุรา' },
+      { en: 'People with kidney disease or at risk of acute kidney failure (nephrotic syndrome, chronic kidney disease, diabetic nephropathy, older age) or who need an aminoglycoside.', th: 'ผู้ที่มีโรคไตหรือเสี่ยงไตวายเฉียบพลัน (nephrotic syndrome ไตวายเรื้อรัง เบาหวานที่ไตบกพร่อง ผู้สูงอายุ) หรือผู้ที่ต้องใช้ยากลุ่ม aminoglycosides' },
+      { en: 'Older people, or people with an existing eye problem.', th: 'ผู้สูงอายุ หรือผู้ที่มีความผิดปกติของสายตาอยู่เดิม' }
+    ]
+  },
+  shorter: {
+    cols: ['Base', 'W1', 'W2', 'M1', 'M2', 'M3', 'M4', 'M5', 'M6', 'M7', 'M8', 'M9', '+6m', '+12m', '+18m', '+24m'],
+    colsTh: ['เริ่ม', 'ส.1', 'ส.2', 'ด.1', 'ด.2', 'ด.3', 'ด.4', 'ด.5', 'ด.6', 'ด.7', 'ด.8', 'ด.9', '+6ด.', '+12ด.', '+18ด.', '+24ด.'],
+    rows: [
+      { en: 'Informed consent', th: 'ใบ informed consent', c: ['Y', '', '', '', '', '', '', '', '', '', '', '', '', '', '', ''] },
+      { en: 'Weight', th: 'ชั่งน้ำหนัก', c: ['Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y'] },
+      { en: 'Clinical review', th: 'ประเมินลักษณะทางคลินิก', c: ['Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y'] },
+      { en: 'Sputum smear', th: 'ตรวจย้อมเสมหะ', c: ['Y', '', '', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y'] },
+      { en: 'Culture', th: 'เพาะเชื้อ', c: ['Y', '', '', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y'] },
+      { en: 'Drug susceptibility test', th: 'ทดสอบความไวของเชื้อต่อยา', c: ['Y', '', '', '', '', '', '', '', '1', '', '', '', '1', '', '', ''] },
+      { en: 'Chest X-ray', th: 'ถ่ายภาพรังสีทรวงอก', c: ['Y', '', '', '', '', '', 'Y', '', '', '', '', 'Y', 'Y', 'Y', 'Y', 'Y'] },
+      { en: 'CBC, serum creatinine, eGFR', th: 'CBC, Serum Cr, eGFR', c: ['Y', '', '', 'Y', '', '', 'Y', '', '', '', '', '', '', '', '', ''] },
+      { en: 'Electrolytes (K, Mg, Ca): then when indicated', th: 'Electrolytes (K, Mg, Ca): ต่อไปตามข้อบ่งชี้', c: ['Y', '', '', '', '', '', '', '', '', '', '', '', '', '', '', ''] },
+      { en: 'Fasting blood sugar', th: 'FBS', c: ['Y', '', '', '', '', '', '', '', '', '', '', '', '', '', '', ''] },
+      { en: 'TSH: then when indicated', th: 'TSH: ต่อไปตามข้อบ่งชี้', c: ['Y', '', '', '', '', '', '', '', '', '', '', '', '', '', '', ''] },
+      { en: 'Liver tests', th: 'LFTs', c: ['Y', '', '', 'Y', 'Y', 'Y', 'Y', '', '', '', '', '', '', '', '', ''] },
+      { en: 'QTcF (ECG)', th: 'QTcF', c: ['Y', '', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y', 'Y', '', '', '', '', '', '', ''] },
+      { en: 'Pregnancy test', th: 'ทดสอบการตั้งครรภ์', c: ['Y', '', '', '', '', '', '', '', '', '', '', '', '', '', '', ''] },
+      { en: 'HIV test (CD4 if HIV-positive)', th: 'HIV test (CD4 ถ้าติดเชื้อ HIV)', c: ['Y', '', '', '', '', '', '', '', '', '', '', '', '', '', '', ''] },
+      { en: 'Vision test', th: 'ตรวจการมองเห็น', c: ['Y', '', '', '', '', '', '', '', '', '', '', '', '', '', '', ''] }
+    ],
+    notes: [
+      { en: 'If the culture is positive, test susceptibility to isoniazid, fluoroquinolones and the drugs in the shorter regimen.', th: 'ถ้าผลเพาะเชื้อเป็นบวก ให้ส่งทดสอบความไวต่อยา H, FQs และยาที่อยู่ในสูตรระยะสั้น' }
+    ],
+    after: { en: 'Intensive phase 4 months (can be extended by up to 2 months: repeat the month-4 checks every extra month). Continuation phase 5 months. Follow-up 6, 12, 18 and 24 months after treatment (+6m to +24m).', th: 'ระยะเข้มข้น 4 เดือน (ขยายได้อีก 1-2 เดือน ให้ตรวจแบบเดือนที่ 4 ซ้ำทุกเดือนที่เพิ่ม) ระยะต่อเนื่อง 5 เดือน ติดตามหลังสิ้นสุดการรักษาที่ 6, 12, 18 และ 24 เดือน (+6ด. ถึง +24ด.)' }
+  },
+  longer: {
+    rows: [
+      { en: 'Physician review', th: 'การประเมินโดยแพทย์', w: 'Before treatment; weeks 1, 2 and 4; then every month to month 18; and 6, 12, 18 and 24 months after treatment.', wTh: 'ก่อนเริ่มรักษา สัปดาห์ที่ 1, 2 และ 4 จากนั้นทุกเดือนถึงเดือนที่ 18 และหลังสิ้นสุดการรักษาที่ 6, 12, 18 และ 24 เดือน' },
+      { en: 'Adherence check by the supporter', th: 'การประเมินการกินยาโดยพี่เลี้ยง', w: 'Weeks 1 to 4, then every month to month 18.', wTh: 'สัปดาห์ที่ 1-4 จากนั้นทุกเดือนถึงเดือนที่ 18' },
+      { en: 'Weight', th: 'ชั่งน้ำหนัก', w: 'Before treatment, week 4, every month to month 18; and 6, 12, 18 and 24 months after treatment.', wTh: 'ก่อนเริ่มรักษา สัปดาห์ที่ 4 ทุกเดือนถึงเดือนที่ 18 และหลังสิ้นสุดการรักษาที่ 6, 12, 18 และ 24 เดือน' },
+      { en: 'Sputum smear', th: 'ตรวจย้อมเสมหะ', w: 'Before treatment, week 4, every month to month 18. After treatment only if symptoms or an abnormal chest X-ray.', wTh: 'ก่อนเริ่มรักษา สัปดาห์ที่ 4 ทุกเดือนถึงเดือนที่ 18 หลังสิ้นสุดการรักษาตรวจเฉพาะเมื่อมีอาการหรือ CXR ผิดปกติ' },
+      { en: 'Culture', th: 'เพาะเชื้อ', w: 'Before treatment, week 4, months 2 to 8, then every second month (10, 12, 14, 16, 18). After treatment only if symptoms or an abnormal chest X-ray.', wTh: 'ก่อนเริ่มรักษา สัปดาห์ที่ 4 เดือนที่ 2-8 จากนั้นทุก 2 เดือน (10, 12, 14, 16, 18) หลังสิ้นสุดการรักษาตรวจเฉพาะเมื่อมีอาการหรือ CXR ผิดปกติ' },
+      { en: 'Drug susceptibility test', th: 'ทดสอบความไวของเชื้อต่อยา', w: 'Before treatment. Can be sent again if the culture stays positive or turns positive after month 4.', wTh: 'ก่อนเริ่มรักษา ส่งซ้ำได้ถ้าผลเพาะเชื้อยังเป็นบวกหรือกลับเป็นบวกหลังการรักษาเดือนที่ 4' },
+      { en: 'Chest X-ray', th: 'ภาพถ่ายรังสีทรวงอก', w: 'Before treatment, months 3, 6, 12 and 18; and 6, 12, 18 and 24 months after treatment.', wTh: 'ก่อนเริ่มรักษา เดือนที่ 3, 6, 12 และ 18 และหลังสิ้นสุดการรักษาที่ 6, 12, 18 และ 24 เดือน' },
+      { en: 'HIV test, pregnancy test', th: 'HIV test, ตรวจการตั้งครรภ์', w: 'Before treatment.', wTh: 'ก่อนเริ่มรักษา' },
+      { en: 'Liver tests', th: 'LFTs', w: 'Before treatment, week 4, months 2 to 8.', wTh: 'ก่อนเริ่มรักษา สัปดาห์ที่ 4 เดือนที่ 2-8' },
+      { en: 'Vision test', th: 'ตรวจการมองเห็น', w: 'Before treatment; repeat if symptoms, especially with linezolid and ethambutol; consider an eye doctor.', wTh: 'ก่อนเริ่มรักษา ตรวจซ้ำเมื่อมีอาการ โดยเฉพาะรายที่ได้รับ linezolid และ ethambutol ให้พิจารณาส่งจักษุแพทย์' },
+      { en: 'Hearing test (if an injectable is used)', th: 'ตรวจการได้ยิน (ในรายที่ได้รับยาฉีด)', w: 'Before treatment; repeat if symptoms; consider audiometry.', wTh: 'ก่อนเริ่มรักษา ตรวจซ้ำเมื่อมีอาการ ให้พิจารณาส่ง audiometry' },
+      { en: 'CBC', th: 'CBC', w: 'Before treatment, then every month for everyone on linezolid.', wTh: 'ก่อนเริ่มรักษาทุกราย และทุกเดือนในรายที่ได้รับ linezolid' },
+      { en: 'QTcF (ECG)', th: 'QTcF', w: 'Before treatment, weeks 2 and 4, then months 2 to 6.', wTh: 'ก่อนเริ่มรักษา สัปดาห์ที่ 2 และ 4 จากนั้นเดือนที่ 2-6' },
+      { en: 'Electrolytes (K, Mg, Ca)', th: 'Electrolyte (K, Mg, Ca)', w: 'Before treatment and week 2; then when indicated.', wTh: 'ก่อนเริ่มรักษาและสัปดาห์ที่ 2 จากนั้นตรวจเมื่อมีข้อบ่งชี้' },
+      { en: 'Fasting blood sugar', th: 'FBS', w: 'Before treatment.', wTh: 'ก่อนเริ่มรักษา' },
+      { en: 'BUN and creatinine', th: 'BUN/Cr', w: 'Before treatment, weeks 2 and 4; every month if an aminoglycoside, pyrazinamide or ethambutol is used.', wTh: 'ก่อนเริ่มรักษา สัปดาห์ที่ 2 และ 4 และทุกเดือนในรายที่ได้ยาฉีด aminoglycosides, pyrazinamide และ ethambutol' },
+      { en: 'Uric acid (if on pyrazinamide or ethambutol)', th: 'Uric acid (ในรายที่ได้ pyrazinamide และ ethambutol)', w: 'Before treatment.', wTh: 'ก่อนเริ่มรักษา' }
+    ]
+  },
+  outcomes: {
+    intensive: [
+      { en: 'Sputum converted: smear negative at the end of the intensive phase.', th: 'ผลเสมหะเปลี่ยนเป็นลบ (sputum convert) เมื่อสิ้นสุดการรักษาระยะเข้มข้น' },
+      { en: 'Sputum not converted: smear still positive at the end of the intensive phase.', th: 'ผลเสมหะยังเป็นบวก (sputum not convert) เมื่อสิ้นสุดระยะเข้มข้น' },
+      { en: 'Sputum not examined at the end of the intensive phase.', th: 'ไม่มีผลตรวจเสมหะ (sputum not examined) เมื่อสิ้นสุดระยะเข้มข้น' },
+      { en: 'Died: any cause, before or during the intensive phase.', th: 'ตาย (died): ด้วยสาเหตุใดก็ได้ ก่อนเริ่มรักษาหรือในช่วงระยะเข้มข้น' },
+      { en: 'Lost to follow-up: did not start after diagnosis, or missed treatment for more than 2 months in a row.', th: 'ขาดยา (lost to follow-up): ไม่ได้เริ่มรักษาหลังวินิจฉัย หรือขาดยาติดต่อกันนานเกิน 2 เดือน' },
+      { en: 'Transferred out without the end-of-intensive-phase smear result.', th: 'โอนออก (transferred out) โดยไม่ทราบผลเสมหะเมื่อสิ้นสุดระยะเข้มข้น' }
+    ],
+    final: [
+      { k: 'Cured', kTh: 'รักษาหาย (cured)', en: 'Smear positive before treatment, treatment completed, and the smear (or culture) negative in the last month and at least once before that.', th: 'AFB เป็นบวกก่อนเริ่มรักษา รักษาครบกำหนด และ AFB smear (หรือ culture) เป็นลบในเดือนสุดท้ายและก่อนนั้นอย่างน้อย 1 ครั้ง' },
+      { k: 'Treatment completed', kTh: 'รักษาครบ (treatment completed)', en: 'Completed treatment with no evidence of failure and at least one negative sputum result before the end, but no result in the last month.', th: 'รักษาครบกำหนดโดยไม่มีหลักฐานล้มเหลว มีผลเสมหะลบอย่างน้อย 1 ครั้งก่อนสิ้นสุดการรักษา แต่ไม่มีผลเสมหะในเดือนสุดท้าย' },
+      { k: 'Treatment failed', kTh: 'รักษาล้มเหลว (treatment failed)', en: 'Smear or culture positive at the end of month 5 or later.', th: 'สิ่งส่งตรวจ (smear หรือ culture) เป็นบวกเมื่อสิ้นสุดเดือนที่ 5 หรือหลังจากนั้น' },
+      { k: 'Died', kTh: 'ตาย (died)', en: 'Any cause, before or during treatment.', th: 'ตายด้วยสาเหตุใดๆ ก่อนเริ่มการรักษาหรือระหว่างการรักษา' },
+      { k: 'Lost to follow-up', kTh: 'ขาดยา (lost to follow-up)', en: 'Did not start after diagnosis, or started and then missed treatment for 2 months or more in a row.', th: 'ไม่ได้เริ่มรักษาหลังวินิจฉัย หรือเริ่มรักษาแล้วขาดยาตั้งแต่ 2 เดือนติดต่อกันขึ้นไป' },
+      { k: 'Transferred out', kTh: 'โอนออก (transfer out)', en: 'Moved to another facility and the outcome is not known (change it when the final outcome is known).', th: 'โอนไปสถานพยาบาลอื่นและไม่ทราบผลการรักษา (ให้เปลี่ยนผลเมื่อทราบผลสุดท้าย)' },
+      { k: 'Not evaluated', kTh: 'ประเมินผลไม่ได้ (not evaluated)', en: 'No final outcome could be drawn in that reporting period, for example still on treatment.', th: 'ไม่สามารถสรุปผลการรักษาสุดท้ายในรอบการประเมินนั้นได้ เช่น ยังอยู่ระหว่างการรักษา' }
+    ],
+    success: { en: 'Treatment success = cured + treatment completed.', th: 'รักษาสำเร็จ (treatment success) = รักษาหาย (cured) + รักษาครบ (treatment completed)' }
+  }
+};
+
+// Patient advice for the printed plan (NTP 2021 Table 5.2 and section 5.2.2).
+const PLAN_ADVICE = {
+  stop: [
+    { en: 'Yellow eyes or skin, repeated vomiting, or confusion: stop the medicines and see the doctor the same day (possible liver injury).', th: 'ตัวเหลืองตาเหลือง อาเจียนซ้ำ หรือสับสน: หยุดยาและพบแพทย์ภายในวันนั้น (อาจเกิดตับอักเสบ)' },
+    { en: 'Rash over many parts of the body: stop the medicines and see the doctor.', th: 'ผื่นขึ้นหลายตำแหน่ง: หยุดยาและพบแพทย์' },
+    { en: 'Blurred vision or colours look different: stop ethambutol at once and tell the doctor. Tell the doctor about vision at every visit.', th: 'มองเห็นผิดปกติ: หยุด ethambutol ทันทีและแจ้งแพทย์ แจ้งแพทย์เรื่องการมองเห็นทุกครั้งที่มาพบ' },
+    { en: 'Fainting or shock, purple spots on the skin, or very little urine: stop rifampicin and go to hospital.', th: 'หน้ามืดหรือช็อก จุดจ้ำเลือดสีม่วงตามผิวหนัง หรือปัสสาวะน้อยมาก: หยุด rifampicin และไปโรงพยาบาล' }
+  ],
+  mild: [
+    { en: 'Poor appetite, nausea, stomach ache: take the medicines with a small amount of food or at bedtime, swallow slowly with sips of water. Go to hospital if vomiting is forceful or there is bleeding.', th: 'เบื่ออาหาร คลื่นไส้ ปวดท้อง: กินยาพร้อมอาหารปริมาณน้อยหรือกินก่อนนอน กลืนยาช้าๆ และจิบน้ำตาม ถ้าอาเจียนพุ่งหรือมีเลือดออกให้ไปโรงพยาบาล' },
+    { en: 'Orange-red urine (rifampicin): a mild effect; keep taking the medicines.', th: 'ปัสสาวะสีส้มแดง (rifampicin): อาการไม่รุนแรง กินยาต่อได้' },
+    { en: 'Joint pain (pyrazinamide): the doctor can give an anti-inflammatory medicine or paracetamol.', th: 'ปวดข้อ (pyrazinamide): แพทย์ให้ยากลุ่ม NSAID หรือ paracetamol ได้' },
+    { en: 'Burning, tingling or numb hands and feet (isoniazid): tell the doctor; vitamin B6 (pyridoxine) can help.', th: 'แสบ ชา เจ็บปลายมือปลายเท้า (isoniazid): แจ้งแพทย์ ให้ pyridoxine ได้' },
+    { en: 'Sleepiness (isoniazid): take the medicines at bedtime.', th: 'ง่วงนอน (isoniazid): กินยาก่อนนอน' },
+    { en: 'Itching without a rash: antihistamine, keep taking the medicines.', th: 'คันแต่ไม่มีผื่น: กินยาต้านฮีสตามีน กินยาวัณโรคต่อได้' }
+  ],
+  general: [
+    { en: 'Take the medicines every day, at the same time, as the doctor told you.', th: 'กินยาทุกวัน เวลาเดิม ตามที่แพทย์สั่ง' },
+    { en: 'Stop drinking alcohol.', th: 'งดดื่มสุรา' }
   ]
 };
 
 if (typeof module !== 'undefined' && module.exports) {
-  module.exports = { REGIMENS_DATA };
+  module.exports = { REGIMENS_DATA, FOLLOWUP_DATA, PLAN_ADVICE };
 }

@@ -1,4 +1,4 @@
-# TB Regimen Guide
+# Adult TB Regimen Guide
 ### คู่มือสูตรยารักษาวัณโรค
 
 A bedside reference for tuberculosis treatment in adults in Thailand, based on the Thailand National Tuberculosis
@@ -12,10 +12,11 @@ It is decision support for healthcare professionals, not a substitute for the gu
 
 ## What it contains
 
-- 17 anti-TB medicines: forms and strengths registered in Thailand, dose and maximum dose, side effects, kidney and liver
+- 19 anti-TB medicines (adults; includes the Forecox-Trac 4-FDC and pretomanid): forms and strengths registered in Thailand, dose and maximum dose, side effects, kidney and liver
   advice, pregnancy, monitoring, Thai NLEM 2569 list type, with a source line for each fact.
 - TB Regimens window: DS-TB, mono-H resistant (Hr-TB), mono-R resistant (RR-TB) and MDR-TB, each with definitions and a
-  weight-based dose calculator with creatinine clearance (Cockcroft-Gault) and kidney dosing.
+  weight-based dose calculator with creatinine clearance (Cockcroft-Gault), kidney dosing and a printable treatment plan.
+- Follow-up and monitoring schedules (DS-TB, shorter and longer drug-resistant regimens) and treatment outcome definitions.
 - DILI and re-challenge, drug allergy and rash (with desensitization protocols), special populations, treatment
   interruption, and LTBI / TPT guides.
 - Search, filters (WHO group, organ toxicity, kidney, NLEM b / s / ex), grid, list and table views, comparison of up to
@@ -28,7 +29,7 @@ Tap the version badge next to the title for the changelog.
 `tb-regimen-guide.html` is generated; edit the files in `tb-regimen-src/` instead:
 
 - `app.jsx`: the page, windows, calculator and changelog
-- `drugsData.js`: the 17 drugs; `regimensData.js`: regimen tables
+- `drugsData.js`: the 19 drugs; `regimensData.js`: regimen tables
 - `sourcesData.js`: references, the source line of each fact, NLEM data and maximum doses
 - `translations.js`: interface text (English and Thai); `icons.js`: icons
 - `shell.html`, `styles.css`, `tailwind.config.js` (with `shared/bedside-ui/tailwind.preset.js`): page skeleton and styles

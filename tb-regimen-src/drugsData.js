@@ -16,8 +16,8 @@ const DRUGS_DATA = [
     textDark: 'text-blue-700',
     brandNamesTh: 'Isoniazid GPO, Isoniazid Atlantic, Isoniazid (Phihalab)',
     forms: 'Tab 100 mg; RH tab 150 + 75 mg (R + H); Part of 4-FDC (Forecox-Trac); Rifapentine + isoniazid tab 300 + 300 mg',
-    mechanism: 'Inhibits mycolic acid synthesis in mycobacterial cell wall. Highly bactericidal against rapidly dividing bacilli.',
-    mechanismTh: 'ยับยั้งการสร้างกรดไมโคลิกในผนังเซลล์ของเชื้อวัณโรค มีฤทธิ์ฆ่าเชื้อรวดเร็วและแรง (Early bactericidal activity สูงสุด)',
+    mechanism: "Inhibits the synthesis of mycolic acids, an essential component of the bacterial cell wall.",
+    mechanismTh: "ยับยั้งการสร้างกรดไมโคลิก ซึ่งเป็นส่วนประกอบสำคัญของผนังเซลล์แบคทีเรีย",
     role: 'Essential backbone for drug-susceptible TB (DS-TB) and Latent TB Infection (LTBI/TPT). Also used at high-dose in shorter MDR-TB regimen.',
     roleTh: 'ยาหลักในการรักษาวัณโรคไวต่อยา (DS-TB) และการรักษาการติดเชื้อระยะแฝง (TPT) และใช้ขนาดสูงในสูตรยาระยะสั้น MDR-TB',
     adultDose: '4-6 mg/kg/day (Standard: 300 mg once daily)',
@@ -46,12 +46,7 @@ const DRUGS_DATA = [
     },
     monitoring: ['Baseline and periodic Liver Function Tests (LFT: AST, ALT, Total Bilirubin) especially in elderly (>60y), alcohol use, preexisting liver disease', 'Assess for peripheral neuropathy symptoms at every visit', 'Adherence & DOT supervision'],
     monitoringTh: ['ตรวจการทำงานของตับ (AST, ALT, Bilirubin) ก่อนรักษาและติดตามในกลุ่มเสี่ยง (>60 ปี, ดื่มสุรา, โรคตับ, HIV)', 'ประเมินอาการชาปลายมือปลายเท้าทุกครั้งที่มาตรวจ', 'การกำกับการกินยา (DOT)'],
-    interactions: [
-      { drug: 'Phenytoin / Carbamazepine', effect: 'H inhibits metabolism, markedly increasing anticonvulsant levels & toxicity. Monitor serum levels.' },
-      { drug: 'Warfarin', effect: 'May increase anticoagulant effect and INR. Monitor INR closely.' },
-      { drug: 'Aluminum antacids', effect: 'Decreases absorption of H. Space by at least 2 hours.' },
-      { drug: 'Alcohol', effect: 'Increases risk of severe hepatotoxicity and peripheral neuropathy. Strongly advise abstinence.' }
-    ],
+    interactions: [{"drug":"Carbamazepine","effect":"Isoniazid slows its metabolism and raises its level. Check the level before starting both, watch for toxicity and adjust the dose."},{"drug":"Phenytoin","effect":"Isoniazid may raise phenytoin levels. Adjust the anticonvulsant dose to avoid toxicity."},{"drug":"Theophylline / Valproate","effect":"Isoniazid may raise their levels. Monitor serum levels and adjust the dose."},{"drug":"Acetaminophen (paracetamol)","effect":"A severe acetaminophen toxicity was reported with isoniazid; isoniazid may increase its conversion to toxic metabolites in the liver."},{"drug":"Alcohol","effect":"Daily alcohol users have more isoniazid hepatitis. The NTP advises everyone with TB who drinks to stop."},{"drug":"Food","effect":"Food lowers isoniazid absorption. Avoid tyramine-rich foods (cheese, red wine) and histamine-rich fish (tuna, skipjack)."}],
     tags: ['hepatotoxic', 'neurotoxic']
   },
   {
@@ -67,8 +62,8 @@ const DRUGS_DATA = [
     textDark: 'text-red-700',
     brandNamesTh: 'Rifam, Rifamcin, Rifagen 300, Manorifcin, Rifampicin GPO',
     forms: 'Cap 300 mg, 450 mg; FC tab 450 mg, 600 mg; RH tab 150 + 75 mg; Part of 4-FDC (Forecox-Trac)',
-    mechanism: 'Inhibits bacterial DNA-dependent RNA polymerase (rpoB gene). Outstanding sterilizing activity against dormant/slowly replicating bacilli.',
-    mechanismTh: 'ยับยั้งเอนไซม์ RNA polymerase ที่พึ่ง DNA (รหัสยีน rpoB) เป็นยาฆ่าเชื้อที่มีฤทธิ์ฆ่าเชื้อที่แบ่งตัวช้าได้ดีเยี่ยม (Sterilizing activity สูงสุด ป้องกันการกลับเป็นซ้ำ)',
+    mechanism: "Inhibits DNA-dependent RNA polymerase in susceptible M. tuberculosis. It does not inhibit the mammalian enzyme.",
+    mechanismTh: "ยับยั้งเอนไซม์ DNA-dependent RNA polymerase ของเชื้อวัณโรคที่ไวต่อยา โดยไม่ยับยั้งเอนไซม์ของสัตว์เลี้ยงลูกด้วยนม",
     role: 'Key cornerstone of first-line short-course TB therapy. Resistance to R serves as a surrogate marker for MDR-TB.',
     roleTh: 'เสาหลักสำคัญที่สุดของสูตรยาระยะสั้นแนวที่หนึ่ง การดื้อยา R เป็นเครื่องหมายสำคัญของวัณโรคดื้อยา (MDR/RR-TB)',
     adultDose: '8-12 mg/kg/day (Standard: 450-600 mg once daily)',
@@ -120,8 +115,8 @@ const DRUGS_DATA = [
     textDark: 'text-purple-700',
     brandNamesTh: 'Pyrazinamide GPO, Pyrazinamide Atlantic',
     forms: 'Tab 500 mg; Part of 4-FDC (Forecox-Trac)',
-    mechanism: 'Converted by pyrazinamidase (pncA) into pyrazinoic acid. Uniquely sterilizes semi-dormant bacilli inside acidic inflammatory/macrophage environments.',
-    mechanismTh: 'ถูกเปลี่ยนโดยเอนไซม์ pyrazinamidase (ยีน pncA) เป็นกรดไพราซิโนอิก มีฤทธิ์ฆ่าเชื้อที่ซ่อนตัวอยู่ในสภาวะเป็นกรด เช่น ในเซลล์ macrophage ได้ดีเยี่ยม',
+    mechanism: "The active metabolite is pyrazinoic acid, formed by hydrolysis in the liver. The US label states that the mechanism of action is unknown.",
+    mechanismTh: "ตัวยาออกฤทธิ์คือ pyrazinoic acid ซึ่งเกิดจากการย่อยสลายด้วยน้ำที่ตับ เอกสารกำกับยาของสหรัฐฯ ระบุว่ายังไม่ทราบกลไกการออกฤทธิ์",
     role: 'Enables shortening of standard TB therapy from 9-12 months down to 6 months in the initial 2 months (2HRZE).',
     roleTh: 'ทำให้สามารถร่นระยะเวลาการรักษาวัณโรคจาก 9-12 เดือน เหลือ 6 เดือนได้ โดยให้ในช่วงระยะเข้มข้น 2 เดือนแรก',
     adultDose: '20-30 mg/kg/day (Standard: 1,000 - 2,000 mg once daily)',
@@ -150,10 +145,7 @@ const DRUGS_DATA = [
     },
     monitoring: ['Baseline and periodic LFTs', 'Serum Uric Acid if patient develops symptomatic arthritis (asymptomatic hyperuricemia does NOT require stopping drug)', 'NSAIDs or Paracetamol for mild non-gouty arthralgia'],
     monitoringTh: ['ตรวจการทำงานของตับ (LFTs) สม่ำเสมอ', 'ตรวจระดับกรดยูริกเฉพาะเมื่อมีอาการปวดข้ออักเสบ (ยูริกสูงเดี่ยวๆ ที่ไม่มีอาการไม่ต้องหยุดยา)', 'ใช้ยากลุ่ม NSAIDs หรือ Paracetamol บรรเทาอาการปวดข้อ'],
-    interactions: [
-      { drug: 'Allopurinol / Probenecid', effect: 'Pyrazinamide interferes with urate-lowering drugs; adjust therapy based on clinical gout symptoms.' },
-      { drug: 'Other hepatotoxic drugs', effect: 'Additive liver toxicity. Avoid alcohol and concurrent hepatotoxins.' }
-    ],
+    interactions: [{"drug":"Urine ketone tests (Acetest, Ketostix)","effect":"Pyrazinamide can give a pink-brown colour (false result)."},{"drug":"Uric acid","effect":"Pyrazinamide blocks renal excretion of urate and often raises uric acid, usually without symptoms. If acute gouty arthritis develops, stop pyrazinamide (label)."}],
     tags: ['hepatotoxic', 'renal-adjust']
   },
   {
@@ -189,8 +181,8 @@ const DRUGS_DATA = [
     hepaticNoteTh: 'ปลอดภัยต่อตับมาก! แทบไม่มีพิษต่อตับ นิยมใช้เป็นยาหลักชั่วคราวร่วมกับ Lfx และ Am ระหว่างรอตับฟื้นตัวจากภาวะ DILI',
     pregnancy: 'Safe for use in pregnancy & lactation according to NTP 2021 and WHO. No teratogenicity reported.',
     pregnancyTh: 'ปลอดภัยในหญิงตั้งครรภ์และให้นมบุตรตามแนวทาง NTP 2021 และ WHO ไม่มีรายงานความพิการแต่กำเนิด',
-    adminTiming: 'Take once daily with water. Can be taken with meals if stomach upset occurs.',
-    adminTimingTh: 'รับประทานวันละครั้งพร้อมน้ำ สามารถรับประทานพร้อมอาหารได้หากมีอาการระคายเคืองกระเพาะอาหาร',
+    adminTiming: "Take once every 24 hours. Food does not significantly change absorption. Do not take aluminium hydroxide antacids for at least 4 hours after a dose.",
+    adminTimingTh: "รับประทานวันละครั้ง ทุก 24 ชั่วโมง อาหารไม่มีผลต่อการดูดซึมอย่างมีนัยสำคัญ ไม่ควรกินยาลดกรดที่มีอะลูมิเนียมไฮดรอกไซด์ภายใน 4 ชั่วโมงหลังกินยา",
     adverseReactions: {
       common: ['Mild GI upset', 'Hyperuricemia (mild decreased urate clearance)', 'Headache, dizziness'],
       commonTh: ['ระคายเคืองกระเพาะอาหาร คลื่นไส้เล็กน้อย', 'กรดยูริกในเลือดสูงขึ้นเล็กน้อย', 'เวียนศีรษะ ปวดศีรษะ'],
@@ -199,10 +191,52 @@ const DRUGS_DATA = [
     },
     monitoring: ['Baseline and regular visual acuity (Snellen chart) and color vision testing (Ishihara plates)', 'Instruct patient explicitly to stop medication and report immediately if any vision blurriness or color change occurs', 'Renal function monitoring in elderly & renal patients'],
     monitoringTh: ['ตรวจการมองเห็น (Snellen chart) และการแยกสีแดง-เขียว (Ishihara) ก่อนเริ่มยาและติดตามเป็นระยะ', 'เน้นย้ำผู้ป่วยให้หยุดยาทันทีและรีบมาพบแพทย์หากมีอาการตามัวหรือแยกสีผิดปกติ', 'ตรวจการทำงานของไตในผู้สูงอายุหรือผู้มีโรคไต'],
-    interactions: [
-      { drug: 'Aluminum hydroxide antacids', effect: 'Decreases absorption of ethambutol. Space administration by at least 2-4 hours.' }
-    ],
+    interactions: [{"drug":"Aluminium hydroxide antacids","effect":"Reduce ethambutol absorption (serum level about 20% lower). Do not give the antacid for at least 4 hours after ethambutol."}],
     tags: ['ocular', 'renal-adjust']
+  },
+  {
+    id: 'FDC4',
+    code: 'HR/ZE',
+    name: 'Forecox-Trac (4-FDC)',
+    nameTh: 'ฟอเรคอกซ์-แทรค ยาเม็ดรวม 4 ชนิด (RHZE)',
+    whoGroup: 'FLD',
+    groupLabel: 'First-Line Drug (FLD), fixed-dose combination',
+    color: '#7c3aed', // Violet
+    bgLight: 'bg-violet-50',
+    borderLight: 'border-violet-200',
+    textDark: 'text-violet-700',
+    brandNamesTh: 'R + H + Z + E tablet (Macleods; Atlanta Medicare)',
+    forms: 'FC tab R 150 + H 75 + Z 400 + E 275 mg (one tablet)',
+    mechanism: 'One tablet holds rifampicin, isoniazid, pyrazinamide and ethambutol (see each drug).',
+    mechanismTh: 'ยาเม็ดเดียวมี rifampicin, isoniazid, pyrazinamide และ ethambutol (ดูรายละเอียดในแต่ละยา)',
+    role: 'Initial phase of treatment for drug-susceptible TB. NTP 2021 advises FDC tablets for convenience, with the dose still matched to body weight.',
+    roleTh: 'ระยะเริ่มต้นของการรักษาวัณโรคไวต่อยา NTP 2021 แนะนำยาเม็ดรวมเพื่อความสะดวก โดยยังต้องให้ขนาดตามน้ำหนักตัว',
+    adultDose: 'By weight, once daily (30-39 kg: 2 tabs; 40-54 kg: 3 tabs; 55-70 kg: 4 tabs; > 70 kg: 5 tabs)',
+    adultDoseTh: 'ตามน้ำหนักตัว วันละครั้ง (30-39 กก.: 2 เม็ด; 40-54 กก.: 3 เม็ด; 55-70 กก.: 4 เม็ด; > 70 กก.: 5 เม็ด)',
+    weightBands: {
+      rows: [['30-39 kg', '2 tabs'], ['40-54 kg', '3 tabs'], ['55-70 kg', '4 tabs'], ['> 70 kg', '5 tabs']],
+      note: 'Initial phase. The continuation phase uses the 2-drug tablet (R 150 + H 75) at the same counts.'
+    },
+    pedDose: 'Not for children under 30 kg: use the single drugs or a paediatric product.',
+    pedDoseTh: 'ไม่ใช้ในเด็กน้ำหนักต่ำกว่า 30 กก. ให้ใช้ยาแยกเม็ดหรือผลิตภัณฑ์สำหรับเด็ก',
+    renalDose: 'Contraindicated when CrCl < 30 mL/min (ethambutol and pyrazinamide then need a 3-times-a-week schedule: use the single drugs). Caution at CrCl 30-60 mL/min.',
+    renalDoseTh: 'ห้ามใช้เมื่อ CrCl < 30 มล./นาที (ethambutol และ pyrazinamide ต้องปรับเป็นสัปดาห์ละ 3 ครั้ง ให้ใช้ยาแยกเม็ด) ระวังเมื่อ CrCl 30-60 มล./นาที',
+    hepaticNote: 'Contraindicated in acute liver disease and after drug-induced hepatitis. Caution in other liver disease. Monitor AST/ALT; see isoniazid, rifampicin and pyrazinamide for stopping rules.',
+    hepaticNoteTh: 'ห้ามใช้ในโรคตับเฉียบพลันและผู้ที่เคยตับอักเสบจากยา ระวังในโรคตับอื่น ติดตาม AST/ALT ดูเกณฑ์หยุดยาในหน้า isoniazid, rifampicin และ pyrazinamide',
+    pregnancy: 'Pregnancy and lactation are a caution on the product information. NTP 2021 allows the standard regimen in pregnancy (see each drug); give pyridoxine with isoniazid.',
+    pregnancyTh: 'เอกสารยาระบุให้ระวังในการตั้งครรภ์และให้นมบุตร NTP 2021 ให้ใช้สูตรมาตรฐานในหญิงตั้งครรภ์ได้ (ดูรายละเอียดในแต่ละยา) และให้ pyridoxine ร่วมกับ isoniazid',
+    adminTiming: 'Once daily on an empty stomach: at least 1 hour before or 2 hours after a meal.',
+    adminTimingTh: 'วันละครั้งตอนท้องว่าง: อย่างน้อย 1 ชั่วโมงก่อนอาหาร หรือ 2 ชั่วโมงหลังอาหาร',
+    adverseReactions: {
+      common: ['Nausea, abdominal pain, bloating, diarrhoea', 'Reddish discolouration of urine, sweat, saliva, tears', 'Raised liver enzymes', 'Redness of the eyes'],
+      commonTh: ['คลื่นไส้ ปวดท้อง ท้องอืด ท้องเสีย', 'ปัสสาวะ เหงื่อ น้ำลาย น้ำตาเป็นสีแดงส้ม', 'เอนไซม์ตับสูงขึ้น', 'ตาแดง'],
+      severe: ['Severe hypersensitivity (thrombocytopenia, purpura, haemolytic anaemia, asthma-like attack, shock, renal failure)', 'Visual disturbances', 'Transaminases above the upper limit of normal', 'Peripheral neuropathy'],
+      severeTh: ['แพ้ยารุนแรง (เกล็ดเลือดต่ำ ผื่นจ้ำเลือด โลหิตจางจากเม็ดเลือดแดงแตก หอบ ช็อก ไตวาย)', 'การมองเห็นผิดปกติ', 'เอนไซม์ตับสูงกว่าค่าปกติ', 'ปลายประสาทอักเสบ']
+    },
+    monitoring: ['Liver tests (AST, ALT, bilirubin) and vision, as for the four single drugs', 'Weight at start, so the tablet count matches the weight band'],
+    monitoringTh: ['ตรวจการทำงานของตับ (AST, ALT, bilirubin) และการมองเห็น เช่นเดียวกับยาแยกทั้งสี่ชนิด', 'ชั่งน้ำหนักก่อนเริ่มยา เพื่อให้จำนวนเม็ดตรงกับช่วงน้ำหนัก'],
+    interactions: [{"drug":"Voriconazole, protease inhibitors (except ritonavir at full dose or 600 mg twice daily)","effect":"Contraindicated with this tablet (product information)."},{"drug":"See rifampicin and isoniazid","effect":"Each component keeps its own interactions."}],
+    tags: ['hepatotoxic', 'neurotoxic', 'ocular', 'renal-adjust']
   },
   {
     id: 'Lfx',
@@ -217,17 +251,15 @@ const DRUGS_DATA = [
     textDark: 'text-indigo-700',
     brandNamesTh: 'Cravit, Cravit IV, Levoflox GPO, Lefloxin, Lequinox',
     forms: 'FC tab 100 mg, 250 mg, 500 mg, 750 mg; IV infusion 250 mg/50 mL, 500 mg/100 mL, 750 mg/150 mL',
-    mechanism: 'Inhibits bacterial DNA gyrase and topoisomerase IV (gyrA and gyrB genes). Rapid bactericidal activity against M. tuberculosis.',
-    mechanismTh: 'ยับยั้งเอนไซม์ DNA gyrase และ topoisomerase IV (ยีน gyrA, gyrB) มีฤทธิ์ฆ่าเชื้อรวดเร็วและแรงต่อเชื้อวัณโรค',
+    mechanism: "Inhibits bacterial topoisomerase IV and DNA gyrase, enzymes needed for DNA replication, transcription, repair and recombination.",
+    mechanismTh: "ยับยั้งเอนไซม์ topoisomerase IV และ DNA gyrase ของแบคทีเรีย ซึ่งจำเป็นต่อการจำลอง ถอดรหัส ซ่อมแซม และรวมสาย DNA",
     role: 'Top-tier core medicine in WHO Group A for all MDR/RR-TB regimens (both Shorter 9-11 mo and Longer 18-20 mo regimens). Also used in Hr-TB (6RZE-FQ) and liver disease bridging.',
     roleTh: 'ยาหลักอันดับ 1 ในกลุ่ม WHO Group A สำหรับสูตรวัณโรคดื้อยา MDR/RR-TB ทุกสูตร (ทั้งระยะสั้นและระยะยาว), สูตรดื้อยา H (Hr-TB), และสูตรโรคตับ',
-    adultDose: '750 - 1,000 mg once daily (Typical: 750 mg daily for MDR-TB)',
-    adultDoseTh: '750 - 1,000 มก. วันละครั้ง (สูตรมาตรฐาน MDR คือ 750 มก. วันละครั้ง ทุกช่วงน้ำหนักในสูตรยาระยะสั้น)',
+    adultDose: 'Longer regimen: 750 mg once daily at 30-45 kg, 1,000 mg once daily at 46 kg and over (usual upper dose 1.5 g/day). Shorter all-oral regimen: 750 mg for every weight.',
+    adultDoseTh: 'สูตรระยะยาว: 750 มก. วันละครั้งที่ 30-45 กก. และ 1,000 มก. วันละครั้งที่ 46 กก.ขึ้นไป (ขนาดสูงสุดตามปกติ 1.5 กรัม/วัน) สูตรระยะสั้นชนิดกิน: 750 มก. ทุกช่วงน้ำหนัก',
     weightBands: {
-      w35_49: '750 mg once daily',
-      w50_69: '750 mg once daily',
-      w70plus: '750 - 1,000 mg once daily',
-      note: 'In Shorter all-oral Bdq regimen, 750 mg/day is standard across weight groups >=30 kg.'
+      rows: [['30-45 kg', '750 mg once daily'], ['46-55 kg', '1,000 mg once daily'], ['56-70 kg', '1,000 mg once daily'], ['> 70 kg', '1,000 mg once daily']],
+      note: 'NTP Table 6.6 (longer regimen). 1,000 mg = 2 tablets of 500 mg or 4 of 250 mg; with 750 mg tablets the table gives 1.5 tablets (1,125 mg). The shorter regimen (Table 6.3) uses 750 mg at every weight.'
     },
     pedDose: '15-20 mg/kg/day (Max 1,000-1,500 mg/day)',
     pedDoseTh: '15-20 มก./กก./วัน (สูงสุด 1,000-1,500 มก./วัน วันละครั้ง)',
@@ -268,12 +300,12 @@ const DRUGS_DATA = [
     textDark: 'text-sky-700',
     brandNamesTh: 'Avelox, Moxiflox GPO, Svoz, Mofacin (IV)',
     forms: 'FC tab 400 mg; IV infusion 400 mg/250 mL',
-    mechanism: 'Binds DNA gyrase and topoisomerase IV. Has higher bactericidal potency against MTB than older fluoroquinolones.',
-    mechanismTh: 'ยับยั้ง DNA gyrase และ topoisomerase IV มีฤทธิ์ฆ่าเชื้อวัณโรคที่แรงกว่า FQs รุ่นก่อน',
+    mechanism: "The bactericidal action comes from inhibiting topoisomerase II (DNA gyrase) and topoisomerase IV, needed for bacterial DNA replication, transcription, repair and recombination.",
+    mechanismTh: "ออกฤทธิ์ฆ่าเชื้อโดยยับยั้ง topoisomerase II (DNA gyrase) และ topoisomerase IV ซึ่งจำเป็นต่อการจำลอง ถอดรหัส ซ่อมแซม และรวมสาย DNA ของแบคทีเรีย",
     role: 'Alternative Group A fluoroquinolone to Levofloxacin. Standard dose 400 mg daily; high-dose (600-800 mg) used in select low-level resistance.',
     roleTh: 'ยาทางเลือกกลุ่ม FQ ใน Group A ทดแทน Levofloxacin ขนาดมาตรฐาน 400 มก. วันละครั้ง',
-    adultDose: '400 mg once daily (High dose: 600-800 mg in select cases under expert care)',
-    adultDoseTh: '400 มก. วันละครั้ง (ขนาดสูง 600-800 มก. ในบางกรณีตามดุลยพินิจผู้เชี่ยวชาญ)',
+    adultDose: '400 mg once daily (standard). High dose 600-800 mg in selected cases under expert care (usual upper dose 800 mg/day).',
+    adultDoseTh: '400 มก. วันละครั้ง (ขนาดมาตรฐาน) ขนาดสูง 600-800 มก. ในบางรายภายใต้การดูแลของผู้เชี่ยวชาญ (ขนาดสูงสุดตามปกติ 800 มก./วัน)',
     weightBands: {
       w35_49: '400 mg once daily',
       w50_69: '400 mg once daily',
@@ -319,8 +351,8 @@ const DRUGS_DATA = [
     textDark: 'text-rose-700',
     brandNamesTh: 'Sirturo; generic bedaquiline (Infinity)',
     forms: 'Tab 100 mg',
-    mechanism: 'Inhibits mycobacterial ATP synthase subunit c. Starves bacilli of cellular energy (ATP). Extremely long half-life (~5.5 months).',
-    mechanismTh: 'ยับยั้งเอนไซม์ ATP synthase ของเชื้อวัณโรค ทำให้เชื้อขาดพลังงาน มีค่าครึ่งชีวิตยาวนานมาก (ประมาณ 5.5 เดือน)',
+    mechanism: "Inhibits mycobacterial ATP synthase by binding to subunit c of the enzyme, which M. tuberculosis needs to make energy. Terminal half-life is about 5.5 months.",
+    mechanismTh: "ยับยั้งเอนไซม์ ATP synthase ของเชื้อวัณโรคโดยจับกับ subunit c ซึ่งเชื้อใช้สร้างพลังงาน ครึ่งชีวิตช่วงท้ายประมาณ 5.5 เดือน",
     role: 'Revolutionary Group A medicine. Core component of Shorter All-Oral MDR-TB Regimen (6 months) and Longer Regimens. Approved for patients >= 6 years.',
     roleTh: 'ยานวัตกรรมสำคัญอันดับ 1 ใน Group A เป็นแกนหลักของสูตรยาระยะสั้น All-Oral MDR Regimen (ให้ 6 เดือน) และสูตรระยะยาว ได้รับการอนุมัติในผู้ป่วยอายุ 6 ปีขึ้นไป',
     adultDose: '400 mg daily for first 2 weeks, then 200 mg 3 times per week (total 24 weeks)',
@@ -339,8 +371,8 @@ const DRUGS_DATA = [
     hepaticNoteTh: 'ผ่านการแปรรูปโดยเอนไซม์ CYP3A4 ในตับ หลีกเลี่ยงหากตับเสื่อมรุนแรง หรือ ALT > 5 เท่าก่อนเริ่มรักษา',
     pregnancy: 'Data are not enough to evaluate risk; no fetal harm in rat and rabbit studies. Untreated active TB in pregnancy carries its own risk. Old US category B.',
     pregnancyTh: 'ข้อมูลยังไม่เพียงพอที่จะประเมินความเสี่ยง ไม่พบอันตรายต่อทารกในการศึกษาในหนูและกระต่าย วัณโรคระยะแพร่เชื้อที่ไม่ได้รักษาในหญิงตั้งครรภ์ก็มีความเสี่ยงเช่นกัน จัดเป็น category B เดิมของสหรัฐฯ',
-    adminTiming: 'MUST TAKE WITH FOOD! Co-administration with food increases systemic bioavailability by approximately 2-fold.',
-    adminTimingTh: 'ต้องรับประทานพร้อมอาหารเสมอ! อาหารช่วยเพิ่มการดูดซึมยาได้ถึง 2 เท่า',
+    adminTiming: "Take with food: a high-fat meal raised Cmax and AUC 2-fold. Swallow the 100 mg tablet whole with water. Give under directly observed therapy.",
+    adminTimingTh: "รับประทานพร้อมอาหาร อาหารไขมันสูงเพิ่ม Cmax และ AUC 2 เท่า กลืนเม็ด 100 มก. ทั้งเม็ดพร้อมน้ำ ให้ยาภายใต้การสังเกตการกินยา (DOT)",
     adverseReactions: {
       common: ['Nausea, anorexia, abdominal pain', 'Arthralgia, headache, dizziness', 'Mild transaminase elevation'],
       commonTh: ['คลื่นไส้ เบื่ออาหาร ปวดท้อง', 'ปวดข้อ ปวดศีรษะ มึนงง', 'เอนไซม์ตับสูงขึ้นเล็กน้อย'],
@@ -369,17 +401,15 @@ const DRUGS_DATA = [
     textDark: 'text-amber-700',
     brandNamesTh: 'Lineaz, Zyvox',
     forms: 'FC tab 600 mg; IV infusion 2 mg/mL (Zyvox: 100, 200 and 300 mL bags = 200, 400, 600 mg)',
-    mechanism: 'Inhibits bacterial protein synthesis by binding to 23S ribosomal RNA of the 50S subunit. Bacteriostatic/bactericidal.',
-    mechanismTh: 'ยับยั้งการสังเคราะห์โปรตีนของแบคทีเรียโดยจับกับ 23S rRNA บน 50S subunit',
+    mechanism: "Binds to a site on the 23S ribosomal RNA of the 50S subunit and prevents formation of a functional 70S initiation complex, which bacteria need to reproduce.",
+    mechanismTh: "จับกับตำแหน่งบน 23S ribosomal RNA ของหน่วย 50S และป้องกันการสร้าง 70S initiation complex ที่ทำงานได้ ซึ่งแบคทีเรียต้องใช้ในการแบ่งตัว",
     role: 'Core WHO Group A drug for Individualized Longer Regimens and BPaL novel regimens. High efficacy but requires careful toxicity monitoring.',
     roleTh: 'ยาหลัก WHO Group A ในสูตรยาระยะยาว (Longer regimen) และสูตรใหม่ BPaL ประสิทธิภาพสูงมากแต่ต้องเฝ้าระวังพิษต่อไขกระดูกและประสาทอย่างใกล้ชิด',
-    adultDose: '600 mg once daily (Can reduce to 300 mg daily or 600 mg thrice weekly if toxicity emerges)',
-    adultDoseTh: '600 มก. วันละครั้ง (หากเกิดอาการข้างเคียงอาจปรับลดเป็น 300 มก. วันละครั้ง หรือ 600 มก. สัปดาห์ละ 3 ครั้ง ตามดุลยพินิจแพทย์)',
+    adultDose: '600 mg once daily at 46 kg and over (usual upper dose 1.2 g/day). At 30-45 kg the NTP says to follow the schedule for patients under 15 years (10-12 mg/kg/day, Table 7.1).',
+    adultDoseTh: '600 มก. วันละครั้งที่ 46 กก.ขึ้นไป (ขนาดสูงสุดตามปกติ 1.2 กรัม/วัน) ที่ 30-45 กก. NTP ให้ใช้ขนาดตามตารางผู้ป่วยอายุน้อยกว่า 15 ปี (10-12 มก./กก./วัน ตาราง 7.1)',
     weightBands: {
-      w35_49: '600 mg once daily',
-      w50_69: '600 mg once daily',
-      w70plus: '600 mg once daily',
-      note: 'Dose reduction to 300 mg daily often preserves efficacy while mitigating long-term peripheral neuropathy and myelosuppression.'
+      rows: [['30-45 kg', 'Schedule for patients under 15 years: 10-12 mg/kg/day'], ['46-55 kg', '600 mg once daily'], ['56-70 kg', '600 mg once daily'], ['> 70 kg', '600 mg once daily']],
+      note: 'NTP Table 6.6. Dose reductions (300 mg a day or 600 mg three times a week) are not in the NTP tables; follow the doctor\'s decision about toxicity.'
     },
     pedDose: 'Weight > 15 kg: 10-12 mg/kg/day (Max 600 mg/day once daily)',
     pedDoseTh: 'น้ำหนัก > 15 กก.: 10-12 มก./กก./วัน (สูงสุด 600 มก./วัน วันละครั้ง)',
@@ -389,16 +419,16 @@ const DRUGS_DATA = [
     hepaticNoteTh: 'ไม่ต้องปรับขนาดยาในตับบกพร่องเล็กน้อยถึงปานกลาง (Child-Pugh A หรือ B) ยังไม่มีการศึกษาในตับบกพร่องรุนแรง ไขกระดูกถูกกดได้บ่อยขึ้นในตับบกพร่องปานกลางถึงรุนแรง ควรตรวจความสมบูรณ์ของเม็ดเลือดทุกสัปดาห์',
     pregnancy: 'Published reports have not shown a drug-associated risk of major birth defects, miscarriage or other adverse outcomes; no malformations in animal studies. Old US category C.',
     pregnancyTh: 'รายงานที่ตีพิมพ์ยังไม่พบความเสี่ยงต่อความพิการแต่กำเนิดชนิดรุนแรง การแท้ง หรือผลเสียอื่นที่เกิดจากยา และไม่พบความพิการในการศึกษาในสัตว์ จัดเป็น category C เดิมของสหรัฐฯ',
-    adminTiming: 'May be taken with or without food. Avoid excessive consumption of foods high in tyramine (aged cheese, soy sauce, tap beers).',
-    adminTimingTh: 'รับประทานพร้อมหรือหลังอาหารก็ได้ หลีกเลี่ยงอาหารที่มีสารไทรามีนสูง (ชีสเก่า ซอสถั่วเหลือง เบียร์สด)',
+    adminTiming: "Can be taken with or without food. Avoid large amounts of foods and drinks high in tyramine.",
+    adminTimingTh: "รับประทานพร้อมหรือไม่พร้อมอาหารก็ได้ หลีกเลี่ยงอาหารและเครื่องดื่มที่มี tyramine สูงปริมาณมาก",
     adverseReactions: {
       common: ['Nausea, vomiting, diarrhea', 'Mild anemia or thrombocytopenia', 'Headache, taste alteration'],
       commonTh: ['คลื่นไส้ อาเจียน ท้องเสีย', 'โลหิตจางหรือเกล็ดเลือดต่ำเล็กน้อย', 'ปวดศีรษะ การรับรสเปลี่ยน'],
       severe: ['Bone marrow suppression (anemia, leukopenia, severe thrombocytopenia - dose & duration dependent)', 'Peripheral neuropathy (often irreversible if detected late)', 'Optic neuropathy (optic neuritis / blindness - assess visual acuity!)', 'Lactic acidosis (mitochondrial toxicity - monitor anion gap)', 'Serotonin syndrome (with SSRIs/SNRIs)'],
       severeTh: ['กดไขกระดูก (โลหิตจาง เกล็ดเลือดต่ำ เม็ดเลือดขาวต่ำ - พบบ่อยตามระยะเวลาที่ได้ยา)', 'ปลายประสาทอักเสบเรื้อรัง (ชาปลายมือปลายเท้า อาจไม่ฟื้นตัวหากหยุดยาช้า)', 'ประสาทตาอักเสบ / ตามัว / ตาบอด', 'ภาวะเลือดเป็นกรดจากกรดแล็กติก (Lactic acidosis)', 'Serotonin syndrome เมื่อใช้ร่วมกับยาต้านซึมเศร้า']
     },
-    monitoring: ['Complete Blood Count (CBC) with differential & platelets at baseline and EVERY MONTH (or biweekly initially)', 'Visual acuity and color discrimination assessment monthly', 'Regular neurologic exam for symptoms of peripheral neuropathy (burning, numbness)', 'Serum lactate / electrolytes if unexplained tachypnea, nausea, or abdominal pain occurs'],
-    monitoringTh: ['ตรวจความสมบูรณ์ของเม็ดเลือด CBC และเกล็ดเลือด ก่อนเริ่มยาและทุกเดือนอย่างเคร่งครัด', 'ตรวจการมองเห็นและการแยกสีทุกเดือน', 'ตรวจประเมินระบบประสาท ชาปลายมือปลายเท้าทุกเดือน', 'ตรวจภาวะกรดแล็กติกหากมีอาการหอบเหนื่อย ปวดท้อง'],
+    monitoring: ["Complete blood count every month for everyone on linezolid (NTP Table 6.9); the US label says to check counts weekly","Vision: repeat the vision test if there are symptoms, especially with ethambutol (NTP Table 6.9)","Ask about burning or numb hands and feet at each visit (peripheral and optic neuropathy are label warnings)","Recurrent nausea or vomiting, unexplained acidosis or low bicarbonate: needs prompt medical review for lactic acidosis (label)"],
+    monitoringTh: ["ตรวจ CBC ทุกเดือนในผู้ป่วยที่ได้ linezolid ทุกราย (NTP ตาราง 6.9) เอกสารกำกับยาของสหรัฐฯ ระบุให้ตรวจนับเม็ดเลือดทุกสัปดาห์","การมองเห็น: ตรวจซ้ำเมื่อมีอาการ โดยเฉพาะเมื่อใช้ร่วมกับ ethambutol (NTP ตาราง 6.9)","ถามอาการแสบ ชาที่มือเท้าทุกครั้งที่มาพบ (เอกสารกำกับยาเตือนเรื่อง peripheral และ optic neuropathy)","คลื่นไส้อาเจียนซ้ำ ภาวะเลือดเป็นกรดที่อธิบายไม่ได้ หรือ bicarbonate ต่ำ: ต้องรีบประเมินภาวะ lactic acidosis (เอกสารกำกับยา)"],
     interactions: [
       { drug: 'SSRIs / SNRIs (Fluoxetine, Sertraline, Venlafaxine, etc.)', effect: 'CONTRAINDICATED / HIGH RISK of Serotonin Syndrome (hyperthermia, clonus, delirium). Avoid co-administration.' },
       { drug: 'MAO Inhibitors / Buspirone / Meperidine', effect: 'Increases serotonergic and adrenergic crisis risk.' },
@@ -419,8 +449,8 @@ const DRUGS_DATA = [
     textDark: 'text-pink-700',
     brandNamesTh: 'Lamcoin (Lamprene registrations cancelled)',
     forms: 'Cap 50 mg',
-    mechanism: 'Binds bacterial DNA guanine bases, inhibits replication, and generates bactericidal reactive oxygen species. Extremely lipophilic with tissue accumulation.',
-    mechanismTh: 'จับกับเบส guanine บน DNA ของแบคทีเรีย ยับยั้งการแบ่งตัวและสร้างสารอนุมูลอิสระ ละลายในไขมันสูงมากและสะสมในเนื้อเยื่อ',
+    mechanism: "Inhibits mycobacterial growth and binds preferentially to mycobacterial DNA. The exact mechanism is not known; it may involve membrane activity affecting the bacterial respiratory chain and ion transporters.",
+    mechanismTh: "ยับยั้งการเจริญเติบโตของเชื้อไมโคแบคทีเรียและจับกับ DNA ของเชื้อเป็นหลัก ยังไม่ทราบกลไกที่แน่ชัด อาจเกี่ยวกับการออกฤทธิ์ที่เยื่อหุ้มเซลล์ซึ่งมีผลต่อ respiratory chain และตัวขนส่งไอออนของเชื้อ",
     role: 'WHO Group B drug. Core component of both Shorter All-Oral Regimen (9-11 months) and Longer Regimens. Outstanding clinical sterilizing activity.',
     roleTh: 'ยาหลัก WHO Group B ในสูตรยาระยะสั้น All-Oral 9-11 เดือน และสูตรระยะยาว มีประสิทธิภาพสูงในการป้องกันการล้มเหลวและกลับเป็นซ้ำ',
     adultDose: '100 mg once daily',
@@ -468,17 +498,15 @@ const DRUGS_DATA = [
     textDark: 'text-violet-700',
     brandNamesTh: 'Cycloserine Meiji, Hawon Cycloserine',
     forms: 'Cap 250 mg',
-    mechanism: 'Inhibits D-alanine-D-alanine ligase and alanine racemase, preventing bacterial cell wall peptidoglycan crosslinking.',
-    mechanismTh: 'ยับยั้งเอนไซม์ alanine racemase และ D-alanyl-D-alanine ligase ขัดขวางการสังเคราะห์ผนังเซลล์ peptidoglycan',
+    mechanism: "Inhibits cell-wall synthesis in susceptible bacteria, including M. tuberculosis.",
+    mechanismTh: "ยับยั้งการสร้างผนังเซลล์ของแบคทีเรียที่ไวต่อยา รวมถึงเชื้อวัณโรค",
     role: 'Key WHO Group B medicine in Individualized Longer MDR-TB Regimens when Group A drugs are insufficient or resisted.',
     roleTh: 'ยาสำคัญใน WHO Group B สำหรับสูตรยาระยะยาว (Individualized longer regimen)',
-    adultDose: '500 - 750 mg/day (Divided into 2 doses daily, e.g. 250 mg BID or 500 mg morning + 250 mg evening; max 1,000 mg/day)',
-    adultDoseTh: '500 - 750 มก./วัน แบ่งให้วันละ 2 ครั้ง (เช้า-เย็น; สูงสุดไม่เกิน 1,000 มก./วัน)',
+    adultDose: '10-15 mg/kg/day: 500 mg/day at 30-45 kg and 750 mg/day at 46 kg and over (usual upper dose 1 g/day). Give pyridoxine with it.',
+    adultDoseTh: '10-15 มก./กก./วัน: 500 มก./วันที่ 30-45 กก. และ 750 มก./วันที่ 46 กก.ขึ้นไป (ขนาดสูงสุดตามปกติ 1 กรัม/วัน) ให้ pyridoxine ร่วมด้วย',
     weightBands: {
-      w35_49: '500 mg/day (250 mg BID)',
-      w50_69: '750 mg/day (250 mg AM + 500 mg PM)',
-      w70plus: '750 - 1,000 mg/day in 2 divided doses',
-      note: 'Target dose is 10-15 mg/kg/day. ALWAYS administer Pyridoxine (Vitamin B6) 100-200 mg/day concurrently!'
+      rows: [['30-45 kg', '500 mg/day (2 capsules of 250 mg)'], ['46-55 kg', '750 mg/day (3 capsules)'], ['56-70 kg', '750 mg/day (3 capsules)'], ['> 70 kg', '750 mg/day (3 capsules)']],
+      note: 'NTP Table 6.6. The table does not say how to divide the daily dose in adults (the children\'s schedule, Table 7.1, divides it in 2). Give pyridoxine with it (dose not recorded in the NTP tables read).'
     },
     pedDose: '15-20 mg/kg/day (Max 1,000 mg/day, divided into 2 doses)',
     pedDoseTh: '15-20 มก./กก./วัน (สูงสุด 1,000 มก./วัน แบ่งวันละ 2 ครั้ง)',
@@ -488,8 +516,8 @@ const DRUGS_DATA = [
     hepaticNoteTh: 'อาจพบเอนไซม์ตับสูงขึ้น โดยเฉพาะในผู้ที่มีโรคตับเดิม ควรตรวจติดตามการทำงานของตับ',
     pregnancy: 'Category C: no teratogenic effect in rats; fetal harm in humans not known. Give in pregnancy only if clearly needed.',
     pregnancyTh: 'Category C: ไม่พบการก่อความพิการในหนู ไม่ทราบอันตรายต่อทารกในมนุษย์ ให้ในหญิงตั้งครรภ์เฉพาะเมื่อจำเป็นจริง',
-    adminTiming: 'Take in divided doses (morning and evening) with or without food to minimize peak CNS concentrations.',
-    adminTimingTh: 'แบ่งรับประทานวันละ 2 มื้อ (เช้า-เย็น) พร้อมหรือหลังอาหาร เพื่อลดระดับยาสูงสุดในกระแสเลือด',
+    adminTiming: "Taken by mouth in divided doses. The label starting dose is 250 mg twice a day at 12-hour intervals for the first 2 weeks. Do not drink alcohol with it.",
+    adminTimingTh: "รับประทานแบ่งเป็นหลายครั้งต่อวัน ขนาดเริ่มต้นตามเอกสารกำกับยาคือ 250 มก. วันละ 2 ครั้ง ห่างกัน 12 ชั่วโมง ใน 2 สัปดาห์แรก ห้ามดื่มแอลกอฮอล์ขณะใช้ยา",
     adverseReactions: {
       common: ['Headache, dizziness, drowsiness', 'Tremors, dysarthria', 'Anxiety, irritability, confusion'],
       commonTh: ['ปวดศีรษะ วิงเวียน ง่วงซึม', 'มือสั่น พูดไม่ชัด', 'วิตกกังวล หงุดหงิดง่าย สับสน'],
@@ -518,8 +546,8 @@ const DRUGS_DATA = [
     textDark: 'text-emerald-700',
     brandNamesTh: 'Deltyba',
     forms: 'FC tab 50 mg',
-    mechanism: 'Inhibits synthesis of mycobacterial cell wall components (methoxy-mycolic and keto-mycolic acid). Prodrug activated by F420 coenzyme system.',
-    mechanismTh: 'ยับยั้งการสังเคราะห์ mycolic acid ในผนังเซลล์ของเชื้อวัณโรค โดยอาศัยระบบโคเอนไซม์ F420',
+    mechanism: "Inhibits synthesis of the mycobacterial cell wall components methoxy-mycolic acid and keto-mycolic acid. Its metabolites have no anti-mycobacterial activity.",
+    mechanismTh: "ยับยั้งการสร้างส่วนประกอบของผนังเซลล์เชื้อวัณโรค คือ methoxy-mycolic acid และ keto-mycolic acid เมตาบอไลต์ของยาไม่มีฤทธิ์ต้านเชื้อ",
     role: 'WHO Group C agent for MDR/RR-TB and Pre-XDR-TB when Group A/B drugs cannot be used. Approved for patients >= 3 years of age.',
     roleTh: 'ยากลุ่ม WHO Group C สำหรับ MDR/RR-TB และ Pre-XDR เมื่อยาในกลุ่ม A หรือ B มีข้อห้ามหรือดื้อยา อนุมัติในเด็กอายุตั้งแต่ 3 ปีขึ้นไป',
     adultDose: '100 mg twice daily (total 24 weeks)',
@@ -538,16 +566,16 @@ const DRUGS_DATA = [
     hepaticNoteTh: 'ตับบกพร่องเล็กน้อย: ไม่ต้องปรับขนาดยา ตับบกพร่องปานกลางถึงรุนแรง: ไม่แนะนำให้ใช้',
     pregnancy: 'Limited data; reproductive toxicity in animals. Not recommended in pregnancy or in women who can become pregnant and do not use contraception. Do not breastfeed during treatment.',
     pregnancyTh: 'ข้อมูลจำกัด พบพิษต่อการเจริญพันธุ์ในสัตว์ ไม่แนะนำในหญิงตั้งครรภ์และหญิงวัยเจริญพันธุ์ที่ไม่คุมกำเนิด ไม่ควรให้นมบุตรระหว่างการรักษา',
-    adminTiming: 'MUST TAKE WITH FOOD! Food increases delamanid absorption by almost 3-fold compared to fasting.',
-    adminTimingTh: 'ต้องรับประทานพร้อมอาหารเสมอ! อาหารช่วยเพิ่มการดูดซึมยาได้เกือบ 3 เท่า',
+    adminTiming: "Take with food: a standard meal raised absorption about 2.7-fold compared with fasting.",
+    adminTimingTh: "รับประทานพร้อมอาหาร อาหารมาตรฐานเพิ่มการดูดซึมประมาณ 2.7 เท่าเมื่อเทียบกับตอนท้องว่าง",
     adverseReactions: {
       common: ['Nausea, vomiting, abdominal pain, diarrhea', 'Dizziness, headache, insomnia', 'Hypoalbuminemia', 'Mild tremors, anxiety'],
       commonTh: ['คลื่นไส้ อาเจียน ปวดท้อง ถ่ายเหลว', 'เวียนศีรษะ ปวดศีรษะ นอนไม่หลับ', 'อัลบูมินในเลือดต่ำ', 'มือสั่น วิตกกังวล'],
       severe: ['QTc prolongation (risk increases when serum albumin < 2.8 g/dL)', 'Severe palpitations / cardiac arrhythmias', 'Peripheral paresthesia'],
       severeTh: ['คลื่นไฟฟ้าหัวใจ QT ยาวขึ้น (เสี่ยงสูงขึ้นหากระดับ Serum Albumin ต่ำกว่า 2.8 g/dL)', 'ใจสั่น หัวใจเต้นผิดจังหวะ', 'อาการชาปลายมือปลายเท้า']
     },
-    monitoring: ['Baseline ECG (QTcF) and monthly ECG monitoring', 'Check serum albumin and electrolytes (K+, Mg2+) regularly', 'Use with Bedaquiline requires intensive cardiac monitoring under expert supervision'],
-    monitoringTh: ['ตรวจ ECG (QTcF) ก่อนเริ่มและติดตามทุกเดือน', 'ตรวจระดับ Serum Albumin และเกลือแร่ K+, Mg2+ สม่ำเสมอ', 'หากใช้ร่วมกับ Bedaquiline ต้องตรวจติดตามคลื่นหัวใจอย่างใกล้ชิดเป็นพิเศษ'],
+    monitoring: ["ECG (QTcF) before treatment and every month during treatment. Do not start, or stop, if QTcF is above 500 ms (EMA SmPC)","Serum potassium and other electrolytes at baseline; correct if abnormal (EMA SmPC)","Do not use when serum albumin is below 2.8 g/dL (EMA SmPC)","Avoid other QT-prolonging drugs (bedaquiline, clofazimine, fluoroquinolones, azoles) and check the ECG regularly (NTP Table 6.7)"],
+    monitoringTh: ["ตรวจ ECG (QTcF) ก่อนเริ่มยาและทุกเดือนระหว่างการรักษา ไม่เริ่มยาหรือให้หยุดยาถ้า QTcF มากกว่า 500 มิลลิวินาที (EMA SmPC)","ตรวจโพแทสเซียมและเกลือแร่อื่นก่อนเริ่มยา และแก้ไขถ้าผิดปกติ (EMA SmPC)","ไม่ใช้ยาเมื่อ serum albumin ต่ำกว่า 2.8 g/dL (EMA SmPC)","หลีกเลี่ยงยาอื่นที่ทำให้ QT ยาว (bedaquiline, clofazimine, fluoroquinolones, azoles) และตรวจ ECG สม่ำเสมอ (NTP ตาราง 6.7)"],
     interactions: [
       { drug: 'Bedaquiline / Clofazimine / Fluoroquinolones', effect: 'Additive QT prolongation. Monitor ECG frequently.' },
       { drug: 'Strong CYP3A4 inducers (Rifampicin, Carbamazepine)', effect: 'May reduce active exposure; avoid concurrent strong inducers.' }
@@ -571,13 +599,11 @@ const DRUGS_DATA = [
     mechanismTh: 'ยับยั้งเอนไซม์ InhA ขัดขวางการสร้างกรดไมโคลิกในผนังเซลล์ (เชื้อที่มีการกลายพันธุ์ inhA promoter จะดื้อต่อทั้ง H และ Eto)',
     role: 'Component of Shorter MDR-TB Regimen (Pto/Eto in intensive phase) and Group C in Longer Regimens. High incidence of gastrointestinal intolerance.',
     roleTh: 'ยาในสูตรยาระยะสั้น MDR-TB (Pto/Eto ในระยะเข้มข้น 4-6 เดือน) และ Group C ในสูตรระยะยาว มีผลข้างเคียงทางเดินอาหารสูงมาก',
-    adultDose: '500 - 750 mg/day (Divided into 2-3 doses with food, max 1,000 mg/day)',
-    adultDoseTh: '500 - 750 มก./วัน แบ่งรับประทาน 2-3 ครั้งพร้อมอาหาร (สูงสุด 1,000 มก./วัน)',
+    adultDose: '15-20 mg/kg/day: 500 mg at 30-45 kg, 750 mg at 46-70 kg, 1,000 mg over 70 kg (usual upper dose 1 g/day). Once a day is advised; it may start as 2 divided doses until tolerance improves.',
+    adultDoseTh: '15-20 มก./กก./วัน: 500 มก. ที่ 30-45 กก. 750 มก. ที่ 46-70 กก. 1,000 มก. ที่มากกว่า 70 กก. (ขนาดสูงสุดตามปกติ 1 กรัม/วัน) แนะนำวันละครั้ง เริ่มแบ่งเป็น 2 ครั้งได้จนกว่าจะทนยาได้ดีขึ้น',
     weightBands: {
-      w35_49: '500 mg/day (1 tab BID)',
-      w50_69: '750 mg/day (1 tab TID or 250 mg AM + 500 mg PM)',
-      w70plus: '1,000 mg/day in divided doses',
-      note: 'In Shorter MDR regimen: 30-45 kg: 500 mg/d; 46-70 kg: 750 mg/d; >70 kg: 1,000 mg/d (15-20 mg/kg/d).'
+      rows: [['30-45 kg', '500 mg/day (2 capsules of 250 mg)'], ['46-55 kg', '750 mg/day (3 capsules)'], ['56-70 kg', '750 mg/day (3 capsules)'], ['> 70 kg', '1,000 mg/day (4 capsules)']],
+      note: 'NTP Table 6.6 and Table 6.3 (same doses). Once daily advised; can start with 2 divided doses until tolerance improves.'
     },
     pedDose: '15-20 mg/kg/day (Max 1,000 mg/day, divided into 2-3 doses)',
     pedDoseTh: '15-20 มก./กก./วัน (สูงสุด 1,000 มก./วัน แบ่ง 2-3 ครั้ง)',
@@ -597,11 +623,7 @@ const DRUGS_DATA = [
     },
     monitoring: ['MUST co-administer Pyridoxine (Vitamin B6) 100-200 mg/day', 'Thyroid Function Test (TSH, Free T4) at baseline and every 3 months (especially if used with PAS)', 'Monthly LFTs (AST, ALT, Bilirubin)', 'Antiemetic support during initial weeks of therapy'],
     monitoringTh: ['ต้องให้ยาวิตามินบี 6 (Pyridoxine) 100-200 มก./วัน ร่วมด้วยเสมอ', 'ตรวจการทำงานของต่อมไทรอยด์ (TSH, FT4) ก่อนเริ่มและทุก 3 เดือน (โดยเฉพาะเมื่อใช้ร่วมกับ PAS)', 'ตรวจการทำงานของตับ (LFTs) ทุกเดือน', 'พิจารณาให้ยาแก้อาเจียนเพื่อช่วยให้ผู้ป่วยทนต่อยาได้'],
-    interactions: [
-      { drug: 'p-Aminosalicylic Acid (PAS)', effect: 'Severe additive hypothyroidism and gastrointestinal toxicity. Monitor TSH and replace levothyroxine if needed.' },
-      { drug: 'Cycloserine / Isoniazid', effect: 'Additive neurotoxicity and seizure risk. High-dose Pyridoxine (B6) essential.' },
-      { drug: 'Alcohol', effect: 'Increases risk of psychosis and hepatitis. Abstain from alcohol.' }
-    ],
+    interactions: [{"drug":"Cycloserine","effect":"More neurotoxicity and more seizures. Give vitamin B6 (up to 200 mg a day); if no better, stop and restart at a lower dose (NTP Table 6.7)."},{"drug":"PAS","effect":"May add to liver toxicity and to hypothyroidism. Monitor liver enzymes and thyroid hormones (NTP Table 6.7)."},{"drug":"Alcohol","effect":"Affects mental state. Do not drink alcohol during treatment (NTP Table 6.7)."}],
     tags: ['hepatotoxic', 'neurotoxic']
   },
   {
@@ -617,36 +639,29 @@ const DRUGS_DATA = [
     textDark: 'text-slate-800',
     brandNamesTh: 'Akacin, Akicin, Siamik, Amikacin GPO',
     forms: 'Injection 250 mg/2 mL, 500 mg/2 mL',
-    mechanism: 'Binds bacterial 30S ribosomal subunit (rrs gene), causing misreading of mRNA and inhibition of protein synthesis. Rapidly bactericidal.',
-    mechanismTh: 'จับกับ 30S ribosomal subunit (ยีน rrs) ขัดขวางการสังเคราะห์โปรตีน มีฤทธิ์ฆ่าเชื้อรวดเร็ว',
+    mechanism: "An aminoglycoside that binds to the prokaryotic ribosome and inhibits protein synthesis. Bactericidal in vitro.",
+    mechanismTh: "ยากลุ่ม aminoglycoside จับกับไรโบโซมของแบคทีเรียและยับยั้งการสร้างโปรตีน ฆ่าเชื้อได้ในหลอดทดลอง",
     role: 'Second-line injectable in WHO Group C. Reserved for adults >= 18y when oral regimens cannot be constructed and susceptibility is confirmed. Streptomycin (S) is alternative.',
     roleTh: 'ยาฉีดกลุ่ม Group C สงวนไว้ใช้ในผู้ใหญ่อายุตั้งแต่ 18 ปีขึ้นไป เมื่อไม่สามารถจัดสูตรยากินได้ครบและมีผลตรวจยืนยันว่าไวต่อยา',
-    adultDose: '15-20 mg/kg/day IM or IV infusion once daily (Typical: 750-1,000 mg/day, 5-7 days/week)',
-    adultDoseTh: '15-20 มก./กก./วัน ฉีดเข้ากล้ามหรือหยดเข้าหลอดเลือดดำวันละครั้ง (ทั่วไป 750-1,000 มก./วัน 5-7 วันต่อสัปดาห์)',
+    adultDose: '15-20 mg/kg/day IM or IV once daily, 6-7 days a week: 625-1,000 mg by weight (usual upper dose 1 g/day).',
+    adultDoseTh: '15-20 มก./กก./วัน ฉีดเข้ากล้ามหรือหลอดเลือดดำวันละครั้ง 6-7 วันต่อสัปดาห์: 625-1,000 มก. ตามน้ำหนัก (ขนาดสูงสุดตามปกติ 1 กรัม/วัน)',
     weightBands: {
-      w35_49: '500 - 750 mg once daily',
-      w50_69: '750 - 1,000 mg once daily',
-      w70plus: '1,000 mg once daily (Max 1 g/day)',
-      note: 'In intensive phase, duration is usually 6-7 months based on clinical and culture response.'
+      rows: [['30-35 kg', '625 mg (2.5 mL of 500 mg/2 mL)'], ['36-45 kg', '750 mg (3 mL)'], ['46-55 kg', '750-1,000 mg (3-4 mL)'], ['56-70 kg', '1,000 mg (4 mL)'], ['> 70 kg', '1,000 mg (4 mL)']],
+      note: 'NTP Table 6.6. The weight-based dose is for 6 or 7 days a week. Usual upper dose 1 g/day.'
     },
-    pedDose: '15-20 mg/kg/day (Max 1,000 mg/day IV or IM)',
-    pedDoseTh: '15-20 มก./กก./วัน (สูงสุด 1,000 มก./วัน ฉีดเข้าหลอดเลือดดำหรือกล้ามเนื้อ)',
+    pedDose: "Not in the NTP children's table (7.1). The US label gives 15 mg/kg/day in 2 or 3 divided doses for children and older infants with normal kidney function (general infections, not TB).",
+    pedDoseTh: "ไม่มีในตารางยาวัณโรคในเด็กของ NTP (7.1) เอกสารกำกับยาของสหรัฐฯ ระบุ 15 มก./กก./วัน แบ่ง 2-3 ครั้งในเด็กและทารกโตที่ไตปกติ (การติดเชื้อทั่วไป ไม่ใช่วัณโรค)",
     renalDose: 'Decreased renal function: the 15 mg/kg dose may need to be given only 2-3 times a week to allow drug clearance. Severe kidney failure or dialysis: consult a nephrologist.',
     renalDoseTh: 'ไตทำงานลดลง: อาจต้องให้ขนาด 15 มก./กก. เพียงสัปดาห์ละ 2-3 ครั้งเพื่อให้ยาถูกขับออก ไตวายรุนแรงหรือฟอกไต: ปรึกษาอายุรแพทย์โรคไต',
     hepaticNote: 'Safe in liver disease. Excreted almost entirely unchanged in urine.',
     hepaticNoteTh: 'ปลอดภัยต่อตับ ขับออกทางไตเกือบทั้งหมด',
     pregnancy: 'CONTRAINDICATED IN PREGNANCY! Causes irreversible congenital deafness and vestibular damage in the fetus.',
     pregnancyTh: 'ห้ามใช้ในหญิงตั้งครรภ์เด็ดขาด! ทำให้ทารกในครรภ์หูหนวกถาวรและไตพิการ',
-    adminTiming: 'Administer as a slow IV infusion over 30-60 minutes or deep intramuscular injection.',
-    adminTimingTh: 'หยดเข้าหลอดเลือดดำช้าๆ ในเวลา 30-60 นาที หรือฉีดเข้ากล้ามเนื้อส่วนลึก',
-    adverseReactions: {
-      common: ['Injection site pain/induration', 'Mild proteinuria', 'Nausea, tinnitus (ringing in ears)'],
-      commonTh: ['เจ็บบริเวณที่ฉีดยา', 'โปรตีนรั่วในปัสสาวะเล็กน้อย', 'เสียงวิ้งในหู (Tinnitus)'],
-      severe: ['IRREVERSIBLE OTOTOXICITY (sensorineural high-frequency hearing loss, cochlear hair cell destruction)', 'VESTIBULAR TOXICITY (vertigo, ataxia, loss of balance)', 'NEPHROTOXICITY (acute tubular necrosis, renal failure)', 'Neuromuscular blockade (especially with anesthetics/paralytics)'],
-      severeTh: ['หูหนวกถาวร (สูญเสียการได้ยินเสียงความถี่สูง ประสาทหูเสื่อมถาวร)', 'เวียนศีรษะ ทรงตัวไม่อยู่ (Vestibular toxicity)', 'พิษต่อไต ไตวายเฉียบพลัน (Acute tubular necrosis)', 'กล้ามเนื้ออ่อนแรงเฉียบพลันจากการยับยั้ง neuromuscular']
-    },
-    monitoring: ['Monthly Pure Tone Audiometry (hearing test) - stop or switch if hearing loss at conversational or high frequencies detected', 'BUN, Serum Creatinine, and urinalysis every 2-4 weeks', 'Assess for vestibular symptoms (dizziness, balance difficulties) at every visit'],
-    monitoringTh: ['ตรวจการได้ยิน (Pure Tone Audiometry) ก่อนเริ่มและทุกเดือน หากพบการได้ยินลดลงต้องหยุดยาทันที', 'ตรวจการทำงานของไต BUN/Cr ทุก 2-4 สัปดาห์', 'ประเมินอาการเวียนศีรษะ การทรงตัวทุกครั้งที่พบแพทย์'],
+    adminTiming: "Intramuscular, or intravenous infusion over 30 to 60 minutes in adults.",
+    adminTimingTh: "ฉีดเข้ากล้ามเนื้อ หรือหยดเข้าหลอดเลือดดำใน 30-60 นาทีในผู้ใหญ่",
+    adverseReactions: {"common":["Tinnitus","Albuminuria, red and white cells and casts in the urine"],"commonTh":["หูอื้อ (tinnitus)","ตรวจพบ albumin, เม็ดเลือดแดงและขาว และ casts ในปัสสาวะ"],"severe":["Ototoxicity: dizziness, vertigo, tinnitus, hearing loss; usually irreversible","Nephrotoxicity: creatinine rise, oliguria, azotemia; greater with kidney damage, high doses or long courses","Neuromuscular blockade and respiratory paralysis, especially with anaesthetics or muscle relaxants"],"severeTh":["พิษต่อหู: เวียนศีรษะ บ้านหมุน หูอื้อ การได้ยินลดลง มักไม่กลับคืน","พิษต่อไต: creatinine สูงขึ้น ปัสสาวะออกน้อย azotemia พบมากขึ้นเมื่อไตเสียหาย ใช้ขนาดสูง หรือใช้ยานาน","neuromuscular blockade และกล้ามเนื้อหายใจอ่อนแรง โดยเฉพาะเมื่อให้ร่วมกับยาสลบหรือยาคลายกล้ามเนื้อ"]},
+    monitoring: ["BUN and creatinine before treatment, at weeks 2 and 4, then every month (NTP Table 6.9)","Hearing test before treatment; repeat if symptoms; consider audiometry (NTP Table 6.9)","Ask about dizziness, vertigo, tinnitus or hearing loss at each visit; these need a dose change or stopping the drug (amikacin label)"],
+    monitoringTh: ["ตรวจ BUN และ creatinine ก่อนเริ่มรักษา สัปดาห์ที่ 2 และ 4 จากนั้นทุกเดือน (NTP ตาราง 6.9)","ตรวจการได้ยินก่อนเริ่มรักษา ตรวจซ้ำเมื่อมีอาการ พิจารณาส่ง audiometry (NTP ตาราง 6.9)","ถามอาการเวียนศีรษะ บ้านหมุน หูอื้อหรือการได้ยินลดลงทุกครั้งที่มาพบ ต้องปรับขนาดหรือหยุดยา (เอกสารกำกับยา amikacin)"],
     interactions: [
       { drug: 'Vancomycin / Amphotericin B / Colistin / Cisplatin', effect: 'Markedly synergistic nephrotoxicity and ototoxicity. Avoid concurrent combination.' },
       { drug: 'Loop diuretics (Furosemide)', effect: 'Increases ototoxicity risk. Avoid high-dose furosemide.' },
@@ -671,13 +686,11 @@ const DRUGS_DATA = [
     mechanismTh: 'ยับยั้งเอนไซม์ dihydropteroate synthase ขัดขวางการสังเคราะห์กรดโฟลิกของเชื้อวัณโรค',
     role: 'Group C reserve agent for MDR-TB regimens when other core drugs cannot be used due to extensive resistance or intolerance.',
     roleTh: 'ยาใน WHO Group C สำหรับสูตรยาระยะยาวเมื่อยาขนานอื่นไม่สามารถใช้ได้',
-    adultDose: '8 - 12 g/day in 2 to 3 divided doses (Typical: 4 g BID or 4 g TID)',
-    adultDoseTh: '8 - 12 กรัม/วัน แบ่งให้วันละ 2-3 ครั้ง (ครั้งละ 4 กรัม วันละ 2-3 ครั้ง)',
+    adultDose: '8-12 g/day in 2-3 divided doses: one 4 g sachet twice a day up to 70 kg, 1 to 1.5 sachets twice a day over 70 kg (usual upper dose 12 g/day).',
+    adultDoseTh: '8-12 กรัม/วัน แบ่งให้วันละ 2-3 ครั้ง: ซอง 4 กรัม ครั้งละ 1 ซอง วันละ 2 ครั้งในน้ำหนักไม่เกิน 70 กก. และครั้งละ 1-1.5 ซอง วันละ 2 ครั้งในน้ำหนักมากกว่า 70 กก. (ขนาดสูงสุดตามปกติ 12 กรัม/วัน)',
     weightBands: {
-      w35_49: '8 g/day (4 g BID)',
-      w50_69: '8 - 12 g/day (4 g BID or TID)',
-      w70plus: '12 g/day (4 g TID)',
-      note: 'Administer with acidic foods (yogurt, applesauce, orange juice) to protect the acid-resistant granule coating.'
+      rows: [['30-70 kg', '4 g sachet, 1 twice a day (8 g/day)'], ['> 70 kg', '4 g sachet, 1 to 1.5 twice a day (8-12 g/day)']],
+      note: 'NTP Table 6.6 (PAS sodium salt sachet equals 4 g PAS acid). Give with acidic food (yogurt, applesauce, orange juice) so the acid-resistant granule coating is protected.'
     },
     pedDose: '200-300 mg/kg/day in 2-4 divided doses (Max 10 g/day)',
     pedDoseTh: '200-300 มก./กก./วัน แบ่งให้ 2-4 ครั้ง (สูงสุด 10 กรัม/วัน)',
@@ -695,13 +708,9 @@ const DRUGS_DATA = [
       severe: ['Severe hypothyroidism and goiter (additive with Ethionamide)', 'Drug-induced hepatitis / jaundice', 'Hypersensitivity syndrome (fever, rash, eosinophilia)', 'Hemolytic anemia in G6PD deficiency'],
       severeTh: ['ภาวะไทรอยด์ทำงานต่ำและต่อมไทรอยด์โต (Hypothyroidism / Goiter เสี่ยงสูงมากเมื่อใช้ร่วมกับ Eto)', 'ตับอักเสบจากยา', 'กลุ่มอาการแพ้ยารุนแรง (ไข้ ผื่น เม็ดเลือดขาวอีโอซิโนฟิลสูง)', 'เม็ดเลือดแดงแตกในผู้ป่วย G6PD']
     },
-    monitoring: ['Thyroid function tests (TSH, FT4) at baseline and every 3 months (especially if co-prescribed with Ethionamide)', 'Liver function tests (LFTs) monthly', 'Monitor for severe GI intolerance and dehydration'],
-    monitoringTh: ['ตรวจการทำงานของต่อมไทรอยด์ (TSH, FT4) ก่อนเริ่มและทุก 3 เดือน', 'ตรวจการทำงานของตับ (LFTs) ทุกเดือน', 'ประเมินการทนต่อยาทางเดินอาหารและการขาดน้ำ'],
-    interactions: [
-      { drug: 'Ethionamide / Prothionamide', effect: 'Pronounced synergistic hypothyroidism (up to 40% incidence). Regular TSH monitoring required; add Levothyroxine if needed.' },
-      { drug: 'Digoxin', effect: 'PAS may reduce oral absorption of digoxin by up to 30%. Monitor digoxin levels.' },
-      { drug: 'Isoniazid (H)', effect: 'PAS inhibits acetylation of H, increasing free H serum concentrations.' }
-    ],
+    monitoring: ["Liver enzymes (NTP Table 6.7)","Thyroid hormones (T3, T4, TSH): hypothyroidism can occur, more with ethionamide; levothyroxine may be given and its dose may need to go up (NTP Table 6.7)","Digoxin level if the patient takes digoxin (NTP Table 6.7)"],
+    monitoringTh: ["ตรวจ liver enzymes (NTP ตาราง 6.7)","ตรวจฮอร์โมนไทรอยด์ (T3, T4, TSH) อาจเกิดภาวะต่อมไทรอยด์ทำงานน้อย พบมากขึ้นเมื่อใช้ร่วมกับ ethionamide อาจให้ levothyroxine และอาจต้องเพิ่มขนาด (NTP ตาราง 6.7)","ตรวจระดับ digoxin ในผู้ป่วยที่ใช้ digoxin (NTP ตาราง 6.7)"],
+    interactions: [{"drug":"Ethionamide / Prothionamide","effect":"May add to liver toxicity and to hypothyroidism. Monitor liver enzymes and T3, T4, TSH; levothyroxine may be needed (NTP Table 6.7)."},{"drug":"Digoxin","effect":"PAS lowers the digoxin level. Monitor digoxin levels (NTP Table 6.7)."},{"drug":"Isoniazid (H)","effect":"The NTP lists an effect of PAS on isoniazid through reduced acetylation; the table text does not say how large it is (NTP Table 6.7)."}],
     tags: ['hepatotoxic']
   },
   {
@@ -717,8 +726,8 @@ const DRUGS_DATA = [
     textDark: 'text-cyan-800',
     brandNamesTh: 'Generic rifapentine (Infinity); Priftin registration cancelled',
     forms: 'FC tab 300 mg; Dispersible tab 150 mg; Rifapentine + isoniazid tab 300 + 300 mg (LTBI)',
-    mechanism: 'Inhibits bacterial RNA polymerase. Long half-life (13-17 hours) allows weekly (3HP) or daily short-course (1HP) administration for LTBI.',
-    mechanismTh: 'ยับยั้ง RNA polymerase ค่าครึ่งชีวิตยาวนาน (13-17 ชั่วโมง) ทำให้สามารถให้แบบสัปดาห์ละ 1 ครั้ง (สูตร 3HP) หรือวันละครั้ง 1 เดือน (1HP)',
+    mechanism: "A cyclopentyl rifamycin that inhibits DNA-dependent RNA polymerase by preventing the start of RNA chain formation, which stops RNA synthesis and kills the bacterium. It does not affect mammalian cells at active concentrations.",
+    mechanismTh: "ยากลุ่ม cyclopentyl rifamycin ยับยั้ง DNA-dependent RNA polymerase โดยป้องกันการเริ่มสร้างสาย RNA ทำให้การสร้าง RNA หยุดและเชื้อตาย ไม่มีผลต่อเซลล์สัตว์เลี้ยงลูกด้วยนมที่ความเข้มข้นที่ออกฤทธิ์",
     role: 'Pivotal frontline medicine for Tuberculosis Preventive Treatment (TPT): 3HP regimen (12 weekly doses) and 1HP regimen (28 daily doses).',
     roleTh: 'ยาหลักในการรักษาการติดเชื้อวัณโรคระยะแฝง (TPT) สูตร 3HP (สัปดาห์ละ 1 ครั้ง นาน 12 สัปดาห์) และสูตร 1HP (วันละ 1 ครั้ง นาน 1 เดือน)',
     adultDose: '3HP: 900 mg ONCE WEEKLY with Isoniazid 900 mg x 12 weeks. 1HP: 600 mg ONCE DAILY with Isoniazid 300 mg x 28 days.',
@@ -737,8 +746,8 @@ const DRUGS_DATA = [
     hepaticNoteTh: 'เอนไซม์ตับอาจสูงขึ้น เฝ้าระวังอาการตับอักเสบและหยุดยาหากมีอาการ ในผู้ที่ค่าตับผิดปกติหรือมีโรคตับ ให้เฉพาะเมื่อจำเป็นและอยู่ภายใต้การดูแลใกล้ชิด เภสัชจลนศาสตร์ใกล้เคียงกันในตับบกพร่องเล็กน้อยถึงรุนแรง',
     pregnancy: 'Based on animal data, may cause fetal harm; human data are not enough to establish a drug-associated risk.',
     pregnancyTh: 'จากข้อมูลในสัตว์ อาจเป็นอันตรายต่อทารก ข้อมูลในมนุษย์ยังไม่เพียงพอที่จะสรุปความเสี่ยงจากยา',
-    adminTiming: 'Take with food or a meal to increase absorption and decrease stomach irritation.',
-    adminTimingTh: 'รับประทานพร้อมอาหารเพื่อเพิ่มการดูดซึมและลดการระคายเคืองกระเพาะอาหาร',
+    adminTiming: "Take with meals: food raises absorption and may reduce stomach upset, nausea and vomiting. If the patient cannot swallow tablets they can be crushed into a little soft food that is eaten at once.",
+    adminTimingTh: "รับประทานพร้อมมื้ออาหาร อาหารเพิ่มการดูดซึมและอาจลดอาการระคายเคืองกระเพาะ คลื่นไส้ อาเจียน ถ้ากลืนเม็ดยาไม่ได้ให้บดผสมอาหารอ่อนปริมาณน้อยและกินให้หมดทันที",
     adverseReactions: {
       common: ['Orange-red discoloration of urine and body secretions (benign)', 'Nausea, vomiting, dyspepsia', 'Headache, fatigue'],
       commonTh: ['ปัสสาวะ น้ำตา เหงื่อ เปลี่ยนเป็นสีส้มแดง (ไม่อันตราย)', 'คลื่นไส้ อาเจียน แน่นท้อง', 'ปวดศีรษะ อ่อนเพลีย'],
@@ -747,10 +756,7 @@ const DRUGS_DATA = [
     },
     monitoring: ['Screen for symptoms of active TB prior to initiating preventive treatment', 'Assess for flu-like syndrome or rash after weekly doses', 'Baseline and periodic LFTs in individuals with risk factors (HIV, viral hepatitis, pregnancy, heavy alcohol use)'],
     monitoringTh: ['ต้องคัดกรองให้แน่ใจว่าไม่มีอาการของ active TB ก่อนเริ่มยา TPT เสมอ', 'สังเกตอาการแพ้คล้ายหวัดใหญ่หลังกินยารายสัปดาห์', 'ตรวจ LFTs ในผู้มีความเสี่ยงต่อโรคตับ'],
-    interactions: [
-      { drug: 'CYP3A4 & P-gp Substrates', effect: 'Potent enzyme inducer similar to Rifampicin. Markedly reduces concentrations of PIs, DOACs, warfarin, oral contraceptives.' },
-      { drug: 'Efavirenz (EFV) / Dolutegravir (DTG)', effect: 'Can be used with 3HP once weekly in HIV patients on EFV or DTG (DTG does not need dose doubling with once-weekly 3HP, but requires expert guidance).' }
-    ],
+    interactions: [{"drug":"Drugs metabolised by CYP450 (protease inhibitors, some reverse transcriptase inhibitors, hormonal contraception)","effect":"Rifapentine induces these enzymes and can cause a significant fall in their levels and loss of effect (label 5.6)."}],
     tags: ['cyp-inducer', 'hepatotoxic']
   },
   {
@@ -766,8 +772,8 @@ const DRUGS_DATA = [
     textDark: 'text-slate-700',
     brandNamesTh: 'Strepto',
     forms: 'Powder for injection 1 g',
-    mechanism: 'Aminoglycoside binding to 30S ribosomal subunit. Bactericidal against extracellular multiplying bacilli.',
-    mechanismTh: 'ยาปฏิชีวนะกลุ่ม aminoglycoside จับกับ 30S ribosome ขัดขวางการสังเคราะห์โปรตีน',
+    mechanism: "A bactericidal antibiotic that acts by interfering with normal protein synthesis.",
+    mechanismTh: "ยาปฏิชีวนะที่ฆ่าเชื้อโดยรบกวนการสร้างโปรตีนตามปกติของแบคทีเรีย",
     role: 'Historical first-line injectable. Currently alternative to Amikacin in WHO Group C when Amikacin is unavailable and S susceptibility is proven.',
     roleTh: 'ยาฉีดดั้งเดิม ปัจจุบันเป็นยาทางเลือกใน Group C กรณีไม่มี Amikacin และต้องมีผลทดสอบว่าไม่ดื้อต่อยานี้',
     adultDose: '12-18 mg/kg/day IM (Standard: 750-1,000 mg once daily, max 1 g/day)',
@@ -778,28 +784,70 @@ const DRUGS_DATA = [
       w70plus: '1,000 mg once daily (Max 1 g; in elderly > 60y: reduce to 500-750 mg)',
       note: 'In elderly patients (> 60 years), reduce maximum daily dose to 500-750 mg.'
     },
-    pedDose: '15-20 mg/kg/day IM (Max 1 g/day)',
-    pedDoseTh: '15-20 มก./กก./วัน ฉีดเข้ากล้าม (สูงสุด 1 กรัม/วัน)',
+    pedDose: "Not in the NTP children's table (7.1). The US label for drug-resistant TB gives children 20-40 mg/kg daily, maximum 1 g.",
+    pedDoseTh: "ไม่มีในตารางยาวัณโรคในเด็กของ NTP (7.1) เอกสารกำกับยาของสหรัฐฯ สำหรับวัณโรคดื้อยาระบุเด็ก 20-40 มก./กก./วัน สูงสุด 1 กรัม",
     renalDose: 'Decreased renal function: the 15 mg/kg dose may need to be given only 2-3 times a week to allow drug clearance. Severe kidney failure or dialysis: consult a nephrologist.',
     renalDoseTh: 'ไตทำงานลดลง: อาจต้องให้ขนาด 15 มก./กก. เพียงสัปดาห์ละ 2-3 ครั้งเพื่อให้ยาถูกขับออก ไตวายรุนแรงหรือฟอกไต: ปรึกษาอายุรแพทย์โรคไต',
     hepaticNote: 'Excreted by glomerular filtration (kidneys); the label gives no liver warning.',
     hepaticNoteTh: 'ขับออกทางไตโดยการกรองที่โกลเมอรูลัส เอกสารกำกับยาไม่มีคำเตือนเรื่องตับ',
     pregnancy: 'CONTRAINDICATED in pregnancy! Risk of congenital ototoxicity and permanent deafness.',
     pregnancyTh: 'ห้ามใช้ในหญิงตั้งครรภ์เด็ดขาด! ทำให้ทารกในครรภ์หูหนวกถาวร',
-    adminTiming: 'Deep intramuscular injection into gluteal muscle.',
-    adminTimingTh: 'ฉีดเข้ากล้ามเนื้อส่วนลึก (สะโพก)',
-    adverseReactions: {
-      common: ['Pain at injection site, numbness around mouth / paresthesias'],
-      commonTh: ['เจ็บบริเวณที่ฉีด ชาและเสียวแปลบรอบปาก'],
-      severe: ['Ototoxicity (cochlear hearing loss & vestibular vertigo)', 'Nephrotoxicity / renal failure', 'Hypersensitivity anaphylaxis'],
-      severeTh: ['ประสาทหูเสื่อมถาวรและเวียนศีรษะทรงตัวไม่ได้', 'พิษต่อไต ไตวายเฉียบพลัน', 'แพ้ยารุนแรง']
-    },
-    monitoring: ['Audiometry monthly', 'BUN, Serum Creatinine regularly', 'Vestibular evaluation'],
-    monitoringTh: ['ตรวจการได้ยิน (Audiometry) ทุกเดือน', 'ตรวจการทำงานของไต BUN/Cr สม่ำเสมอ'],
-    interactions: [
-      { drug: 'Other nephrotoxic / ototoxic drugs (Vancomycin, Furosemide)', effect: 'Increased risk of kidney failure and deafness.' }
-    ],
+    adminTiming: "Intramuscular only. The preferred site in adults is the upper outer quadrant of the buttock; alternate the injection sites.",
+    adminTimingTh: "ฉีดเข้ากล้ามเนื้อเท่านั้น ตำแหน่งที่แนะนำในผู้ใหญ่คือสะโพกส่วนบนด้านนอก และสลับตำแหน่งที่ฉีด",
+    adverseReactions: {"common":["Vestibular toxicity (nausea, vomiting, vertigo)","Paresthesia of the face","Rash, fever, urticaria, eosinophilia"],"commonTh":["พิษต่อระบบการทรงตัว (คลื่นไส้ อาเจียน เวียนศีรษะบ้านหมุน)","ชาบริเวณใบหน้า","ผื่น ไข้ ลมพิษ eosinophilia"],"severe":["Ototoxicity: vestibular damage is more likely than cochlear damage and is often irreversible","Nephrotoxicity","Respiratory paralysis from neuromuscular blockade","Hypersensitivity, including anaphylaxis"],"severeTh":["พิษต่อหู: เสี่ยงต่อระบบการทรงตัวมากกว่าประสาทหูชั้นใน และมักไม่กลับคืน","พิษต่อไต","กล้ามเนื้อหายใจอ่อนแรงจาก neuromuscular blockade","แพ้ยา รวมถึง anaphylaxis"]},
+    monitoring: ["BUN and creatinine before treatment, at weeks 2 and 4, then every month (NTP Table 6.9)","Hearing test before treatment; repeat if symptoms; consider audiometry (NTP Table 6.9)","Ask about dizziness, vertigo, tinnitus or hearing loss at each visit; these need a dose change or stopping the drug (streptomycin label)"],
+    monitoringTh: ["ตรวจ BUN และ creatinine ก่อนเริ่มรักษา สัปดาห์ที่ 2 และ 4 จากนั้นทุกเดือน (NTP ตาราง 6.9)","ตรวจการได้ยินก่อนเริ่มรักษา ตรวจซ้ำเมื่อมีอาการ พิจารณาส่ง audiometry (NTP ตาราง 6.9)","ถามอาการเวียนศีรษะ บ้านหมุน หูอื้อหรือการได้ยินลดลงทุกครั้งที่มาพบ ต้องปรับขนาดหรือหยุดยา (เอกสารกำกับยา streptomycin)"],
+    interactions: [{"drug":"Other neurotoxic or nephrotoxic drugs (neomycin, kanamycin, gentamicin, cephaloridine, paromomycin, viomycin, polymyxin B, colistin, tobramycin, cyclosporine)","effect":"Concurrent or sequential use should be avoided (label warning)."},{"drug":"Ethacrynic acid, mannitol, furosemide and possibly other diuretics","effect":"Increase the ototoxic effect of streptomycin (label)."},{"drug":"Anaesthetics, muscle relaxants","effect":"Respiratory paralysis from neuromuscular blockade, especially soon after anaesthesia or muscle relaxants (label)."}],
     tags: ['ototoxic', 'nephrotoxic', 'renal-adjust']
+  },
+  {
+    id: 'Pa',
+    code: 'Pa',
+    name: 'Pretomanid',
+    nameTh: 'พรีโทมานิด',
+    whoGroup: 'BPaL',
+    groupLabel: 'Only as part of the BPaL regimen (with bedaquiline and linezolid)',
+    color: '#475569', // Slate
+    bgLight: 'bg-slate-50',
+    borderLight: 'border-slate-200',
+    textDark: 'text-slate-700',
+    brandNamesTh: 'Dovprela (Mylan; Atlanta Medicare). Not found in the Thai FDA register on 12 Dec 2026',
+    forms: 'Tab 200 mg (pack of 26)',
+    mechanism: "A nitroimidazooxazine. It kills actively replicating M. tuberculosis by inhibiting mycolic acid synthesis, which blocks cell wall production. In non-replicating bacteria under low oxygen it acts as a respiratory poison after releasing nitric oxide. Both need nitro-reduction inside the bacterium by the enzyme Ddn.",
+    mechanismTh: "ยากลุ่ม nitroimidazooxazine ฆ่าเชื้อวัณโรคที่กำลังแบ่งตัวโดยยับยั้งการสร้างกรดไมโคลิกจึงสร้างผนังเซลล์ไม่ได้ ในเชื้อที่ไม่แบ่งตัวภายใต้ภาวะออกซิเจนต่ำ ยาปล่อยไนตริกออกไซด์และทำหน้าที่เป็นพิษต่อการหายใจของเชื้อ ทั้งสองกลไกต้องอาศัย nitro-reduction ภายในเชื้อด้วยเอนไซม์ Ddn",
+    role: 'Used only as part of BPaL (bedaquiline + pretomanid + linezolid) for XDR-TB, or MDR-TB that is treatment-intolerant or not responding. In Thailand BPaL was being imported for operational research when NTP 2021 was written.',
+    roleTh: 'ใช้เฉพาะเป็นส่วนหนึ่งของสูตร BPaL (bedaquiline + pretomanid + linezolid) ในวัณโรคดื้อยาหลายขนานชนิดรุนแรงมาก หรือวัณโรคดื้อยาหลายขนานที่ทนยาไม่ได้หรือไม่ตอบสนอง ในปี 2564 ประเทศไทยอยู่ระหว่างนำเข้าเพื่อใช้ในรูปแบบ operational research',
+    adultDose: '200 mg once daily (26 weeks, with bedaquiline and linezolid; may be extended beyond 26 weeks if needed)',
+    adultDoseTh: '200 มก. วันละครั้ง (นาน 26 สัปดาห์ ร่วมกับ bedaquiline และ linezolid ขยายได้เกิน 26 สัปดาห์หากจำเป็น)',
+    weightBands: {
+      rows: [['Adult', '200 mg once daily'], ['Duration', '26 weeks']],
+      note: 'No weight-based dose. Stop the whole regimen if bedaquiline or pretomanid is stopped, or if linezolid is stopped permanently in the first 4 weeks.'
+    },
+    pedDose: 'Not given in the sources read: the dose above is for adults.',
+    pedDoseTh: 'ไม่ได้ระบุในแหล่งข้อมูลที่อ่าน: ขนาดข้างต้นสำหรับผู้ใหญ่',
+    renalDose: 'The effect of renal impairment on safety, effectiveness and pharmacokinetics is not known; the label gives no renal dose adjustment.',
+    renalDoseTh: 'ยังไม่ทราบผลของไตบกพร่องต่อความปลอดภัย ประสิทธิผล และเภสัชจลนศาสตร์ เอกสารกำกับยาไม่ได้ระบุการปรับขนาดยาในโรคไต',
+    hepaticNote: 'The effect of hepatic impairment is not known. Hepatotoxicity is a warning: check liver tests at baseline, at 2 weeks and then monthly.',
+    hepaticNoteTh: 'ยังไม่ทราบผลของตับบกพร่อง พิษต่อตับเป็นคำเตือน ตรวจการทำงานของตับก่อนเริ่มยา ที่ 2 สัปดาห์ และทุกเดือน',
+    pregnancy: 'No data in pregnant women. When given with bedaquiline and linezolid, the pregnancy information of those two drugs also applies. No information on human milk (found in rat milk).',
+    pregnancyTh: 'ไม่มีข้อมูลในหญิงตั้งครรภ์ เมื่อใช้ร่วมกับ bedaquiline และ linezolid ให้ใช้ข้อมูลการตั้งครรภ์ของยาสองตัวนั้นด้วย ไม่มีข้อมูลในน้ำนมมนุษย์ (พบในน้ำนมหนู)',
+    adminTiming: 'Once daily with food; swallow whole with water. High-fat meals raise drug levels.',
+    adminTimingTh: 'วันละครั้งพร้อมอาหาร กลืนทั้งเม็ดพร้อมน้ำ อาหารไขมันสูงทำให้ระดับยาสูงขึ้น',
+    adverseReactions: {
+      common: ['Nausea, vomiting, diarrhoea', 'Headache, dizziness', 'Acne, rash, itching', 'Raised liver enzymes'],
+      commonTh: ['คลื่นไส้ อาเจียน ท้องเสีย', 'ปวดศีรษะ เวียนศีรษะ', 'สิว ผื่น คัน', 'เอนไซม์ตับสูงขึ้น'],
+      severe: ['QT prolongation', 'Hepatotoxicity', 'Myelosuppression (anaemia, leucopenia, thrombocytopenia)', 'Peripheral or optic neuropathy', 'Lactic acidosis'],
+      severeTh: ['QT ยาวขึ้น', 'พิษต่อตับ', 'ไขกระดูกถูกกด (โลหิตจาง เม็ดเลือดขาวต่ำ เกล็ดเลือดต่ำ)', 'ปลายประสาทหรือประสาทตาอักเสบ', 'ภาวะกรดแลคติก']
+    },
+    monitoring: ['ECG before treatment, then at 2, 12 and 24 weeks', 'Blood count and liver tests at baseline, 2 weeks, then monthly', 'Calcium, magnesium and potassium at baseline (repeat if QT is prolonged)', 'Lactic acidosis (bicarbonate, lactate) if recurrent nausea or vomiting; vision'],
+    monitoringTh: ['ตรวจคลื่นไฟฟ้าหัวใจก่อนเริ่มยา แล้วที่ 2, 12 และ 24 สัปดาห์', 'ตรวจความสมบูรณ์ของเลือดและการทำงานของตับก่อนเริ่มยา ที่ 2 สัปดาห์ และทุกเดือน', 'ตรวจแคลเซียม แมกนีเซียม และโพแทสเซียมก่อนเริ่มยา (ตรวจซ้ำหาก QT ยาว)', 'ตรวจภาวะกรดแลคติก (bicarbonate, lactate) หากคลื่นไส้อาเจียนซ้ำ และตรวจการมองเห็น'],
+    interactions: [
+      { drug: 'Rifampicin, rifapentine, rifabutin, efavirenz, etravirine, carbamazepine, phenytoin', effect: 'Moderate or strong CYP3A4 inducers: lower pretomanid exposure.' },
+      { drug: 'Warfarin and other CYP2C8, 2C9, 2C19 substrates', effect: 'Pretomanid may reduce their effect.' },
+      { drug: 'Alcohol, St. John wort', effect: 'Alcohol adds to liver toxicity; St. John wort lowers pretomanid exposure.' },
+      { drug: 'OAT3, OATP1B3, BCRP and P-gp substrates (for example methotrexate, statins, digoxin, dabigatran)', effect: 'Pretomanid may raise their levels.' }
+    ],
+    tags: ['hepatotoxic', 'qt-prolong', 'neurotoxic', 'ocular', 'myelosuppression']
   },
   {
     id: 'Mpm',
@@ -814,17 +862,15 @@ const DRUGS_DATA = [
     textDark: 'text-cyan-800',
     brandNamesTh: 'Meropenem: Mapenem, Monem, Penem, Meronem · Imipenem-cilastatin: Tienam, Sianem',
     forms: 'Meropenem powder for injection 500 mg, 1 g; Imipenem + cilastatin powder for injection 500 + 500 mg; with amoxicillin-clavulanate tab 500 + 125 mg',
-    mechanism: 'Beta-lactam carbapenem inhibiting peptidoglycan transpeptidases. MUST be co-administered with clavulanic acid to inhibit mycobacterial beta-lactamase (BlaC).',
-    mechanismTh: 'ยาปฏิชีวนะกลุ่ม Carbapenem ยับยั้งผนังเซลล์ ต้องให้ร่วมกับ Clavulanic acid (เช่น Amoxicillin/Clavulanate) เสมอ เพื่อยับยั้งเอนไซม์เบต้าแลกทาเมสของเชื้อวัณโรค',
+    mechanism: "A carbapenem: its bactericidal action comes from inhibiting cell wall synthesis by binding penicillin-binding proteins. In MDR-TB it is always used with clavulanate (NTP Table 6.6).",
+    mechanismTh: "ยากลุ่ม carbapenem ออกฤทธิ์ฆ่าเชื้อโดยยับยั้งการสร้างผนังเซลล์ผ่านการจับกับ penicillin-binding proteins ในวัณโรคดื้อยาต้องใช้ร่วมกับ clavulanate เสมอ (NTP ตาราง 6.6)",
     role: 'Group C companion agent in extensive pre-XDR and XDR-TB regimens when other oral drugs are exhausted.',
     roleTh: 'ยากลุ่ม Group C ในสูตรวัณโรคดื้อยาขั้นรุนแรง pre-XDR และ XDR-TB เมื่อไม่สามารถใช้ยาขนานอื่นได้',
-    adultDose: 'Mpm 1 g IV every 8 hours (or 2 g IV every 12h) PLUS oral Co-amoxiclav 500/125 mg BID or TID',
-    adultDoseTh: 'Meropenem 1 กรัม หยดเข้าหลอดเลือดดำทุก 8 ชม. (หรือ 2 กรัม ทุก 12 ชม.) ร่วมกับยากิน Co-amoxiclav (Augmentin) 500/125 มก. วันละ 2-3 ครั้ง',
+    adultDose: 'Meropenem 1 g IV three times a day, or 2 g IV twice a day. Imipenem-cilastatin: 1 g + 1 g IV twice a day (2 vials of 500 mg + 500 mg). Always with clavulanate: amoxicillin-clavulanate 500/125 mg, 1 tablet twice a day.',
+    adultDoseTh: 'Meropenem 1 กรัม หยดเข้าหลอดเลือดดำวันละ 3 ครั้ง หรือ 2 กรัม วันละ 2 ครั้ง Imipenem-cilastatin 1 กรัม + 1 กรัม (2 ขวด ขวดละ 500 + 500 มก.) วันละ 2 ครั้ง ใช้ร่วมกับ clavulanate เสมอ: amoxicillin-clavulanate 500/125 มก. ครั้งละ 1 เม็ด วันละ 2 ครั้ง',
     weightBands: {
-      w35_49: '1 g IV TID + Clavulanate',
-      w50_69: '1 g IV TID + Clavulanate',
-      w70plus: '1 g IV TID (or 2 g IV BID) + Clavulanate',
-      note: 'Oral Amoxicillin/Clavulanate is taken solely to provide clavulanate; amoxicillin is not counted as an active anti-TB drug.'
+      rows: [['Meropenem', '1 g IV 3 times a day, or 2 g IV twice a day'], ['Imipenem-cilastatin', '1 g + 1 g IV twice a day'], ['Clavulanate', 'Amoxicillin-clavulanate 500/125 mg, 1 tablet twice a day']],
+      note: 'NTP Table 6.6, same doses for every weight. Use only with clavulanate. Amoxicillin is not counted as an active anti-TB drug.'
     },
     pedDose: 'Mpm: 60-120 mg/kg/day IV divided every 8 hours. Co-amoxiclav: 50 mg/kg/day divided twice daily.',
     pedDoseTh: 'Meropenem: 60-120 มก./กก./วัน แบ่งฉีดทุก 8 ชม. ร่วมกับ Co-amoxiclav 50 มก./กก./วัน แบ่ง 2 ครั้ง',
@@ -834,19 +880,17 @@ const DRUGS_DATA = [
     hepaticNoteTh: 'โรคตับไม่เปลี่ยนเภสัชจลนศาสตร์ของ meropenem',
     pregnancy: 'Insufficient human data; no fetal toxicity or malformations in rats and monkeys. Old US category B.',
     pregnancyTh: 'ข้อมูลในมนุษย์ไม่เพียงพอ ไม่พบพิษหรือความพิการต่อทารกในหนูและลิง จัดเป็น category B เดิมของสหรัฐฯ',
-    adminTiming: 'Administer IV over 30-60 minutes. Give oral clavulanic acid 30-60 minutes prior to carbapenem infusion.',
-    adminTimingTh: 'หยดเข้าหลอดเลือดดำใน 30-60 นาที และให้รับประทาน Co-amoxiclav ก่อนเริ่มหยดยาฉีดประมาณ 30 นาที',
+    adminTiming: "Intravenous infusion over about 15 to 30 minutes (US label). It is given together with oral amoxicillin-clavulanate for the clavulanate (NTP Table 6.6); the timing between the two is not in the sources read.",
+    adminTimingTh: "หยดเข้าหลอดเลือดดำประมาณ 15-30 นาที (เอกสารกำกับยาของสหรัฐฯ) ให้ร่วมกับ amoxicillin-clavulanate ชนิดกินเพื่อให้ได้ clavulanate (NTP ตาราง 6.6) ยังไม่มีข้อมูลเรื่องช่วงเวลาระหว่างยาสองตัวในแหล่งที่อ่าน",
     adverseReactions: {
       common: ['Nausea, diarrhea, headache, injection phlebitis'],
       commonTh: ['คลื่นไส้ ถ่ายเหลว ปวดศีรษะ หลอดเลือดดำอักเสบ'],
       severe: ['Seizures (higher with Imipenem than Meropenem)', 'Severe hypersensitivity (anaphylaxis)', 'Clostridioides difficile colitis'],
       severeTh: ['อาการชัก (Imipenem เกิดได้บ่อยกว่า Meropenem)', 'การแพ้ยารุนแรง', 'ลำไส้อักเสบจากเชื้อ C. difficile']
     },
-    monitoring: ['Renal function (BUN/Cr)', 'Monitor for seizure history or symptoms', 'CBC and LFTs periodically'],
-    monitoringTh: ['ตรวจการทำงานของไต BUN/Cr เพื่อปรับขนาดยา', 'เฝ้าระวังอาการชัก'],
-    interactions: [
-      { drug: 'Valproic Acid / Sodium Valproate', effect: 'CONTRAINDICATED! Carbapenems cause precipitous drop in valproate levels -> breakthrough seizures.' }
-    ],
+    monitoring: ["Kidney function: the dose and interval are adjusted to creatinine clearance (label)","Seizures: carbapenems can cause them, and valproate use needs attention (label warnings 5.5)"],
+    monitoringTh: ["การทำงานของไต: ปรับขนาดและช่วงห่างของยาตาม creatinine clearance (เอกสารกำกับยา)","อาการชัก: ยากลุ่ม carbapenem อาจทำให้ชักได้ และต้องระวังเมื่อใช้ร่วมกับ valproate (เอกสารกำกับยา หัวข้อ 5.5)"],
+    interactions: [{"drug":"Valproic acid / Sodium valproate","effect":"Carbapenems lower valproate levels and can cause breakthrough seizures. The label says the combination is generally not recommended."}],
     tags: ['renal-adjust']
   }
 ];

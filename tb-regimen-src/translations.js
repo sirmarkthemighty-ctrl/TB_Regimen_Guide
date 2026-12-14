@@ -3,7 +3,7 @@
 
 const TRANSLATIONS = {
   en: {
-    appTitle: 'TB Regimen Guide',
+    appTitle: 'Adult TB Regimen Guide',
     appSubtitle: 'Clinical Companion for Drug Selection, Dosing, MDR-TB, and Toxicity Management',
     guidelineCitation: 'National Tuberculosis Control Programme Guideline, Thailand 2021 (NTP 2021)',
     guidelineOrg: 'Division of Tuberculosis, Department of Disease Control, Ministry of Public Health, Thailand',
@@ -33,6 +33,10 @@ const TRANSLATIONS = {
     themeDark: 'Switch to dark theme',
 
     // Pinned Guide Buttons
+    guideFollowup: 'Follow-up & Monitoring',
+    guideFollowupShort: 'Follow-up',
+    followupTitle: 'Follow-up & Monitoring Schedule',
+    followupSub: 'What to check, and when, during TB treatment',
     guideRegimen: 'TB Regimens & Doses',
     guideRegimenShort: 'Regimens',
     regimenTitle: 'TB Regimens & Dose Calculator',
@@ -79,6 +83,7 @@ const TRANSLATIONS = {
     filterGroupB: 'Group B (Add-on MDR)',
     filterGroupC: 'Group C (Reserve MDR)',
     filterTpt: 'Preventive (TPT)',
+    filterBpal: 'BPaL only',
     filterToxicity: 'Organ Toxicity Risk',
     filterHepato: 'Hepatotoxic',
     filterQt: 'QT Prolongation',
@@ -126,7 +131,7 @@ const TRANSLATIONS = {
 
     // Disclaimer
     disclaimerTitle: 'Medical & Clinical Practice Disclaimer',
-    disclaimerP1: 'This TB Regimen Guide application is designed for physicians, pharmacists, nurses, and tuberculosis healthcare teams as a rapid clinical reference based on the official "National Tuberculosis Control Programme Guideline, Thailand 2021" (แนวทางการควบคุมวัณโรคประเทศไทย พ.ศ. 2564) published by the Division of Tuberculosis, Department of Disease Control, Ministry of Public Health, Thailand.',
+    disclaimerP1: 'This Adult TB Regimen Guide application is designed for physicians, pharmacists, nurses, and tuberculosis healthcare teams as a rapid clinical reference based on the official "National Tuberculosis Control Programme Guideline, Thailand 2021" (แนวทางการควบคุมวัณโรคประเทศไทย พ.ศ. 2564) published by the Division of Tuberculosis, Department of Disease Control, Ministry of Public Health, Thailand.',
     disclaimerP2: 'Clinical decisions must always be tailored to individual patient circumstances, real-time drug susceptibility testing (DST), organ function, comorbidities, and consultation with regional or national PMDT expert committees.',
 
     // MDR Wizard Modal
@@ -179,7 +184,7 @@ const TRANSLATIONS = {
   },
 
   th: {
-    appTitle: 'คู่มือสูตรยารักษาวัณโรค',
+    appTitle: 'คู่มือสูตรยารักษาวัณโรคในผู้ใหญ่',
     appSubtitle: 'คู่มือทางคลินิกสำหรับการเลือกสูตรยา ขนาดยา วัณโรคดื้อยา และการจัดการอาการไม่พึงประสงค์',
     guidelineCitation: 'แนวทางการควบคุมวัณโรคประเทศไทย พ.ศ. 2564 (NTP 2021)',
     guidelineOrg: 'กองวัณโรค กรมควบคุมโรค กระทรวงสาธารณสุข ประเทศไทย',
@@ -209,6 +214,10 @@ const TRANSLATIONS = {
     themeDark: 'เปลี่ยนเป็นธีมมืด',
 
     // Pinned Guide Buttons
+    guideFollowup: 'การติดตามผลการรักษา',
+    guideFollowupShort: 'ติดตามผล',
+    followupTitle: 'ตารางการติดตามผลการรักษา',
+    followupSub: 'ตรวจอะไรและเมื่อใด ระหว่างการรักษาวัณโรค',
     guideRegimen: 'สูตรยาและขนาดยา',
     guideRegimenShort: 'สูตรยา',
     regimenTitle: 'สูตรยารักษาวัณโรคและเครื่องคำนวณขนาดยา',
@@ -255,6 +264,7 @@ const TRANSLATIONS = {
     filterGroupB: 'กลุ่ม B (ยาเสริมดื้อยา)',
     filterGroupC: 'กลุ่ม C (ยาสำรองดื้อยา)',
     filterTpt: 'ยาป้องกันระยะแฝง (TPT)',
+    filterBpal: 'เฉพาะสูตร BPaL',
     filterToxicity: 'ความเสี่ยงต่ออวัยวะ',
     filterHepato: 'มีพิษต่อตับ (Hepatotoxic)',
     filterQt: 'ทำให้คลื่นหัวใจ QT ยาวขึ้น',
@@ -302,7 +312,7 @@ const TRANSLATIONS = {
 
     // Disclaimer
     disclaimerTitle: 'ข้อสงวนสิทธิ์ทางการแพทย์และทางคลินิก',
-    disclaimerP1: 'แอปพลิเคชัน "คู่มือสูตรยารักษาวัณโรค (TB Regimen Guide)" จัดทำขึ้นสำหรับแพทย์ เภสัชกร พยาบาล และบุคลากรสาธารณสุข เพื่อใช้เป็นเครื่องมืออ้างอิงทางคลินิกที่รวดเร็วและแม่นยำ โดยอิงตาม "แนวทางการควบคุมวัณโรคประเทศไทย พ.ศ. 2564" กองวัณโรค กรมควบคุมโรค กระทรวงสาธารณสุข',
+    disclaimerP1: 'แอปพลิเคชัน "คู่มือสูตรยารักษาวัณโรคในผู้ใหญ่ (Adult TB Regimen Guide)" จัดทำขึ้นสำหรับแพทย์ เภสัชกร พยาบาล และบุคลากรสาธารณสุข เพื่อใช้เป็นเครื่องมืออ้างอิงทางคลินิกที่รวดเร็วและแม่นยำ โดยอิงตาม "แนวทางการควบคุมวัณโรคประเทศไทย พ.ศ. 2564" กองวัณโรค กรมควบคุมโรค กระทรวงสาธารณสุข',
     disclaimerP2: 'การตัดสินใจทางคลินิกต้องพิจารณาบริบทของผู้ป่วยแต่ละราย ผลทดสอบความไวต่อยา (DST) การทำงานของตับและไต โรคร่วม และปรึกษาคณะผู้เชี่ยวชาญวัณโรคดื้อยาระดับเขตหรือประเทศตามแนวทางที่กำหนด',
 
     // MDR Wizard Modal
